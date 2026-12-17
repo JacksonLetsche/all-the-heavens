@@ -3,7 +3,7 @@ title: "The Pyre of Souls"
 category: "Chronicle"
 summary: "In Mizra, Diaconate and regular troops assault a Nephilim biomass refinery built around a former Kingdom station. They find liquefied humans feeding Mourners and prisoners slowly torn apart as living seasoning."
 order: 1221
-visibility: "private"
+visibility: "public"
 era: "Era V"
 aliases: ["The Pyre of Souls","Pyre of Souls"]
 infobox: {"Location":"Mizra System","Date":"c. 10350–10370","Era":"Era V"}

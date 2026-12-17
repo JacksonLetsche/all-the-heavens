@@ -3,7 +3,7 @@ title: "Operation Choking Serpent"
 category: "Chronicle"
 summary: "Goal: Enter the throneworld system, destroy all Nephilim fleets and stations, and strangle any possibility of escape—the serpent coiling around its prey. All Michael-class hulls."
 order: 1328
-visibility: "private"
+visibility: "public"
 era: "Era VII"
 aliases: ["Operation Choking Serpent","Operation Choking Serpent","Choking Serpent"]
 infobox: {"Phase":"System Phase","Date":"culminating 11998","Era":"Era VII"}

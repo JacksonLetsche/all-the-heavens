@@ -3,7 +3,7 @@ title: "The Sermon on the Spine"
 category: "Chronicle"
 summary: "After capturing Bashan’s towering Bone Spire, a minister climbs its shattered exterior under fire. Without visible amplification, he preaches on The King Beyond the Stars’ holiness, justice, goodness, and sovereign will, citing the holy text and insisting…"
 order: 1333
-visibility: "private"
+visibility: "public"
 era: "Era VII"
 aliases: ["The Sermon on the Spine","Sermon on the Spine"]
 infobox: {"Phase":"late Rip and Tear","Era":"Era VII"}

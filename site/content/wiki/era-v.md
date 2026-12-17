@@ -3,7 +3,7 @@ title: "Era V: Pendulum"
 category: "Chronicle"
 summary: "The front swings back and forth under Operation Pendulum; Nephilim no longer break inward at will, but the Kingdom also cannot yet reach their heart. The Stretch and Spokelands Theater Focus: retaking some outer systems, denying Nephilim staging points."
 order: 1200
-visibility: "private"
+visibility: "public"
 era: "Era V"
 children: ["operation-pendulum","the-bones-9354","return-to-dead-ahead","silent-choir","attack-of-the-dead-men","pyre-of-souls","gulls-of-the-red-oculus"]
 infobox: {"Span":"9354–11000"}

@@ -213,10 +213,9 @@ for (const a of A) {
   if (OVR[a.slug]) summary = OVR[a.slug];
   const fm = ['---', `title: ${yq(a.title.replace(/\*/g, ''))}`, `category: ${yq(a.cat)}`, `summary: ${yq(summary)}`];
   fm.push(`order: ${a.order}`);
-  // Spoiler-light public set: late eras, the ending and key reveals stay in the private bible.
-  const PRIVATE = new Set(['overview', 'eschatology', 'absolute-judgment', 'armorbearers', 'crown-air-wing']);
-  const lateEra = ['Era V', 'Era VI', 'Era VII', 'Era VIII'].includes(a.era);
-  fm.push(`visibility: ${PRIVATE.has(a.slug) || lateEra ? '"private"' : '"public"'}`);
+  // Captain 2026-12-17: only the Bones storyline stays in the private bible for now.
+  const PRIVATE = new Set(['crown-air-wing', 'the-bones-9354', 'last-sortie-of-the-bones']);
+  fm.push(`visibility: ${PRIVATE.has(a.slug) ? '"private"' : '"public"'}`);
   if (a.era) fm.push(`era: ${yq(a.era)}`);
   if (a.model) fm.push(`model: ${yq(a.model)}`);
   if (a.featured) fm.push('featured: true');

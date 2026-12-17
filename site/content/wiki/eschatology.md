@@ -3,7 +3,7 @@ title: "Eschatology"
 category: "Faith"
 summary: "The Final Crusade is not immediately Revelation, but a major chapter in redemptive history. The Return of the Crown Prince, the Day of the Crown, is still expected."
 order: 19
-visibility: "private"
+visibility: "public"
 aliases: ["Eschatology"]
 source: "The Final Crusade worldbuilding document"
 ---

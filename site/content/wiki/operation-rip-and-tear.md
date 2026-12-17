@@ -3,7 +3,7 @@ title: "Operation Rip and Tear"
 category: "Chronicle"
 summary: "Goal: Destroy Nephilim power on the surface: giants, monstrosities, altars, cult armies, and the six AA themselves. Orbital strikes are not ultimately effective against a large group of Armorbearers, and layered anti-orbital batteries on the ground and in…"
 order: 1331
-visibility: "private"
+visibility: "public"
 era: "Era VII"
 aliases: ["Operation Rip and Tear","Operation Rip and Tear","Rip and Tear"]
 infobox: {"Phase":"Ground Phase, short and hyper-intense","Era":"Era VII"}

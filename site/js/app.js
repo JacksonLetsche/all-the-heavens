@@ -22,7 +22,7 @@ const ERAS = [
   ['era-vii', 'Era VII', 'The Final Crusade', 11900, 12000],
   ['era-viii', 'Era VIII', 'Eschaton', 12000, 12001],
 ];
-const KEYDATES = [[3318, 'Paraspace discovered'], [5702, 'First Nephilim contact'], [5714, 'First strike; the Crusade declared'], [5725, 'Loss of the outer planets'], [6798, 'Assault on Astrea Vulcanus'], [7400, 'Return of the Six'], [9354, 'The Bones kill Blackbird', 1], [10987, 'Bashan discovered', 1], [12000, 'The Final Battle', 1], [12001, 'Time ends', 1]];
+const KEYDATES = [[3318, 'Paraspace discovered'], [5702, 'First Nephilim contact'], [5714, 'First strike; the Crusade declared'], [5725, 'Loss of the outer planets'], [6798, 'Assault on Astrea Vulcanus'], [7400, 'Return of the Six'], [9354, 'The Bones kill Blackbird', 1], [10987, 'Bashan discovered'], [12000, 'The Final Battle'], [12001, 'Time ends']];
 const KEY = new Set([5714, 9354, 12000]);
 const span = (a, b, lo = 3318, hi = 12001) => `left:${((a - lo) / (hi - lo) * 100).toFixed(2)}%;width:${Math.max(0.6, (b - a) / (hi - lo) * 100).toFixed(2)}%`;
 const eraRows = () => ERAS.map(([s, n, t, a, b]) => `<a class="era" ${article(s) ? `href="#wiki-${s}"` : 'aria-disabled="true"'}><span class="nm">${n}<small>${t}</small></span><span class="track"><span class="fill" style="${span(a, b)}"></span></span><span class="yr">${a}–${b}</span></a>`).join('');

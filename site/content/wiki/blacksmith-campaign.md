@@ -3,7 +3,7 @@ title: "The Blacksmith Campaign"
 category: "Chronicle"
 summary: "Goal: Reforge retaken systems into strongholds—purging corruption, rebuilding industry, and setting up staging points for the Final Crusade. Reconstruction fleets, ground forces, and ecclesiastical teams."
 order: 1277
-visibility: "private"
+visibility: "public"
 era: "Era VI"
 aliases: ["The Blacksmith Campaign","Blacksmith Campaign"]
 infobox: {"Date":"c. 11700–11900","Era":"Era VI"}

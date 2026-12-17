@@ -3,7 +3,7 @@ title: "Nephilim Children and Absolute Judgment"
 category: "Faith"
 summary: "Nephilim are ontologically evil. Allowing them to live risks corruption and future catastrophe."
 order: 14
-visibility: "private"
+visibility: "public"
 source: "The Final Crusade worldbuilding document"
 ---
 - [[nephilim|Nephilim]] are ontologically evil.

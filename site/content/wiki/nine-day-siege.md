@@ -3,7 +3,7 @@ title: "The Nine Day Siege of The Wheel"
 category: "Chronicle"
 summary: "The Wheel System hosts a captured Citadel turned Nephilim industrial anchorage. A large Kingdom fleet attacks and is ambushed."
 order: 1274
-visibility: "private"
+visibility: "public"
 era: "Era VI"
 aliases: ["The Nine Day Siege of The Wheel","The Wheel"]
 infobox: {"Location":"The Wheel System","Date":"c. 11129","Era":"Era VI"}

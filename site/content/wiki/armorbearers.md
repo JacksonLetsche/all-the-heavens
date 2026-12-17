@@ -3,7 +3,7 @@ title: "The Accuser’s Armorbearers"
 category: "The Nephilim"
 summary: "Exactly six Armorbearers exist at any given time. They are Nephilim of extraordinary innate physical and sorcerous power, further empowered by The Accuser himself."
 order: 21
-visibility: "private"
+visibility: "public"
 aliases: ["Accuser’s Armorbearers","Armorbearers","Armorbearer"]
 source: "The Final Crusade worldbuilding document"
 ---

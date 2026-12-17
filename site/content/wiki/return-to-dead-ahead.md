@@ -3,7 +3,7 @@ title: "The Return to Dead Ahead"
 category: "Chronicle"
 summary: "The Kingdom retakes the Andronicus Corridor, where the Last Stand of Dead Ahead was fought in Era II. It is the Pendulum’s high point."
 order: 1218
-visibility: "private"
+visibility: "public"
 era: "Era V"
 aliases: ["The Return to Dead Ahead"]
 infobox: {"Location":"The Stretch, Andronicus Corridor","Date":"c. 9600","Era":"Era V"}
