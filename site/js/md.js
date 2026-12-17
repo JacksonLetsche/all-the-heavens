@@ -1,0 +1,28 @@
+// Markdown rendering with wiki links: [[slug]], [[Title]] and [[slug|text]].
+import { marked } from '../vendor/marked.esm.js';
+import { resolve, article, S } from './data.js';
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+export { esc };
+export const slugify = s => s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[’']/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+marked.use({
+  gfm: true,
+  extensions: [{
+    name: 'wikilink', level: 'inline',
+    start: src => src.indexOf('[['),
+    tokenizer(src) { const m = /^\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/.exec(src); if (m) return { type: 'wikilink', raw: m[0], ref: m[1].trim(), text: (m[2] || m[1]).trim() }; },
+    renderer(t) {
+      const slug = resolve(t.ref);
+      if (slug) return `<a class="wl" href="#wiki-${slug}" data-peek="${slug}">${esc(t.text)}</a>`;
+      if (!S.owner) return esc(t.text); // links to bible-only pages read as plain text for fans
+      return `<a class="wl red" href="#new-${slugify(t.ref)}" title="No article yet: create it">${esc(t.text)}</a>`;
+    },
+  }],
+  renderer: {
+    heading({ tokens, depth }) { const text = this.parser.parseInline(tokens); const id = slugify(text.replace(/<[^>]+>/g, '')); return `<h${depth} id="h-${id}">${text}</h${depth}>`; },
+    table(t) { return `<div class="tw">${marked.Renderer.prototype.table.call(this, t)}</div>`; },
+    html({ text }) { return esc(text); }, // content is text, never markup
+  },
+});
+export const render = md => marked.parse(md);

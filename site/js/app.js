@@ -1,0 +1,539 @@
+// All The Heavens: the shell, the router and every view. Routes are plain hash names:
+// #home, #wiki, #wiki-<slug>, #edit-<slug>, #new-<slug>, #cat-<category>, #chronicle,
+// #armory, #armory-<model>, #brand.
+import { boot, S, article, categories, catSlug, model, source, original, parseFront, drafts, recent, fullText, publish, publishCfg } from './data.js';
+import { render, esc, slugify } from './md.js';
+import { Viewer, LIGHTS } from './viewer.js';
+import { Rig, FX } from './rig.js';
+
+const $ = (s, el = document) => el.querySelector(s);
+const view = $('#view');
+let active = []; // viewers to dispose on navigation
+const keep = v => (active.push(v), v);
+const cleanup = () => { active.forEach(v => v.dispose()); active = []; };
+
+const ERAS = [
+  ['era-i', 'Era I', 'Paraspace, Unification, and the Kingdom', 3318, 5702],
+  ['era-ii', 'Era II', 'First Contact and the Stretch Burns', 5702, 5720],
+  ['era-iii', 'Era III', 'Learning to Bleed', 5720, 6798],
+  ['era-iv', 'Era IV', 'Astrea Vulcanus and the Piston Campaign', 6798, 9354],
+  ['era-v', 'Era V', 'Pendulum', 9354, 11000],
+  ['era-vi', 'Era VI', 'Encirclement', 11000, 11892],
+  ['era-vii', 'Era VII', 'The Final Crusade', 11900, 12000],
+  ['era-viii', 'Era VIII', 'Eschaton', 12000, 12001],
+];
+const KEYDATES = [[3318, 'Paraspace discovered'], [5702, 'First Nephilim contact'], [5714, 'First strike; the Crusade declared'], [5725, 'Loss of the outer planets'], [6798, 'Assault on Astrea Vulcanus'], [7400, 'Return of the Six'], [9354, 'The Bones kill Blackbird', 1], [10987, 'Bashan discovered', 1], [12000, 'The Final Battle', 1], [12001, 'Time ends', 1]];
+const KEY = new Set([5714, 9354, 12000]);
+const span = (a, b, lo = 3318, hi = 12001) => `left:${((a - lo) / (hi - lo) * 100).toFixed(2)}%;width:${Math.max(0.6, (b - a) / (hi - lo) * 100).toFixed(2)}%`;
+const eraRows = () => ERAS.map(([s, n, t, a, b]) => `<a class="era" ${article(s) ? `href="#wiki-${s}"` : 'aria-disabled="true"'}><span class="nm">${n}<small>${t}</small></span><span class="track"><span class="fill" style="${span(a, b)}"></span></span><span class="yr">${a}–${b}</span></a>`).join('');
+const card = a => `<a class="card" href="#wiki-${a.slug}" data-peek="${a.slug}"><span class="k">${esc(a.category)}</span><h3>${esc(a.title)}</h3><p>${esc(a.summary || '')}</p></a>`;
+const thumb = m => `models/thumbs/${m.id}.jpg`;
+
+// ---------------- Views ----------------
+const views = {
+  home() {
+    const feat = ['nephilim', 'armorbearers', 'diaconate', 'crown-air-wing', 'king-beyond-the-stars', 'paraspace'].map(article).filter(Boolean);
+    view.innerHTML = `
+      <section class="hero">
+        <div class="stage" id="hero3d" aria-label="Michael-class dreadnought, rotating"></div>
+        <div class="copy">
+          <h1>All the Heavens</h1>
+          <p class="lede">The world of <i>The Final Crusade</i>: humanity’s six-thousand-year war against the Nephilim, from the first jump through Paraspace to the Day of the Crown.</p>
+          <blockquote>“Hold the course; we are already home.”<cite>Last words of the Radiance-class <i>Dead Ahead</i>, c. 5718</cite></blockquote>
+          <div class="cta"><a class="btn red" href="#wiki">Enter the wiki</a><a class="btn" href="#armory">Open the armory</a></div>
+        </div>
+        <p class="caption">Michael-class dreadnought · drag to turn · <a href="#armory-michael-class">inspect</a></p>
+      </section>
+      <section class="band vellum"><div class="wrap">
+        <div class="sec-head"><div><h2>The war in eight eras</h2><p>From 3318 A.P. to the end of time. Each bar is drawn to scale.</p></div><a class="btn sm" href="#chronicle">Full chronicle</a></div>
+        <div class="eras">${eraRows()}</div>
+      </div></section>
+      <section class="band" style="background:var(--hull);border-block:1px solid var(--steel)"><div class="wrap">
+        <div class="sec-head"><div><h2>The armory</h2><p>Turn, explode and inspect the ships of both navies. Drop in your own glTF models.</p></div><a class="btn sm" href="#armory">All models</a></div>
+        <div class="grid">${S.models.map(m => `<a class="card" href="#armory-${m.id}"><span class="thumb" style="background-image:url(${thumb(m)})"></span><span class="k">${esc(m.faction)} · ${esc(m.scale)}</span><h3>${esc(m.title)}</h3><p>${esc(m.blurb)}</p></a>`).join('')}</div>
+      </div></section>
+      <section class="band"><div class="wrap reach">
+        ${reachSVG()}
+        <div><h2>The Reaches</h2><p class="lede">Centred on Earth, Kingdom space is divided into five rings. More than a million worlds; Hub worlds carry 25 billion souls, Nub worlds a few million.</p>
+        <p class="muted ui">Nephilim space lies beyond the Stretch: some 20,000 densely settled worlds, their throneworld Bashan at the heart.</p>
+        <a class="btn sm" href="#wiki-the-reaches">Reaches and territories</a></div>
+      </div></section>
+      <section class="band vellum"><div class="wrap">
+        <div class="sec-head"><div><h2>Begin here</h2><p>${S.index.length} articles, seeded from the worldbuilding document.</p></div><a class="btn sm" href="#wiki">Browse the wiki</a></div>
+        <div class="grid">${feat.map(card).join('')}</div>
+      </div></section>`;
+    const v = keep(new Viewer($('#hero3d'), { zoom: false, distance: 0.72, dir: [1.1, 0.35, 0.9], shiftX: 0.2 }));
+    v.load('models/michael-class.gltf.json').then(() => { v.model.rotation.y = 0; });
+  },
+
+  wiki() {
+    const rec = recent.list().map(article).filter(Boolean);
+    const az = [...S.index].sort((a, b) => a.title.localeCompare(b.title));
+    const letters = [...new Set(az.map(a => a.title.replace(/^(The |\*)/, '')[0].toUpperCase()))];
+    view.innerHTML = `
+      <section class="wiki-top band"><div class="wrap">
+        <h1>The wiki</h1>
+        <p class="lede">The encyclopedia of the Kingdom, the Nephilim and the Final Crusade. ${S.index.length} articles across ${categories().length} categories.</p>
+        <form class="portal-search" id="ps"><input id="psq" type="search" placeholder="Search Michaels, Armorbearers, Paraspace…" aria-label="Search the wiki" autocomplete="off"><button class="btn red">Search</button></form>
+        <div class="row ui" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px">
+          <a class="chip" href="#" id="rnd">Random article</a>${S.owner ? '<a class="chip" href="#new-article">New article</a>' : ''}<a class="chip" href="#chronicle">Chronicle</a>
+          ${drafts.list().length ? `<a class="chip" href="#cat-drafts">Your drafts (${drafts.list().length})</a>` : ''}
+        </div>
+      </div></section>
+      <section class="band"><div class="wrap">
+        ${rec.length ? `<h2>Recently read</h2><div class="grid" style="margin-bottom:48px">${rec.slice(0, 4).map(card).join('')}</div>` : ''}
+        <div class="cats">${categories().map(([c, l]) => `<div class="cat"><h3><a href="#cat-${catSlug(c)}">${esc(c)}</a><small>${l.length}</small></h3><ul>${l.slice(0, 9).map(a => `<li><a href="#wiki-${a.slug}" data-peek="${a.slug}">${esc(a.title)}</a></li>`).join('')}${l.length > 9 ? `<li><a class="muted" href="#cat-${catSlug(c)}">All ${l.length} →</a></li>` : ''}</ul></div>`).join('')}</div>
+      </div></section>
+      <section class="band" style="border-top:1px solid var(--steel)"><div class="wrap">
+        <h2>A to Z</h2><div class="az ui">${letters.map(L => `<a class="chip" href="#az-${L}">${L}</a>`).join('')}</div>
+        <div class="cats" style="margin-top:24px">${letters.map(L => `<div class="cat" id="az-${L}"><h3>${L}</h3><ul>${az.filter(a => a.title.replace(/^(The |\*)/, '')[0].toUpperCase() === L).map(a => `<li><a href="#wiki-${a.slug}" data-peek="${a.slug}">${esc(a.title)}</a></li>`).join('')}</ul></div>`).join('')}</div>
+      </div></section>`;
+    $('#ps').onsubmit = e => { e.preventDefault(); openSearch($('#psq').value); };
+    $('#rnd').onclick = e => { e.preventDefault(); location.hash = 'wiki-' + S.index[Math.floor(Math.random() * S.index.length)].slug; };
+    view.querySelectorAll('.az a').forEach(a => a.onclick = e => { e.preventDefault(); document.getElementById(a.getAttribute('href').slice(1))?.scrollIntoView({ behavior: 'smooth' }); });
+  },
+
+  async article(slug) {
+    const a = article(slug);
+    if (!a) return views.missing(slug);
+    let src; try { src = await source(slug); } catch { return views.missing(slug); }
+    recent.add(slug);
+    const { meta, body } = parseFront(src.text);
+    const title = meta.title || a.title;
+    const html = render(body);
+    const cat = meta.category || a.category;
+    const sibs = S.index.filter(x => x.category === cat);
+    const i = sibs.findIndex(x => x.slug === slug), prev = sibs[i - 1], next = sibs[i + 1];
+    const info = meta.infobox || {};
+    const m = meta.model && model(meta.model);
+    const kids = (meta.children || []).map(article).filter(Boolean);
+    const back = (a.backlinks || []).map(article).filter(Boolean);
+    const words = body.split(/\s+/).length;
+    setFaction(cat === 'The Nephilim' || meta.faction === 'nephilim' ? 'nephilim' : null);
+    view.innerHTML = `
+      <section class="wiki-top"><div class="wrap" style="padding-block:28px 26px">
+        <nav class="crumbs"><a href="#wiki">Wiki</a><span>›</span><a href="#cat-${catSlug(cat)}">${esc(cat)}</a>${meta.era ? `<span>›</span><a href="#wiki-${ERAS.find(e => e[1] === meta.era)?.[0]}">${esc(meta.era)}</a>` : ''}</nav>
+        <h1>${esc(title)}</h1>
+        ${meta.summary ? `<p class="lede" style="max-width:52em;margin:0">${esc(meta.summary)}</p>` : ''}
+        <div class="meta-row"><span>${Math.max(1, Math.round(words / 230))} min read</span><span>${(a.backlinks || []).length} articles link here</span>${meta.visibility === 'private' ? '<span class="chip">Writer’s bible</span>' : ''}${S.owner ? `<a class="btn sm" href="#edit-${slug}">Edit</a>` : ''}</div>
+      </div></section>
+      <div class="wrap article">
+        <nav class="toc" id="toc"></nav>
+        <article class="prose" id="prose">
+          ${src.draft ? `<div class="draftbar">You are reading your local draft, saved ${new Date(src.draft.saved).toLocaleString()}.<a class="btn sm" href="#edit-${slug}">Keep editing</a><button class="btn sm ghost" id="dropdraft">Discard draft</button></div>` : ''}
+          ${html}
+          ${kids.length ? `<h2 id="h-events">Events of this era</h2><div class="events">${kids.map(k => `<a class="ev" href="#wiki-${k.slug}" data-peek="${k.slug}"><span class="d">${esc(k.infobox?.Date || '')}</span><span><b>${esc(k.title)}</b><p>${esc(k.summary || '')}</p></span></a>`).join('')}</div>` : ''}
+          <p class="note" style="margin-top:36px">Source: ${esc(meta.source || 'Local article')}. © J.C. Letsche and Letsche Studios.</p>
+          <nav class="pager">${prev ? `<a href="#wiki-${prev.slug}">Previous<b>${esc(prev.title)}</b></a>` : '<span></span>'}${next ? `<a href="#wiki-${next.slug}">Next<b>${esc(next.title)}</b></a>` : ''}</nav>
+        </article>
+        <aside class="side">
+          ${m || Object.keys(info).length ? `<div class="infobox">${m ? `<div class="mv" id="mv"><a class="btn sm" href="#armory-${m.id}">Open in armory</a></div>` : ''}<h3>${esc(title)}</h3><dl>${Object.entries(info).map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}<dt>Category</dt><dd><a href="#cat-${catSlug(cat)}">${esc(cat)}</a></dd></dl></div>` : ''}
+          ${back.length ? `<div class="panel"><b>Linked from</b><ul>${back.slice(0, 12).map(b => `<li><a href="#wiki-${b.slug}" data-peek="${b.slug}">${esc(b.title)}</a></li>`).join('')}${back.length > 12 ? `<li class="muted">and ${back.length - 12} more</li>` : ''}</ul></div>` : ''}
+        </aside>
+      </div>`;
+    // outline
+    const hs = [...view.querySelectorAll('#prose h2, #prose h3')];
+    if (hs.length > 2) {
+      $('#toc').innerHTML = '<b>Contents</b>' + hs.map(h => `<a class="l${h.tagName[1]}" href="#" data-to="${h.id}">${esc(h.textContent)}</a>`).join('');
+      $('#toc').onclick = e => { const t = e.target.closest('a'); if (!t) return; e.preventDefault(); document.getElementById(t.dataset.to)?.scrollIntoView({ behavior: 'smooth' }); };
+      const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { view.querySelectorAll('#toc a').forEach(x => x.classList.toggle('on', x.dataset.to === en.target.id)); } }), { rootMargin: '-80px 0px -70% 0px' });
+      hs.forEach(h => io.observe(h)); active.push({ dispose: () => io.disconnect() });
+    }
+    $('#dropdraft')?.addEventListener('click', () => { drafts.drop(slug); route(); });
+    if (m) { const v = keep(new Viewer($('#mv'), { bloom: true, zoom: false, distance: 0.85 })); v.load(m.src); }
+    document.title = `${title} · All the Heavens`;
+  },
+
+  category(c) {
+    const list = categories().find(([n]) => catSlug(n) === c);
+    if (!list) return views.missing(c);
+    const [name, arts] = list;
+    setFaction(name === 'The Nephilim' ? 'nephilim' : null);
+    view.innerHTML = `<section class="wiki-top"><div class="wrap" style="padding-block:28px">
+      <nav class="crumbs"><a href="#wiki">Wiki</a><span>›</span><span>Category</span></nav><h1>${esc(name)}</h1><p class="lede">${arts.length} articles.</p></div></section>
+      <section class="band" style="padding-top:28px"><div class="wrap"><div class="grid">${arts.map(card).join('')}</div></div></section>`;
+  },
+
+  async edit(slug, isNew) {
+    if (!S.owner) return views.missing(slug);
+    let text;
+    if (isNew) {
+      const d = drafts.get(slug);
+      const title = slug === 'article' ? 'New article' : slug.replace(/-/g, ' ').replace(/^./, c => c.toUpperCase());
+      text = d?.text || `---\ntitle: ${JSON.stringify(title)}\ncategory: "The World"\nvisibility: "private"\nsummary: "One or two sentences that open the article."\n---\nWrite the article here. Link other articles with [[Paraspace]] or [[michael-class|the Michaels]].\n\n## A section\n\n- A point\n`;
+    } else {
+      if (!article(slug)) return views.missing(slug);
+      text = (await source(slug)).text;
+    }
+    view.innerHTML = `<div class="wrap">
+      <div class="tools">
+        <a class="btn sm ghost" href="${isNew ? '#wiki' : '#wiki-' + slug}">← ${isNew ? 'Wiki' : 'Back to article'}</a>
+        ${isNew ? `<label class="ui muted" for="eslug">Address</label><input id="eslug" class="btn sm" style="background:var(--void);cursor:text" value="${esc(slug === 'article' ? '' : slug)}" placeholder="article-address">` : `<b class="ui">Editing ${esc(article(slug).title)}</b>`}
+        <span class="sp"></span>
+        <button class="btn sm" data-ins="**|**" title="Bold">B</button><button class="btn sm" data-ins="*|*" title="Italic"><i>I</i></button>
+        <button class="btn sm" data-ins="\n## |\n" title="Heading">H</button><button class="btn sm" data-ins="[[|]]" title="Wiki link">[[ ]]</button>
+        <button class="btn sm" id="copy">Copy Markdown</button>
+        ${!isNew && drafts.get(slug) ? '<button class="btn sm" id="revert">Revert to original</button>' : ''}
+        <button class="btn sm" id="save">Save draft</button>
+        <button class="btn sm red" id="pub">Publish</button>
+      </div>
+      <p class="note">Front matter between the --- lines sets the title, category, summary, infobox and <code>visibility</code> (<code>"public"</code> for fans, <code>"private"</code> for the bible). Save draft keeps it in this browser; Publish commits it to the site, live in about a minute. <a href="#" id="pcfg">Publishing settings</a></p>
+      <dialog class="search" id="pdlg" style="padding:20px"><form method="dialog" class="ui" style="display:grid;gap:10px">
+        <h3 style="margin:0">Publishing settings</h3>
+        <label>GitHub owner<input id="p_owner" class="btn sm" style="width:100%;cursor:text"></label>
+        <label>Repository<input id="p_repo" class="btn sm" style="width:100%;cursor:text"></label>
+        <label>Branch<input id="p_branch" class="btn sm" style="width:100%;cursor:text"></label>
+        <label>Fine-grained token with Contents: read and write on that repository only<input id="p_token" type="password" class="btn sm" style="width:100%;cursor:text" autocomplete="off"></label>
+        <p class="note">Kept in this browser only.</p>
+        <div style="display:flex;gap:8px"><button class="btn sm red" value="ok">Save</button><button class="btn sm" value="cancel">Cancel</button></div>
+      </form></dialog>
+      <div class="editor"><textarea id="src" spellcheck="true" aria-label="Article source">${esc(text)}</textarea><div class="preview prose" id="pv"></div></div></div>`;
+    const ta = $('#src'), pv = $('#pv');
+    const draw = () => { const { meta, body } = parseFront(ta.value); pv.innerHTML = `<h1 style="margin-top:20px">${esc(meta.title || '')}</h1>${meta.summary ? `<p class="lede">${esc(meta.summary)}</p>` : ''}` + render(body); };
+    let t; ta.addEventListener('input', () => { clearTimeout(t); t = setTimeout(draw, 120); }); draw();
+    view.querySelectorAll('[data-ins]').forEach(b => b.onclick = () => {
+      const [l, r] = b.dataset.ins.split('|'); const s = ta.selectionStart, e = ta.selectionEnd, sel = ta.value.slice(s, e);
+      ta.setRangeText(l + sel + r, s, e, 'end'); ta.focus(); ta.selectionStart = s + l.length; ta.selectionEnd = s + l.length + sel.length; draw();
+    });
+    $('#copy').onclick = async () => { try { await navigator.clipboard.writeText(ta.value); toast('Markdown copied'); } catch { ta.select(); toast('Select-all done: copy with Ctrl+C'); } };
+    $('#revert')?.addEventListener('click', () => { drafts.drop(slug); toast('Draft discarded'); route(); });
+    $('#save').onclick = () => {
+      let s = slug;
+      if (isNew) { s = slugify($('#eslug').value || parseFront(ta.value).meta.title || 'untitled'); if (article(s) && !article(s).local) return toast('That address is taken by an existing article'); }
+      drafts.save(s, ta.value, isNew); toast('Draft saved in this browser'); location.hash = 'wiki-' + s;
+    };
+    ta.addEventListener('keydown', e => { if ((e.metaKey || e.ctrlKey) && e.key === 's') { e.preventDefault(); $('#save').click(); } });
+    const pd = $('#pdlg'), F = ['owner', 'repo', 'branch', 'token'];
+    $('#pcfg').onclick = e => { e.preventDefault(); const c = publishCfg.get(); F.forEach(k => $('#p_' + k).value = c[k] || ''); pd.showModal(); };
+    pd.addEventListener('close', () => { if (pd.returnValue === 'ok') { publishCfg.set(Object.fromEntries(F.map(k => [k, $('#p_' + k).value.trim()]))); toast('Publishing settings saved'); } });
+    $('#pub').onclick = async () => {
+      let s = slug;
+      if (isNew) { s = slugify($('#eslug').value || parseFront(ta.value).meta.title || 'untitled'); if (article(s) && !article(s).local) return toast('That address is taken by an existing article'); }
+      const c = publishCfg.get(); if (!c.token) { $('#pcfg').click(); return; }
+      $('#pub').disabled = true; $('#pub').textContent = 'Publishing…';
+      try { await publish(s, ta.value); drafts.save(s, ta.value, isNew); drafts.drop(s); toast('Published. The site rebuilds in about a minute'); location.hash = 'wiki-' + s; }
+      catch (err) { toast(err.message); $('#pub').disabled = false; $('#pub').textContent = 'Publish'; }
+    };
+  },
+
+  chronicle() {
+    const evs = S.index.filter(a => a.infobox?.Era || a.era).filter(a => !/^era-/.test(a.slug));
+    view.innerHTML = `
+      <section class="wiki-top band"><div class="wrap"><h1>The chronicle</h1>
+        <p class="lede">Dates are <i>Anno Principis</i>, counted from the birth of the Crown Prince, in standard Annums.</p>
+        <div class="eras" style="margin-top:28px">${eraRows()}</div>
+      </div></section>
+      <section class="band"><div class="wrap"><h2>Key dates</h2><div class="dates">${KEYDATES.filter(k => S.owner || !k[2]).map(([y, t]) => `<div class="${KEY.has(y) ? 'k' : ''}"><b>${y}</b>${esc(t)}</div>`).join('')}</div></div></section>
+      ${ERAS.map(([s, n, t, a, b]) => { const l = evs.filter(e => (e.era || e.infobox?.Era) === n); return `<section class="band" style="border-top:1px solid var(--steel);padding-block:40px"><div class="wrap"><div class="sec-head"><div><h2>${article(s) ? `<a href="#wiki-${s}" style="text-decoration:none">${n}: ${esc(t)}</a>` : `${n}: ${esc(t)}`}</h2><p>${a}–${b} A.P. ${esc(article(s)?.summary || '')}</p></div></div><div class="events">${l.map(k => `<a class="ev" href="#wiki-${k.slug}" data-peek="${k.slug}"><span class="d">${esc(k.infobox?.Date || '')}</span><span><b>${esc(k.title)}</b><p>${esc(k.summary || '')}</p></span></a>`).join('') || `<p class="muted ui">${article(s) ? 'The Return; time ends.' : 'This part of the chronicle has not been told yet.'}</p>`}</div></div></section>`; }).join('')}`;
+  },
+
+  armory() {
+    view.innerHTML = `<section class="wiki-top band"><div class="wrap"><h1>The armory</h1>
+      <p class="lede">Every ship, station and abomination you build for the series lives here. Open one to turn it, explode it into parts and read its hotspots.</p>
+      <div class="cta" style="display:flex;gap:10px;flex-wrap:wrap"><label class="btn red" for="own">Open your own model<input id="own" type="file" accept=".glb,.gltf" hidden></label><span class="note" style="align-self:center">glTF or GLB, viewed in your browser only.</span></div></div></section>
+      <section class="band"><div class="wrap"><div class="grid">${S.models.map(m => `<a class="card" href="#armory-${m.id}"><span class="thumb" style="background-image:url(${thumb(m)})"></span><span class="k">${esc(m.faction)} · ${esc(m.scale)}</span><h3>${esc(m.title)}</h3><p>${esc(m.blurb)}</p></a>`).join('')}</div>
+      <p class="note" style="margin-top:18px">The four starter models are stand-ins built for this site. Replace them by adding GLB files to <code>models/</code> and entries to <code>models/manifest.json</code>.</p></div></section>`;
+    $('#own').onchange = e => { const f = e.target.files[0]; if (f) { pendingFile = f; location.hash = 'armory-local'; } };
+  },
+
+  async inspect(id) {
+    const m = id === 'local' ? { id: 'local', title: pendingFile?.name || 'Your model', faction: 'Local file', scale: '', blurb: 'Viewed in your browser only; nothing is uploaded.', hotspots: [] } : model(id);
+    if (!m || (id === 'local' && !pendingFile)) return views.armory();
+    setFaction(m.faction === 'Nephilim' ? 'nephilim' : null);
+    const lights = Object.entries(LIGHTS).map(([k, L]) => `<option value="${k}">${L.label}</option>`).join('');
+    view.innerHTML = `<div class="armory">
+      <div id="stage"><div class="vload" id="vl">Loading model…</div><div class="drop">Drop a .glb to view it</div><div class="vhud">Drag to orbit · scroll to zoom · right-drag to pan</div></div>
+      <aside>
+        <nav class="crumbs"><a href="#armory">Armory</a><span>›</span><span>${esc(m.faction)}</span></nav>
+        <h1>${esc(m.title)}</h1><p>${esc(m.blurb)}</p>
+        ${m.article ? `<a class="btn sm" href="#wiki-${m.article}">Read the wiki article</a>` : ''}
+        <div class="stats" id="st"></div>
+        <div class="row">
+          <button class="btn sm" id="rot" aria-pressed="true">Auto-rotate</button>
+          <button class="btn sm" id="wf" aria-pressed="false">Wireframe</button>
+          <button class="btn sm" id="hs" aria-pressed="true" ${m.hotspots?.length ? '' : 'hidden'}>Hotspots</button>
+          <button class="btn sm" id="rs">Reset view</button>
+          <button class="btn sm" id="fs">Full screen</button>
+        </div>
+        ${m.controls ? `<div class="ctl" id="ctl">${controlsHTML(m.controls)}</div>` : `<label for="ex">Exploded view</label><input id="ex" type="range" min="0" max="1" step="0.01" value="0">`}
+        <label for="lt">Lighting</label><select id="lt">${lights}</select>
+        <label>Parts <span class="muted">(click to hide or show)</span></label><ul class="parts" id="parts"></ul>
+        ${m.hotspots?.length ? `<label>Hotspots</label><ol class="ui" style="padding-left:1.2em;margin:0">${m.hotspots.map((h, i) => `<li><a href="#" data-h="${i}">${esc(h.label)}</a></li>`).join('')}</ol>` : ''}
+        <label class="btn sm" for="own2" style="margin-top:18px;color:var(--bone)">Open your own model<input id="own2" type="file" accept=".glb,.gltf" hidden></label>
+      </aside></div>`;
+    const stage = $('#stage');
+    const v = keep(new Viewer(stage, { pan: true, ...(m.view ? { dir: m.view } : {}) }));
+    let tip;
+    const closeTip = () => { tip?.remove(); tip = null; v.pins.forEach(p => p.b.classList.remove('on')); };
+    const pick = (h, i, b) => {
+      closeTip(); b.classList.add('on');
+      tip = document.createElement('div'); tip.className = 'tip';
+      tip.innerHTML = `<b>${esc(h.label)}</b><p>${esc(h.text)}</p>${h.link ? `<a href="#wiki-${h.link}">Read more →</a>` : ''}`;
+      stage.append(tip);
+      const r = b.getBoundingClientRect(), s = stage.getBoundingClientRect();
+      tip.style.left = Math.min(s.width - tip.offsetWidth - 10, Math.max(10, r.left - s.left + 20)) + 'px';
+      tip.style.top = Math.min(s.height - tip.offsetHeight - 10, Math.max(10, r.top - s.top - 10)) + 'px';
+    };
+    stage.addEventListener('pointerdown', e => { if (!e.target.closest('.tip,.pin')) closeTip(); });
+    const after = () => {
+      $('#vl').remove?.();
+      const st = v.stats(), d = v.size;
+      groups = [];
+      $('#st').innerHTML = `<div><b>${st.tris.toLocaleString()}</b><span>Triangles</span></div><div><b>${m.rig ? new Set(v.parts.map(p => p.userData.label).filter(k => !/~|^FX /.test(k))).size : st.parts}</b><span>Parts</span></div><div><b>${st.materials}</b><span>Materials</span></div><div><b>${m.scale || '—'}</b><span>Scale in canon</span></div>`;
+      groups = [...v.parts.reduce((g, p) => { const k = p.userData.label || 'Part'; if (!/~|^FX /.test(k)) (g.get(k) || g.set(k, []).get(k)).push(p); return g; }, new Map())];
+      $('#parts').innerHTML = groups.map(([k], i) => `<li data-i="${i}"><input type="checkbox" checked aria-label="Show ${esc(k)}" tabindex="-1">${esc(k)}</li>`).join('');
+      v.setHotspots(m.hotspots, stage, pick);
+    };
+    let groups = [];
+    $('#parts').onclick = e => { const li = e.target.closest('li'); if (!li) return; const ps = groups[li.dataset.i][1]; const show = li.classList.contains('off'); ps.forEach(p => p.layers.set(show ? 0 : 1)); li.classList.toggle('off', !show); li.querySelector('input').checked = show; };
+    $('#parts').onpointerover = e => { const li = e.target.closest('li'); view.querySelectorAll('.parts li').forEach(x => x.classList.toggle('hot', x === li)); };
+    try {
+      if (id === 'local') await v.loadFile(pendingFile);
+      else await v.load(m.src, ev => { if (ev.total) $('#vl').textContent = `Loading model… ${Math.round(ev.loaded / ev.total * 100)}%`; });
+      if (m.rig) bindRig(v, m, await (await fetch(m.rig)).json());
+      after();
+    } catch (err) { $('#vl').textContent = 'This model could not be loaded: ' + err.message; }
+    const tog = (b, f) => { const on = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', on); f(on); };
+    $('#rot').onclick = e => tog(e.currentTarget, on => { v.opts.autoRotate = on; v.controls.autoRotate = on; });
+    $('#wf').onclick = e => tog(e.currentTarget, on => v.wire(on));
+    $('#hs').onclick = e => tog(e.currentTarget, on => { v.showPins(on); closeTip(); });
+    $('#rs').onclick = () => { v.frameView(); if ($('#ex')) { $('#ex').value = 0; v.setExplode(0); } };
+    $('#fs').onclick = () => { stage.requestFullscreen?.().catch(() => toast('Full screen is not available here')); };
+    if ($('#ex')) $('#ex').oninput = e => v.setExplode(+e.target.value);
+    $('#lt').onchange = e => v.setLight(e.target.value);
+    view.querySelectorAll('[data-h]').forEach(a => a.onclick = e => { e.preventDefault(); const i = +a.dataset.h; pick(m.hotspots[i], i, v.pins[i].b); });
+    const openFile = async f => { if (!f) return; pendingFile = f; if (id !== 'local') { location.hash = 'armory-local'; return; } try { await v.loadFile(f); $('h1', view).textContent = f.name; after(); } catch (err) { toast('Could not read that file'); } };
+    $('#own2').onchange = e => openFile(e.target.files[0]);
+    stage.addEventListener('dragover', e => { e.preventDefault(); stage.classList.add('dragging'); });
+    stage.addEventListener('dragleave', () => stage.classList.remove('dragging'));
+    stage.addEventListener('drop', e => { e.preventDefault(); stage.classList.remove('dragging'); openFile(e.dataTransfer.files[0]); });
+  },
+
+  brand() { view.innerHTML = BRAND; },
+
+  missing(slug) {
+    view.innerHTML = `<section class="band"><div class="wrap"><h1>Lost in Paraspace</h1><p class="lede">There is no page called “${esc(slug)}” yet.</p><div class="cta" style="display:flex;gap:10px"><a class="btn red" href="#new-${esc(slugify(slug))}">Create it</a><a class="btn" href="#wiki">Back to the wiki</a></div></div></section>`;
+  },
+};
+let pendingFile = null;
+
+// Ship control panels (production models with a baked rig).
+function controlsHTML(list) {
+  return list.map((c, i) => {
+    if (c.type === 'group') return `<h3 class="ctl-h">${esc(c.label)}</h3>`;
+    if (c.type === 'slider') return `<div class="ctl-s"><label for="c${i}">${esc(c.label)} <output id="o${i}">0</output></label><input id="c${i}" data-i="${i}" type="range" min="${c.min ?? 0}" max="${c.max ?? 1}" step="0.01" value="0">${c.ends ? `<div class="ends"><span>${esc(c.ends[0])}</span><span>${esc(c.ends[1])}</span></div>` : ''}</div>`;
+    if (c.type === 'toggle' || c.type === 'system') return `<button class="btn sm tog" data-i="${i}" aria-pressed="${c.type === 'system'}">${esc(c.label)}</button>${c.note ? `<p class="note">${esc(c.note)}</p>` : ''}`;
+    if (c.type === 'hold') return `<button class="btn sm tog" data-i="${i}" data-hold aria-pressed="false">${esc(c.label)}</button>`;
+    if (c.type === 'buttons') return `<div class="row">${c.items.map((b, j) => `<button class="btn sm" data-i="${i}" data-j="${j}">${esc(b.label)}</button>`).join('')}</div>`;
+    return '';
+  }).join('');
+}
+function bindRig(v, m, json) {
+  const rig = new Rig(v.model, json, FX[m.id]); v.rig = rig;
+  const C = m.controls, box = $('#ctl'); if (!box) return;
+  const sliders = C.map((c, i) => c.type === 'slider' ? i : -1).filter(i => i >= 0);
+  const show = () => { for (const i of sliders) { const c = C[i], el = $('#c' + i), u = rig.get(c.ch) * (c.invert ? -1 : 1); if (document.activeElement !== el) el.value = u; $('#o' + i).textContent = (c.min < 0 && u > 0 ? '+' : '') + Math.round(u * 100) + '%'; } };
+  rig.onTween = show;
+  box.oninput = e => { const i = e.target.dataset.i; if (i === undefined) return; const c = C[i]; rig.set(c.ch, +e.target.value * (c.invert ? -1 : 1)); delete rig.tweens?.[c.ch]; show(); };
+  let demo = null;
+  const stopDemo = () => { if (demo) { clearInterval(demo); demo = null; } };
+  box.onclick = e => {
+    const b = e.target.closest('button'); if (!b || b.dataset.hold !== undefined) return;
+    const c = C[b.dataset.i];
+    if (c.type === 'buttons') {
+      const a = c.items[b.dataset.j].action; stopDemo();
+      for (const ch of ['pitch', 'roll', 'yaw']) rig.tween(ch, 0, 0.6);
+      if (a === 'demo') {
+        let t = 0; v.controls.autoRotate = false;
+        demo = setInterval(() => { t += 0.05; rig.set('pitch', 0.8 * Math.sin(t * 0.9)); rig.set('roll', 0.9 * Math.sin(t * 0.55 + 1)); rig.set('yaw', 0.7 * Math.sin(t * 0.7 + 2)); if (!rig.tweens?.throttle && rig.get('throttle') < 0.7) rig.tween('throttle', 0.85, 2); show(); if (t > 24) { stopDemo(); for (const ch of ['pitch', 'roll', 'yaw']) rig.tween(ch, 0, 0.8); } }, 50);
+      }
+      return;
+    }
+    const on = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', on);
+    if (c.type === 'system') { rig.systems[c.id] = on; return; }
+    for (const ch of [c.ch, ...(c.also || [])]) rig.tween(ch, on ? 1 : 0, c.dur || 1.5);
+  };
+  const hold = (e, on) => { const b = e.target.closest('[data-hold]'); if (!b) return; b.setAttribute('aria-pressed', on); rig.set(C[b.dataset.i].ch, on ? 1 : 0); };
+  box.onpointerdown = e => hold(e, true);
+  box.onpointerup = box.onpointerleave = e => hold(e, false);
+  box.onkeydown = e => { if ((e.key === ' ' || e.key === 'Enter') && e.target.dataset.hold !== undefined) { e.preventDefault(); hold(e, true); } };
+  box.onkeyup = e => { if (e.target.dataset.hold !== undefined) hold(e, false); };
+  addEventListener('hashchange', stopDemo, { once: true });
+  rig.update(0); show();
+}
+// Nephilim pages and models wear the Renowned palette.
+function setFaction(f) { if (f === 'nephilim') document.body.dataset.faction = 'nephilim'; else delete document.body.dataset.faction; }
+
+function reachSVG() {
+  const rings = [['Nephilim space', 'nephilim', 250, '#2c1d36'], ['The Stretch', 'the-reaches', 205, '#25262a'], ['The Spokelands', 'the-reaches', 165, '#2a2b30'], ['The Middling', 'the-reaches', 125, '#303136'], ['Outer Core', 'the-reaches', 85, '#36373d'], ['The Core', 'the-reaches', 48, '#3e3f46']];
+  return `<svg viewBox="-260 -260 520 520" role="img" aria-label="Map of the five Reaches around Earth">
+    ${rings.map(([n, s, r, f], i) => `<a href="#wiki-${s}"><circle r="${r}" fill="${f}" stroke="${i ? '#4a4b52' : '#5a3a66'}" stroke-width="1"/></a>`).join('')}
+    <circle r="5" fill="#ece6d8"/><text x="10" y="4">Earth</text>
+    <circle cx="20" cy="-26" r="4" fill="#c5a14e"/><text x="28" y="-22">Astrea Vulcanus</text>
+    ${rings.map(([n, s, r], i) => `<text x="0" y="${-(r - 15)}" text-anchor="middle" fill="${i ? '#ede6d3' : '#e06a7d'}">${n}</text>`).join('')}
+    <circle cx="-150" cy="170" r="5" fill="#b8354a"/><text x="-140" y="174">Bashan</text>
+  </svg>`;
+}
+
+const BRAND = `
+<section class="wiki-top band"><div class="wrap"><h1>Brand identity</h1><p class="lede">How All the Heavens looks, sounds and builds. Use this page when making anything for The Final Crusade: covers, trailers, store pages and the site itself.</p></div></section>
+<section class="band"><div class="wrap">
+  <h2>The mark</h2>
+  <p style="max-width:44em">A sword passing through the ring of the heavens, a star above. The ring is the Reaches and the Proclamation’s “all the heavens”; the blade is the Crusade, drawn in Kingdom gold, with the guard and pommel forming a cross.</p>
+  <div class="lockups">
+    <div class="lockup"><div style="display:flex;align-items:center;gap:18px"><img src="assets/mark.svg" width="84" height="84" alt=""><div><div style="font:600 30px/1 var(--f-display);letter-spacing:.1em">ALL THE HEAVENS</div><div class="ui muted" style="margin-top:6px">The Final Crusade</div></div></div></div>
+    <div class="lockup"><img src="assets/mark.svg" width="140" height="140" alt="The mark alone"></div>
+    <div class="lockup red"><div style="font:600 34px/1 var(--f-display);letter-spacing:.1em">ALL THE HEAVENS</div></div>
+  </div>
+  <div class="spec" style="margin-top:28px"><div class="lbl">Clear space</div><div>Keep the height of the pommel diamond clear on every side. Never set the mark smaller than 20px on screen or 8mm in print.</div></div>
+  <div class="spec"><div class="lbl">Grounds</div><div>The mark sits on Kingdom grey, on vellum or on gold. On vellum the ring turns grey and the blade stays gold; on gold the whole mark is grey.</div></div>
+</div></section>
+<section class="band" style="border-top:1px solid var(--steel)"><div class="wrap">
+  <h2>Colour</h2><p style="max-width:44em">Two factions, two palettes. Kingdom pages are dark grey and gold, with vellum bands for long reading. Nephilim pages turn to dark purple, with a hint of red and bone white. The Bones keep their red, and only on their own livery.</p>
+  <h3 style="margin-top:28px">The Kingdom</h3>
+  <div class="swatches">${[
+    ['Kingdom grey', '#1e1f22', 'Ground of every Kingdom page'], ['Hull', '#27282c', 'Panels, cards, infoboxes'], ['Steel', '#3d3e44', 'Rules and borders'], ['Ash', '#aaa59b', 'Secondary text'],
+    ['Parchment', '#ede6d3', 'Text and the mark'], ['Kingdom gold', '#c5a14e', 'The accent: actions, the blade, current place'], ['Gold ink', '#dcbd6e', 'Gold that must be read as text'], ['Vellum', '#e8e0cc', 'Light reading bands'],
+  ].map(([n, h, u]) => `<div class="sw"><i style="background:${h}"></i><div><b>${n}</b><br><code>${h}</code><br><span class="muted">${u}</span></div></div>`).join('')}</div>
+  <h3 style="margin-top:28px">The Nephilim</h3>
+  <div class="swatches" data-faction="nephilim" style="background:none">${[
+    ['Renowned purple', '#22162a', 'Ground of Nephilim pages'], ['Flesh', '#2c1d36', 'Panels'], ['Blood', '#b8354a', 'The accent'], ['Bone white', '#f6f2f7', 'Text'],
+  ].map(([n, h, u]) => `<div class="sw"><i style="background:${h}"></i><div><b>${n}</b><br><code>${h}</code><br><span class="muted">${u}</span></div></div>`).join('')}</div>
+  <h3 style="margin-top:28px">Shared</h3>
+  <div class="swatches">${[['Bones red', '#a3242c', 'The Bones’ livery and nothing else'], ['Paraspace', '#9fdcf0', 'Drive glow, hotspots, focus rings']].map(([n, h, u]) => `<div class="sw"><i style="background:${h}"></i><div><b>${n}</b><br><code>${h}</code><br><span class="muted">${u}</span></div></div>`).join('')}</div>
+  <div class="spec" style="margin-top:24px"><div class="lbl">Proportion</div><div>Roughly 75 parts grey, 20 parchment and vellum, 5 gold. Gold marks what to do next or what was earned; if a layout looks gold, it has too much.</div></div>
+</div></section>
+<section class="band" style="border-top:1px solid var(--steel)"><div class="wrap">
+  <h2>Type</h2>
+  <p style="max-width:44em">Old faces, chosen to read easily: Roman capitals for the Kingdom’s Latin, Garamonds for the chronicle, a calligraphic sans for the controls and a typewriter for the record.</p>
+  <div class="spec"><div class="lbl">Wordmark and page titles<br>Cinzel 600</div><div><div style="font:600 46px/1.05 var(--f-display)">ALL THE HEAVENS</div><p class="muted ui">Inscriptional capitals. The wordmark and the one title on each page, 32px and up.</p></div></div>
+  <div class="spec"><div class="lbl">Headings<br>Cormorant Garamond 600</div><div><div style="font:600 40px/1.05 var(--f-head)">The Assault on Astrea Vulcanus</div><p class="muted ui">Section and card headings, in sentence case.</p></div></div>
+  <div class="spec"><div class="lbl">Text<br>EB Garamond</div><div><p style="font-size:20px;max-width:36em">The Eye of God charges through the entire engagement. The Michaels cripple the Abaddons so they cannot flee, while the other Nephilim forces do. The Eye fires once.</p><p class="muted ui">Every paragraph a reader reads. 18 to 19px on screen, 70 characters a line at most.</p></div></div>
+  <div class="spec"><div class="lbl">Interface<br>Alegreya Sans</div><div><p class="ui" style="font-size:18px">Navigation · Buttons · Infobox labels · Captions</p><p class="muted ui">A humanist sans with a pen’s stroke. Labels in sentence case.</p></div></div>
+  <div class="spec"><div class="lbl">Record<br>Courier Prime</div><div><p style="font:17px var(--f-mono)">“Two devils, six cents, zero-eight-five, Zen two-one, hot.”</p><p class="muted ui">Figures, dates, ship data and Combat Frame callouts.</p></div></div>
+</div></section>
+<section class="band" style="border-top:1px solid var(--steel)"><div class="wrap">
+  <h2>Voice</h2>
+  <p style="max-width:44em">Write as a Kingdom chronicler: certain, plain and grave. The setting’s thematic core is the voice’s brief.</p>
+  <div class="rules">
+    <div><b>Faith under certainty</b>State what is true without hedging. The King’s will is done, even when it does not look like it.</div>
+    <div><b>Obedience over understanding</b>Show orders kept at cost; do not explain them away.</div>
+    <div><b>Tragedy without relativism</b>Grief is real, and so is evil. Never soften the Nephilim into misunderstood foes.</div>
+    <div><b>The righteous are scarred</b>Victories cost. Name the dead, the ships lost, the crews who did not come home.</div>
+    <div class="no"><b>Avoid</b>Irony about the faith, gore for its own sake, modern slang in in-world text, and exclamation marks.</div>
+    <div><b>Names</b>Ships in italics (<i>White Raven</i>). Classes with a hyphen (Michael-class). Dates as numbers with A.P. on first use.</div>
+  </div>
+</div></section>
+<section class="band" style="border-top:1px solid var(--steel)"><div class="wrap">
+  <h2>In 3D</h2>
+  <p style="max-width:44em">Models share one material set so every render belongs to the same world. Light from one key direction, rimmed in Paraspace cyan, against Kingdom grey or Renowned purple and a cold starfield.</p>
+  <div class="swatches">${[
+    ['Hull steel', '#6a6f78', 'Kingdom warships, metallic 0.8'], ['Bone white', '#d6d0c2', 'Spires, trim, the Bones'], ['Bones red', '#7e1219', 'Bones livery'], ['Gallery light', '#f3c98a', 'Emissive windows'],
+    ['Drive glow', '#9fdcf0', 'Emissive engines and weapons'], ['Mourner flesh', '#3a2a2a', 'Nephilim living hulls'], ['Crystal armor', '#14101a', 'Nephilim armor, near-mirror'], ['Quasar lance', '#ff3b2b', 'Nephilim weapons, emissive'],
+  ].map(([n, h, u]) => `<div class="sw"><i style="background:${h}"></i><div><b>${n}</b><br><code>${h}</code><br><span class="muted">${u}</span></div></div>`).join('')}</div>
+  <div class="spec" style="margin-top:24px"><div class="lbl">Delivering models</div><div>Export glTF binary (.glb), Y up, metres, PBR metallic-roughness. Name every mesh for what it is: the armory lists parts by name. Keep a hero ship under 10 MB.</div></div>
+</div></section>`;
+
+// ---------------- Search ----------------
+const dlg = $('#search'), sq = $('#sq'), sr = $('#sr');
+let sel = 0, results = [];
+function score(a, q) {
+  const t = a.title.toLowerCase(); let s = 0;
+  if (t === q) s += 100; else if (t.startsWith(q)) s += 60; else if (t.includes(q)) s += 40;
+  if ((a.aliases || []).some(x => x.toLowerCase().includes(q))) s += 25;
+  if ((a.summary || '').toLowerCase().includes(q)) s += 10;
+  return s;
+}
+const hl = (s, q) => esc(s).replace(new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'ig'), m => `<mark>${m}</mark>`);
+async function runSearch() {
+  const q = sq.value.trim().toLowerCase();
+  if (!q) { results = recent.list().map(article).filter(Boolean).map(a => ({ a })); draw('Recently read'); return; }
+  results = S.index.map(a => ({ a, s: score(a, q) })).filter(x => x.s).sort((x, y) => y.s - x.s);
+  draw();
+  const txt = await fullText(n => { if (!S.text) $('#shint').textContent = `Loading full text… ${(n / 1024).toFixed(0)} KB`; });
+  if (sq.value.trim().toLowerCase() !== q) return;
+  const seen = new Set(results.map(x => x.a.slug));
+  for (const [slug, t] of Object.entries(txt)) {
+    const i = t.toLowerCase().indexOf(q); if (i < 0) continue;
+    const snip = (i > 60 ? '…' : '') + t.slice(Math.max(0, i - 60), i + q.length + 90) + '…';
+    const r = results.find(x => x.a.slug === slug); if (r) { r.snip = snip; continue; }
+    if (!seen.has(slug) && article(slug)) results.push({ a: article(slug), s: 1, snip });
+  }
+  draw();
+}
+function draw(head) {
+  const q = sq.value.trim();
+  sel = Math.min(sel, Math.max(0, results.length - 1));
+  sr.innerHTML = results.slice(0, 40).map((x, i) => `<li role="option" aria-selected="${i === sel}"><a href="#wiki-${x.a.slug}"><b>${q ? hl(x.a.title, q) : esc(x.a.title)}</b><span>${esc(x.a.category)}${x.snip ? ' · ' + (q ? hl(x.snip, q) : esc(x.snip)) : x.a.summary ? ' · ' + esc(x.a.summary.slice(0, 120)) : ''}</span></a></li>`).join('') || `<li class="hint">No articles match. <a href="#new-${slugify(q)}">Create “${esc(q)}”</a></li>`;
+  $('#shint').innerHTML = head ? esc(head) : `${results.length} results · ↑↓ to move · Enter to open · Esc to close`;
+}
+function openSearch(q = '') { sq.value = q; sel = 0; if (!dlg.open) dlg.showModal(); runSearch(); sq.focus(); }
+sq.addEventListener('input', () => { sel = 0; runSearch(); });
+sq.addEventListener('keydown', e => {
+  if (e.key === 'ArrowDown') { sel = Math.min(sel + 1, results.length - 1); draw(); e.preventDefault(); }
+  if (e.key === 'ArrowUp') { sel = Math.max(sel - 1, 0); draw(); e.preventDefault(); }
+  if (e.key === 'Enter') { const r = results[sel]; if (r) { location.hash = 'wiki-' + r.a.slug; dlg.close(); } }
+});
+sr.addEventListener('click', e => { if (e.target.closest('a')) dlg.close(); });
+dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+$('#sbtn').onclick = () => openSearch();
+addEventListener('keydown', e => {
+  if ((e.key === 'k' && (e.metaKey || e.ctrlKey)) || (e.key === '/' && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName))) { e.preventDefault(); openSearch(); }
+});
+
+// ---------------- Link previews ----------------
+let peekEl, peekT;
+document.addEventListener('pointerover', e => {
+  const a = e.target.closest?.('[data-peek]'); if (!a || e.pointerType === 'touch') return;
+  clearTimeout(peekT);
+  peekT = setTimeout(() => {
+    const x = article(a.dataset.peek); if (!x || a.classList.contains('card')) return;
+    peekEl?.remove(); peekEl = document.createElement('div'); peekEl.className = 'peek';
+    peekEl.innerHTML = `<span class="k">${esc(x.category)}</span><b>${esc(x.title)}</b><p>${esc(x.summary || '')}</p>`;
+    document.body.append(peekEl);
+    const r = a.getBoundingClientRect(); const below = r.bottom + peekEl.offsetHeight + 12 < innerHeight;
+    peekEl.style.left = Math.min(innerWidth - peekEl.offsetWidth - 12, Math.max(12, r.left)) + 'px';
+    peekEl.style.top = (below ? r.bottom + 8 : r.top - peekEl.offsetHeight - 8) + 'px';
+  }, 350);
+});
+document.addEventListener('pointerout', e => { if (e.target.closest?.('[data-peek]')) { clearTimeout(peekT); peekEl?.remove(); peekEl = null; } });
+
+// ---------------- Toast ----------------
+function toast(msg) { const t = document.createElement('div'); t.className = 'peek'; t.style.cssText = 'left:50%;bottom:24px;top:auto;transform:translateX(-50%);width:auto'; t.textContent = msg; document.body.append(t); setTimeout(() => t.remove(), 2400); }
+
+// ---------------- Router ----------------
+async function route() {
+  cleanup(); peekEl?.remove(); if (dlg.open) dlg.close();
+  const h = decodeURIComponent(location.hash.slice(1)) || 'home';
+  let m, section = h.split('-')[0];
+  document.title = 'All the Heavens';
+  view.style.animation = 'none'; void view.offsetWidth; view.style.animation = '';
+  setFaction(null);
+  if (h === 'home') views.home();
+  else if (h === 'wiki') views.wiki();
+  else if ((m = /^wiki-(.+)$/.exec(h))) await views.article(m[1]);
+  else if ((m = /^edit-(.+)$/.exec(h))) await views.edit(m[1]);
+  else if ((m = /^new-(.+)$/.exec(h))) await views.edit(m[1], true);
+  else if ((m = /^cat-(.+)$/.exec(h))) views.category(m[1]);
+  else if (h === 'chronicle') views.chronicle();
+  else if (h === 'armory') views.armory();
+  else if ((m = /^armory-(.+)$/.exec(h))) await views.inspect(m[1]);
+  else if (h === 'brand') views.brand();
+  else if (/^az-/.test(h)) return;
+  else views.missing(h);
+  if (['edit', 'new', 'cat'].includes(section)) section = 'wiki';
+  document.querySelectorAll('.nav a').forEach(a => a.toggleAttribute('aria-current', a.dataset.s === section) || a.removeAttribute('aria-current'));
+  document.querySelectorAll('.nav a').forEach(a => a.dataset.s === section ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  scrollTo(0, 0);
+}
+
+{
+  try {
+    await boot();
+    $('#boot')?.remove();
+    addEventListener('hashchange', route);
+    await route();
+  } catch (err) {
+    view.innerHTML = `<section class="band"><div class="wrap"><h1>The archive did not load</h1><p class="lede">${esc(err.message)}</p><p class="muted ui">Serve this folder over HTTP (for example <code>npx serve site</code>); browsers block file:// fetches.</p></div></section>`;
+  }
+}

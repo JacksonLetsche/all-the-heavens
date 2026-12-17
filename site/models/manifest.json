@@ -1,0 +1,418 @@
+[
+  {
+    "id": "michael-class",
+    "title": "Michael-class dreadnought",
+    "faction": "Kingdom",
+    "article": "michael-class",
+    "scale": "70–150 miles",
+    "blurb": "The apex of human naval engineering: strategic annihilation and supreme command.",
+    "src": "models/michael-class.gltf.json",
+    "hotspots": [
+      {
+        "label": "Relativity weapon",
+        "text": "Most Michaels carry two spinal relativity weapons; The Indomitable carries four.",
+        "p": [
+          0,
+          -0.95,
+          8.6
+        ],
+        "link": "heavy-warship-weaponry"
+      },
+      {
+        "label": "Dorsal spires",
+        "text": "Command and SI galleries. The hull is rated for 70 to 150 miles.",
+        "p": [
+          0,
+          3.9,
+          0.6
+        ],
+        "link": "michael-class"
+      },
+      {
+        "label": "Broadside casemates",
+        "text": "Spine and broadside batteries, Kingdom Turret GWEs.",
+        "p": [
+          1.35,
+          0.1,
+          -2
+        ],
+        "link": "ballistics-in-space"
+      },
+      {
+        "label": "Drive bank",
+        "text": "Twin Cascade Engines of 6 to 10 Sig each feed the drives and the guns.",
+        "p": [
+          0,
+          0.1,
+          -10.1
+        ],
+        "link": "cascade-engine"
+      }
+    ],
+    "starter": true
+  },
+  {
+    "id": "rapier",
+    "title": "Rapier",
+    "faction": "Kingdom",
+    "article": "fighter-force",
+    "scale": "15.7 m",
+    "production": true,
+    "blurb": "The Kingdom’s hybrid superiority fighter: fusion drive, atmospheric thrust vectoring and deployable control surfaces.",
+    "src": "models/rapier.gltf.json",
+    "rig": "models/rapier.rig.json",
+    "hotspots": [],
+    "controls": [
+      {
+        "type": "group",
+        "label": "Flight controls"
+      },
+      {
+        "type": "slider",
+        "ch": "pitch",
+        "label": "Pitch",
+        "min": -1,
+        "max": 1,
+        "ends": [
+          "Nose down",
+          "Nose up"
+        ]
+      },
+      {
+        "type": "slider",
+        "ch": "roll",
+        "label": "Roll",
+        "min": -1,
+        "max": 1,
+        "ends": [
+          "Left",
+          "Right"
+        ]
+      },
+      {
+        "type": "slider",
+        "ch": "yaw",
+        "label": "Yaw",
+        "min": -1,
+        "max": 1,
+        "ends": [
+          "Left",
+          "Right"
+        ]
+      },
+      {
+        "type": "buttons",
+        "items": [
+          {
+            "label": "Centre controls",
+            "action": "centre"
+          },
+          {
+            "label": "Fly a demo",
+            "action": "demo"
+          }
+        ]
+      },
+      {
+        "type": "group",
+        "label": "Engines"
+      },
+      {
+        "type": "slider",
+        "ch": "throttle",
+        "label": "Throttle",
+        "min": 0,
+        "max": 1
+      },
+      {
+        "type": "toggle",
+        "ch": "afterburner",
+        "label": "Afterburner",
+        "dur": 1.2,
+        "also": [
+          "nozzles"
+        ]
+      },
+      {
+        "type": "slider",
+        "ch": "nozzles",
+        "label": "Nozzle petals",
+        "min": 0,
+        "max": 1
+      },
+      {
+        "type": "slider",
+        "ch": "intakes",
+        "label": "Intake shock cones",
+        "min": 0,
+        "max": 1
+      },
+      {
+        "type": "group",
+        "label": "Thrusters"
+      },
+      {
+        "type": "toggle",
+        "ch": "rcsdoors",
+        "label": "Arm RCS",
+        "dur": 1.2,
+        "note": "Opens the port doors. Stick inputs then fire the matching thrusters."
+      },
+      {
+        "type": "toggle",
+        "ch": "vtol",
+        "label": "VTOL doors",
+        "dur": 1.6
+      },
+      {
+        "type": "slider",
+        "ch": "vtolthrust",
+        "label": "VTOL thrust",
+        "min": 0,
+        "max": 1
+      },
+      {
+        "type": "group",
+        "label": "Configuration"
+      },
+      {
+        "type": "toggle",
+        "ch": "gear",
+        "label": "Landing gear",
+        "dur": 3.2
+      },
+      {
+        "type": "toggle",
+        "ch": "wingfold",
+        "label": "Fold wings",
+        "dur": 2.4
+      },
+      {
+        "type": "toggle",
+        "ch": "railguns",
+        "label": "Deploy railguns",
+        "dur": 1.8
+      },
+      {
+        "type": "hold",
+        "ch": "guns",
+        "label": "Fire guns (hold)"
+      },
+      {
+        "type": "toggle",
+        "ch": "lights",
+        "label": "Navigation lights",
+        "dur": 0.3
+      }
+    ],
+    "view": [
+      1.3,
+      0.5,
+      -0.55
+    ]
+  },
+  {
+    "id": "talon",
+    "title": "Talon",
+    "faction": "Nephilim",
+    "article": "nephilim-fighters",
+    "scale": "32.8 m",
+    "production": true,
+    "blurb": "The Nephilim air and space superiority fighter. Mourner muscle drives its control surfaces, and its thrust vectoring is exceptional.",
+    "src": "models/talon.gltf.json",
+    "rig": "models/talon.rig.json",
+    "hotspots": [],
+    "controls": [
+      {
+        "type": "group",
+        "label": "Flight controls"
+      },
+      {
+        "type": "slider",
+        "ch": "pitch",
+        "label": "Pitch",
+        "min": -1,
+        "max": 1,
+        "ends": [
+          "Nose down",
+          "Nose up"
+        ]
+      },
+      {
+        "type": "slider",
+        "ch": "roll",
+        "label": "Roll",
+        "min": -1,
+        "max": 1,
+        "ends": [
+          "Left",
+          "Right"
+        ]
+      },
+      {
+        "type": "slider",
+        "ch": "yaw",
+        "label": "Yaw",
+        "min": -1,
+        "max": 1,
+        "ends": [
+          "Left",
+          "Right"
+        ],
+        "invert": true
+      },
+      {
+        "type": "buttons",
+        "items": [
+          {
+            "label": "Centre controls",
+            "action": "centre"
+          },
+          {
+            "label": "Fly a demo",
+            "action": "demo"
+          }
+        ]
+      },
+      {
+        "type": "group",
+        "label": "Engine"
+      },
+      {
+        "type": "slider",
+        "ch": "throttle",
+        "label": "Throttle",
+        "min": 0,
+        "max": 1
+      },
+      {
+        "type": "group",
+        "label": "Systems"
+      },
+      {
+        "type": "system",
+        "id": "surfaces",
+        "label": "Control surfaces"
+      },
+      {
+        "type": "system",
+        "id": "vector",
+        "label": "Thrust vectoring"
+      },
+      {
+        "type": "system",
+        "id": "rcs",
+        "label": "RCS"
+      },
+      {
+        "type": "group",
+        "label": "Landing"
+      },
+      {
+        "type": "toggle",
+        "ch": "landing",
+        "label": "Landing claws",
+        "dur": 2.6
+      }
+    ],
+    "view": [
+      1.3,
+      0.5,
+      -0.55
+    ]
+  },
+  {
+    "id": "astrea-vulcanus",
+    "title": "Astrea Vulcanus",
+    "faction": "Kingdom",
+    "article": "astrea-vulcanus",
+    "scale": "40 million miles",
+    "blurb": "The Unassailable System: high command, head foundry, hyperstructure.",
+    "src": "models/astrea-vulcanus.gltf.json",
+    "hotspots": [
+      {
+        "label": "The star",
+        "text": "A compact Wolf-Rayet star at the heart of the structure, about 1.2 million Suns.",
+        "p": [
+          0,
+          0.95,
+          0
+        ],
+        "link": "astrea-vulcanus"
+      },
+      {
+        "label": "Dyson Ring Suite",
+        "text": "Rotating concentric rings from 3 stellar radii out, among the most beautiful sights in human space.",
+        "p": [
+          2.3,
+          0.4,
+          0.6
+        ],
+        "link": "astrea-vulcanus"
+      },
+      {
+        "label": "Eye of God",
+        "text": "Fired from a lighthouse-like structure near the peak; no known defense can block it.",
+        "p": [
+          0,
+          6.75,
+          0.25
+        ],
+        "link": "astrea-vulcanus"
+      },
+      {
+        "label": "Inner Galleries",
+        "text": "Home to 3 trillion people, and the seat of the High Council.",
+        "p": [
+          3,
+          3.2,
+          0.8
+        ],
+        "link": "kingdom-of-the-crown"
+      }
+    ],
+    "starter": true
+  },
+  {
+    "id": "abaddon",
+    "title": "Abaddon-class",
+    "faction": "Nephilim",
+    "article": "mourners",
+    "scale": "150–300 miles",
+    "blurb": "An Armorbearer’s flagship and monstrosity forge, grown and then armored.",
+    "src": "models/abaddon.gltf.json",
+    "hotspots": [
+      {
+        "label": "Quasar Core Lance",
+        "text": "A contained micro-quasar collimated into a beam. At very close range it can bisect a Michael.",
+        "p": [
+          0,
+          0,
+          9.6
+        ],
+        "link": "mourners"
+      },
+      {
+        "label": "Crystal armor",
+        "text": "The Glass Rain began when Renowned crystal shells first slipped the Whipple System.",
+        "p": [
+          0.2,
+          1.9,
+          0
+        ],
+        "link": "nephilim-arms-and-armor"
+      },
+      {
+        "label": "Living hull",
+        "text": "A Mourner grown to 150–300 miles; regenerates under its armor plates, powered by Paraspace.",
+        "p": [
+          1.7,
+          0,
+          -2.5
+        ],
+        "link": "nephilim-regrowth"
+      }
+    ],
+    "starter": true
+  }
+]
