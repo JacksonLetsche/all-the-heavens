@@ -49,7 +49,8 @@ writes `dist/`: public articles under `content/`, everything under `private/`.
 ## Hosting (Cloudflare Pages, free)
 1. Push this folder to a private GitHub repository.
 2. Cloudflare dashboard → Workers & Pages → Create → Pages → connect the repo.
-   Build command `node tools/build-site.mjs`, output directory `dist`.
+   Build command `node tools/build-site.mjs`, output directory `dist`, and add the
+   environment variable `SKIP_DEPENDENCY_INSTALL=1` (the build needs no packages).
 3. Zero Trust → Access → add a self-hosted application for `<site>/private/*`
    allowing only your email. Signed in, the site shows the writer's bible and
    turns on editing.
