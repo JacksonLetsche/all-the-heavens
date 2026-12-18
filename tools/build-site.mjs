@@ -3,6 +3,7 @@
 //   dist/private/         the writer's bible: every article plus a full index.
 //                         Protect /private/* with Cloudflare Access.
 // Usage: node tools/build-site.mjs   (Cloudflare Pages build command; output dir: dist)
+// The bible is left out unless INCLUDE_PRIVATE=1 is set. Only set it once /private/* is behind Cloudflare Access.
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
@@ -22,10 +23,12 @@ for (const f of fs.readdirSync(wiki).filter(f => f.endsWith('.md'))) {
   n++;
 }
 const node = process.execPath;
+const withPrivate = process.env.INCLUDE_PRIVATE === '1';
 execFileSync(node, ['tools/build-index.mjs', path.join(out, 'content'), path.join(out, 'content'), 'public'], { stdio: 'inherit' });
-execFileSync(node, ['tools/build-index.mjs', path.join(out, 'private'), path.join(out, 'private')], { stdio: 'inherit' });
+if (withPrivate) execFileSync(node, ['tools/build-index.mjs', path.join(out, 'private'), path.join(out, 'private')], { stdio: 'inherit' });
+else fs.rmSync(path.join(out, 'private'), { recursive: true, force: true });
 // Landing page for the bible: Access signs you in, then this sends you back into the site.
-fs.writeFileSync(path.join(out, 'private', 'index.html'), '<!DOCTYPE html><meta charset="utf-8"><title>Writer’s bible</title><meta http-equiv="refresh" content="0; url=../#wiki"><a href="../#wiki">Open the wiki</a>');
+if (withPrivate) fs.writeFileSync(path.join(out, 'private', 'index.html'), '<!DOCTYPE html><meta charset="utf-8"><title>Writer’s bible</title><meta http-equiv="refresh" content="0; url=../#wiki"><a href="../#wiki">Open the wiki</a>');
 // Cloudflare Pages: no caching of the bible at the edge.
 fs.writeFileSync(path.join(out, '_headers'), '/private/*\n  Cache-Control: private, no-store\n');
-console.log(`built ${out}: ${p} public of ${n} articles`);
+console.log(`built ${out}: ${p} public of ${n} articles; writer's bible ${withPrivate ? 'included under /private/' : 'left out'}`);

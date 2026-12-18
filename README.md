@@ -44,7 +44,8 @@ stand-ins for the procedural Blender ones; edit their colours in the configs.
 
 ## Public site and writer's bible
 Each article has `visibility: "public"` or `"private"`. `node tools/build-site.mjs`
-writes `dist/`: public articles under `content/`, everything under `private/`.
+writes `dist/`: public articles under `content/`. With `INCLUDE_PRIVATE=1` it also
+writes every article under `private/`; leave it unset until Access protects `/private/*`.
 
 ## Hosting (Cloudflare Pages, free)
 1. Push this folder to a private GitHub repository.
@@ -52,7 +53,8 @@ writes `dist/`: public articles under `content/`, everything under `private/`.
    Build command `node tools/build-site.mjs`, output directory `dist`, and add the
    environment variable `SKIP_DEPENDENCY_INSTALL=1` (the build needs no packages).
 3. Zero Trust → Access → add a self-hosted application for `<site>/private/*`
-   allowing only your email. Signed in, the site shows the writer's bible and
+   allowing only your email. Then add `INCLUDE_PRIVATE=1` to the Pages
+   environment variables and redeploy. Signed in, the site shows the writer's bible and
    turns on editing.
 4. Publishing from the browser: create a fine-grained GitHub token with
    Contents read/write on this repo only, and paste it in the editor's
