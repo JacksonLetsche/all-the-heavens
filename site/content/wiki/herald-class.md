@@ -14,7 +14,7 @@ source: "The Final Crusade worldbuilding document"
 
 **Fold sets:** Built by Plica Fold Systems (see [[chartered-companies|Chartered Companies]]).
 
-### Capabilities
+#### Capabilities
 - Massive signal amplification arrays
 
 - Hardened encryption complexes

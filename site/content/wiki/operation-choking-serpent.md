@@ -11,7 +11,7 @@ source: "The Final Crusade worldbuilding document"
 ---
 - **Goal:** Enter the throneworld system, destroy all [[nephilim|Nephilim]] fleets and stations, and strangle any possibility of escape—the serpent coiling around its prey.
 
-### Forces
+#### Forces
 - All [[michael-class|Michael-class]] hulls.
 
 - Multiple [[choir-class|Choir]] carriers, [[space-stations|Bastions]], Citadels, and massive escort fleets.
@@ -38,14 +38,14 @@ source: "The Final Crusade worldbuilding document"
 
 - From that point onward, no Nephilim ever successfully leaves the throneworld; the exit door is closed.
 
-## Operation: Operation Rip and Tear (Ground Phase, short and hyper-intense)
+## Operation Rip and Tear (ground phase, short and hyper-intense)
 
 - **Goal:** Destroy Nephilim power on the surface: giants, [[monstrosities|monstrosities]], altars, cult armies, and the six AA themselves.
 
-### Constraints
+#### Constraints
 - Orbital strikes are not ultimately effective against a large group of [[armorbearers|Armorbearers]], and layered anti-orbital batteries on the ground and in orbit must be neutralized by specialized insertion before a full assault can begin ([[technology-and-warfare|Technology and Warfare]], 6). Orbital fire can assist but not end the war.
 
-### Forces
+#### Forces
 - Elite army formations, all [[diaconate|Death’s Diaconate]] units, heavy armor, and atmospheric sorties from fighters/bombers (including [[crown-air-wing|the Bones]] in supporting roles).
 
 - **Duration:** Only a few [[dates-and-the-annum|Annums]], but of unmatched brutality.

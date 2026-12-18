@@ -39,7 +39,7 @@ source: "The Final Crusade worldbuilding document"
 
 - **Slang.** Crews call skeleton ships pews, short for empty pews, and their officers sextons, after the officer who keeps a church between services.
 
-| **Class** |** Skeleton hulls** |** Command crew** |** Hangar crew** |** Notes** |
+| **Class** | **Skeleton hulls** | **Command crew** | **Hangar crew** | **Notes** |
 | --- | --- | --- | --- | --- |
 | Michael | About 12 | 60–100 | 300–500 | The rarest skeleton hull. Most fly the missions the Navy expects to lose. |
 | [[radiance-class|Radiance]] | About 3,500 | 30–45 | 20–40 | Never a flagship. |

@@ -13,33 +13,18 @@ The Crown Air Wing is a set of squadrons that all act independently but are the 
 
 Across the Wing: 12 [[seraph-class|Seraphs]], 24 [[crusader-class|Crusaders]], and well over 144 pilots, since the Wing carries more than fighter pilots.
 
-### THE BONES
-Small Seraph-class carrier called *The Boneyard* acts as the exclusive carrier for the Bones Squadron. 
+## The Bones
+A small Seraph-class carrier, *The Boneyard*, is the exclusive carrier for the Bones Squadron.
 
-## Colloquial Designations & Informal Names
+### What they’re called
+The official title **Bones** is used in formal orders, written commendations, memorial rolls and inter-fleet coordination. Everyone else has their own names for them.
 
-The official title **Bones** is used in:
-
-- Formal orders
-
-- Written commendations
-
-- Memorial rolls
-
-- Inter-fleet coordination
-
-### I. INTERNAL SQUADRON USAGE (WHAT THEY CALL THEMSELVES)
-### The Bones, The Boys
-### II. FLEET & PILOT SLANG (WHAT OTHERS CALL THEM)
-These names circulate among carrier crews, logistics officers, and other squadrons.
-
-### The Bones, The Skulls, The White Angels, The Coffin Riders
-### “The Yellow Handles”
-Uncommon among logistics and command staff. Usually derogatory.
-
-### III. ENEMY DESIGNATIONS (NEPHILIM INTERCEPTED TRAFFIC)
-### “Thorned”
-This moniker is unknown but likely relates to the unique livery.
+| Who says it | Name | Notes |
+|---|---|---|
+| The squadron itself | The Bones, The Boys | |
+| Fleet and pilot slang | The Bones, The Skulls, The White Angels, The Coffin Riders | Heard among carrier crews, logistics officers and other squadrons |
+| Logistics and command staff | “The Yellow Handles” | Uncommon. Usually derogatory |
+| The Nephilim (intercepted traffic) | “Thorned” | Meaning unknown, but likely relates to the unique livery |
 
 ## The Bones Livery
 
@@ -60,174 +45,174 @@ Single pilot. No co-pilot. Twin engines running on small fusion reactors that ca
 
 ## Active Pilots
 
-**Virgil —** ***Squadron Lead (Bones One)***
+### Virgil
+*Squadron Lead (Bones One)*
 
-### Name: Gaius Hale
-**Appearance:** average height, buzzcut and white stubble
+- **Name:** Gaius Hale
+- **Appearance:** average height, buzzcut and white stubble
+- **Role:** Command and cohesion
+- **Wingman:** Baldr
 
-**Role:** Command and cohesion
-
-**Wingman:** Baldr
-### Personality
+#### Personality
 Virgil is a natural-born leader whose authority never feels forced. He is widely read in classical literature—epics, philosophy, ancient military treatises—and frequently quotes them, though never pretentiously. His leadership style is calm, measured, and deeply human. He listens more than he speaks, and when he does speak, people tend to comply without argument.
 
-### Flying Style
+#### Flying Style
 Deliberate, composed, and anticipatory. Virgil does not react, rather he positions himself so reactions are unnecessary. He excels at formation leadership, battle pacing, and knowing when to commit or disengage. Rarely the highest kill count, but almost always the reason the squadron survives intact.
 
-**Baldr —** ***Defensive Lead / Senior Pilot (Bones Two)***
+### Baldr
+*Defensive Lead / Senior Pilot (Bones Two)*
 
-### Name: Erik Faulk
-**Appearance**: bald with some scarring around the neck
+- **Name:** Erik Faulk
+- **Appearance:** bald with some scarring around the neck
+- **Role:** Squadron shield and rear-guard
+- **Wingman:** Virgil
 
-**Role:** Squadron shield and rear-guard
-
-**Wingman:** Virgil
-### Personality
+#### Personality
 Quiet, deeply responsible, and dryly funny. Bald early in his career, he embraced the callsign without comment. His understated humor stabilizes the squadron under stress. He is the oldest of the group and takes responsibility for the motley gang.
 
-### Flying Style
+#### Flying Style
 Defensive mastery, disengagement under fire, and damage mitigation. Famous for returning with extreme battle damage and still landing safely. Frequently takes fire for squadmates.
 
-**Gimbal —** ***Stability Anchor***
+### Gimbal
+*Stability Anchor*
 
-### Name: Gideon Vance
-**Appearance:** shorter with blond hair and kinder eyes than one would expect from a top-of-the-line pilot
+- **Name:** Gideon Vance
+- **Appearance:** shorter with blond hair and kinder eyes than one would expect from a top-of-the-line pilot
+- **Role:** Emotional backbone and contingency specialist
+- **Wingman:** High Dive
 
-**Role:** Emotional backbone and contingency specialist
-
-**Wingman:** High Dive
-### Personality
+#### Personality
 Unfailingly calm and encouraging. Knows failure procedures as second nature and talks pilots through emergencies with measured clarity.
 
-### Flying Style
+#### Flying Style
 Technically flawless and conservative, but decisive. Prevents bad situations from becoming disasters. Emotional backbone of the squadron with the ability to talk any pilot off a cliff, no matter the severity. Knows all contingencies and operations.
 
-**Blackbird —** ***Precision Specialist (Bones Six)***
+### Blackbird
+*Precision Specialist (Bones Six)*
 
-### Name: Hans Dietrich
-**Role:** Surgical strikes and timing
-### Background
-**Wingman:** Runner
+- **Name:** Hans Dietrich
+- **Role:** Surgical strikes and timing
+- **Wingman:** Runner
 
-### Personality
+#### Personality
 Quiet, exacting, and deeply methodical. Blackbird approaches flying the way a watchmaker approaches machinery. His discipline extends beyond gunnery into power usage, vector selection, comms timing, and formation spacing. He was promoted alongside Runner due to unmistakable talent, despite lacking the same bravado. He has never been known to make a mistake.
 
-### Flying Style
+#### Flying Style
 Immaculate control. Blackbird flies with minimal wasted motion, minimal thrust variance, and near-perfect shot discipline. His kills are clean, efficient, and often surgical. Rarely damaged, rarely surprised.
 
-**Runner —** ***Assault Wildcard (Bones Seven)***
+### Runner
+*Assault Wildcard (Bones Seven)*
 
-### Name: Charles Marshal
-**Role:** High-risk penetration and decisive action
+- **Name:** Charles Marshal
+- **Role:** High-risk penetration and decisive action
+- **Wingman:** Blackbird
+- **Background:** If there is a gap, however suicidal it looks, he assumes he can fit a ship through it. He knows the limits of his aircraft, mostly because he’s constantly riding them.
 
-**Wingman:** Blackbird
-**Background:** If there is a gap, however suicidal it looks, he assumes he can fit a ship through it. He knows the limits of his aircraft, mostly because he’s constantly riding them.
-
-### Personality
+#### Personality
 Bold, unpredictable, and fearless. Will discard doctrine when a daring solution presents itself. Runner treats risk the way most pilots treat turbulence, noticed but basically irrelevant. Under the bravado sits a hard, almost ascetic sense of duty, and it does weigh on him even if he never lets it show. If someone has to flip the coin and see if the Lord lets it land on its edge, it might as well be him.
 
-### Flying Style
+#### Flying Style
 Limit-pushing to the extreme, unconventional, and aggressive. He dives for low-probability, high-payoff windows that have no right to ever work out, blindside merges, reactor-slit gun passes, threading between friendly fire cones. More conservative pilots would not even call out the stuff he goes for, let alone commit to. His attack runs are violent, fluid improvisations that turn chaos into narrow survivable corridors, and he exits fights either pristine or missing half his paint and a wing, with the kill-feed lit up and the rest of the squadron wondering how, again, he is still alive.
 
-**BBL —** ***Close-In Specialist***
+### BBL
+*Close-In Specialist*
 
-### Name: Blaize Locke
-**Appearance:** tan with wavy black hair and an easygoing smirk
+- **Name:** Blaize Locke
+- **Appearance:** tan with wavy black hair and an easygoing smirk
+- **Role:** Proximity pressure and denial
+- **Wingman:** Hound Dog
 
-**Role:** Proximity pressure and denial
-
-**Wingman:** Hound Dog
-### Personality:
+#### Personality
 Relaxed, irreverent, and deeply confident. BBL has an unnerving habit of flying *extremely* close to other craft—friendly or hostile. He jokes constantly, even in combat, but is deadly serious about protecting his wingmen.
 
-### Flying Style
+#### Flying Style
 Tail-hugging predator. BBL thrives in close formation chaos, sitting just off another pilot’s engines where targeting solutions break down. Exceptional spatial awareness. Terrifying at short range.
 
-**High Dive —** ***Vertical Engagement Specialist** *
+### High Dive
+*Vertical Engagement Specialist*
 
-### Name: Alton Pendel
-**Appearance:** tall and thinner with long features
+- **Name:** Alton Pendel
+- **Appearance:** tall and thinner with long features
+- **Role:** Altitude dominance
+- **Wingman:** Gimbal
 
-**Role:** Altitude dominance
-
-**Wingman:** Gimbal
-### Personality
+#### Personality
 Ironically afraid of heights when standing still, utterly fearless at speed. High Dive is thoughtful, slightly anxious off-duty, and razor-focused in the cockpit. He trusts engines more than gravity.
 
-### Flying Style
+#### Flying Style
 Extreme vertical profiles. High Dive prefers steep insertion angles, high-speed dives, and energy-conversion attacks. Excels at hit-and-run strikes from unexpected angles, often rejoining formation from similarly unexpected vectors.
 
-**Kong —** ***Brawler***
+### Kong
+*Brawler*
 
-### Name: Titus Laudor
-**Appearance:** hairy man with a big smile, taller, but muscular enough to tear a man in half longways
+- **Name:** Titus Laudor
+- **Appearance:** hairy man with a big smile, taller, but muscular enough to tear a man in half longways
+- **Role:** Chaos induction
+- **Wingman:** Pinball
 
-**Role:** Chaos induction
-
-**Wingman:** Pinball
-### Personality
+#### Personality
 Good-natured, physically large, and endlessly amused by small things—most famously bananas. Kong is emotionally steady, rarely rattled, and acts as a morale anchor for the squadron.
 
-### Flying Style
+#### Flying Style
 Brute-force interception. Kong uses aggressive acceleration, collision-risk maneuvers, and intimidation. He will shove enemy formations apart through sheer presence and momentum despite flying a starfighter.
 
-**Hound Dog —** ***Tracker***
+### Hound Dog
+*Tracker*
 
-### Name: Caleb Vossler
-**Appearance:** average sized man with firm brows, poised stance
+- **Name:** Caleb Vossler
+- **Appearance:** average sized man with firm brows, poised stance
+- **Role:** Persistent pursuit
+- **Wingman:** BBL
 
-**Role:** Persistent pursuit
-
-**Wingman:** BBL
-### Personality
+#### Personality
 Proud and relentless. Once Hound Dog locks onto a target, he will follow it across half a battlespace if necessary.
 
-### Flying Style
+#### Flying Style
 Extended pursuit. Exceptional at tracking damaged or fleeing craft, exploiting micro-errors over time.
 
-**Rico —** ***Overkill Specialist** *
+### Rico
+*Overkill Specialist*
 
-### Name: Ulrich Brandt
-**Appearance:** black hair and a grin that is missing a few prominent teeth
+- **Name:** Ulrich Brandt
+- **Appearance:** black hair and a grin that is missing a few prominent teeth
+- **Role:** Firepower saturation
+- **Wingman:** Tax
 
-**Role:** Firepower saturation
-
-**Wingman:** Tax
-### Personality
+#### Personality
 Loud, enthusiastic, and unapologetically excessive. Rico believes that if a problem exists, it should be buried under fire until it no longer does.
 
-### Flying Style
+#### Flying Style
 Maximum output. Rico fires more than necessary and does so aggressively. He suppresses, saturates, and overwhelms enemy defenses, creating openings for others.
 
-**Pinball —** ***Debris-Field Specialist***
+### Pinball
+*Debris-Field Specialist*
 
-### Name: Boone Hollaway
-**Appearance:** mustache and short brown hair that might fit better in a saddle and chaps
+- **Name:** Boone Hollaway
+- **Appearance:** mustache and short brown hair that might fit better in a saddle and chaps
+- **Role:** Environmental combat
+- **Wingman:** Kong
 
-**Role:** Environmental combat
-
-**Wingman:** Kong
-### Personality
+#### Personality
 Adaptive, creative, and nearly impossible to fluster.
 
-### Flying Style
+#### Flying Style
 Chaos exploitation. Pinball treats debris fields, wreckage clouds, and battle detritus as terrain rather than hazards. He uses obstacles to mask movement and break enemy targeting.
 
-**Tax —** ***Logistics** &** Ammunition Control***
+### Tax
+*Logistics & Ammunition Control*
 
-### Name: Luther Krauss
-**Appearance:** very short, flawlessly cut blonde hair, stern features, and permanently furrowed eyebrows
+- **Name:** Luther Krauss
+- **Appearance:** very short, flawlessly cut blonde hair, stern features, and permanently furrowed eyebrows
+- **Role:** Resource discipline
+- **Wingman:** Rico
 
-**Role:** Resource discipline
-
-**Wingman:** Rico
-### Personality
+#### Personality
 Dry, meticulous, and obsessed with numbers. Tax knows exactly how many rounds he has fired, how many remain, and how many kills those rounds *should* statistically produce.
 
-### Flying Style
+#### Flying Style
 Hyper-efficient engagement. Tax never fires unnecessarily. His shots are deliberate, timed, and cost-effective. Often still combat-capable long after others would be.
 
-### Squadron Balance Summary
+## Squadron Balance Summary
 - **Command:** Virgil
 
 - **Survivability:** Baldr, Gimbal
@@ -240,5 +225,5 @@ Hyper-efficient engagement. Tax never fires unnecessarily. His shots are deliber
 
 - **Spatial Mastery:** High Dive, Pinball
 
-### VI. UNOFFICIAL SQUADRON MOTTO
-### “Close enough is close enough.”
+## Unofficial Squadron Motto
+> “Close enough is close enough.”

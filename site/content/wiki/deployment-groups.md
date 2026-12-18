@@ -11,20 +11,20 @@ source: "The Final Crusade worldbuilding document"
 
 Fleets and ships are identified by layers, starting with the name of the armada they are attached to. Each formation is numbered within its parent, and numbers are designations, not counts. When a formation is destroyed or disbanded, its number is retired until the Navy chooses to reissue it, so a Battle Fleet that holds five Strike Fleets might number them 2, 4, 7, 9, and 11, and Line Squadrons run past five the same way. All numerical assignments are said without periods. The naming convention is as follows:
 
-### Grand Armada
+#### Grand Armada
 - The Knight Grand Armada
 
-### Battle Fleet
+#### Battle Fleet
 - Knight Battle Fleet 2
 
 - Second Battle Fleet in the Knight Grand Armada
 
-### Strike Fleet
+#### Strike Fleet
 - Knight Strike Fleet 6.2
 
 - Sixth Strike Fleet, Second Battle Fleet in the Knight Grand Armada
 
-### Line Squadron
+#### Line Squadron
 - Knight Line Squadron 7.6.2
 
 - Seventh Line Squadron, Sixth Strike Fleet, Second Battle Fleet in the Knight Grand Armada
@@ -33,8 +33,7 @@ And so on.
 
 ## Heavy Fleets
 
-1. **Grand Armada **
-
+### 1. Grand Armada
 a. A strategic war mass deployed across a theater.
 
 b. Ten Grand Armadas exist across the Kingdom’s Navy:
@@ -65,8 +64,7 @@ xi. 40-50 million [[lamplighter-class|Lamplighter-class]]
 
 xii. 1.25-1.5 million [[winch-class|Winch-class]]
 
-2. **Battle Fleet**
-
+### 2. Battle Fleet
 a. Sizable package sent when a large force is required, often deployed across a sector or multiple systems
 
 i. 25 Michaels
@@ -93,8 +91,7 @@ xi. 4-5 million Lamplighters
 
 xii. 125,000-150,000 Winches
 
-3. **Strike Fleet**
-
+### 3. Strike Fleet
 a. Smaller but still high-powered single-system fleet
 
 i. 5 Michaels
@@ -121,8 +118,7 @@ xi. 800,000-1,000,000 Lamplighters
 
 xii. 25,000-30,000 Winches
 
-4. **Line Squadron**
-
+### 4. Line Squadron
 a. Michael-led single-system fleet
 
 i. 1 Michael
@@ -149,8 +145,7 @@ xi. 160,000–200,000 Lamplighters
 
 xii. 5,000–6,000 Winches
 
-5. **Task Force**
-
+### 5. Task Force
 a. Average capital-ship-led fleet
 
 i. 1-10 Radiance
@@ -167,8 +162,7 @@ vi. Limited supply tail
 
 vii. Warden only if mission requires denial support
 
-6. **Strike Element**
-
+### 6. Strike Element
 a. Small, high mobility fleet designed for quick insertion/exfil and data capture
 
 i. 1 Radiance or 1 Cathedral
@@ -183,8 +177,7 @@ v. 5 Seraphs and optional logistics support
 
 ## Escort Fleets
 
-1. **Escort Fleet**
-
+### 1. Escort Fleet
 a. High density escort detachment
 
 i. 1 Radiance 
@@ -199,8 +192,7 @@ v. 1–3 recon ships
 
 vi. 50 Seraphs
 
-2. **Escort Group**
-
+### 2. Escort Group
 a. Low density escort detachment
 
 i. 1-4 Steeples
@@ -213,8 +205,7 @@ iv. 1 Gull or 5 Spotlights
 
 ## Carrier Fleets
 
-1. **Carrier Armada**
-
+### 1. Carrier Armada
 a. Mass fighter deployment for large-scale fleet movements and attacks across sectors
 
 i. 500-1,000 Seraph-class carriers
@@ -225,8 +216,7 @@ iii. 5-50 Choirs
 
 iv. Attached recon, supply, and recovery elements
 
-2. **Carrier Squadron**
-
+### 2. Carrier Squadron
 a. Single system fighter deployment
 
 i. 5-25 Seraph-class carriers
@@ -239,8 +229,7 @@ iv. 1 recon ship
 
 ## Insertion Fleets
 
-1. **Assault Fleet**
-
+### 1. Assault Fleet
 a. Ground invasion force
 
 i. 25-70 Basilicas
@@ -255,8 +244,7 @@ v. 15-30 Steeples for overwatch and orbital fire support
 
 vi. 50-80 Crusaders as escorts and orbital fire support
 
-2. **Landing Group**
-
+### 2. Landing Group
 a. Reinforcements or smaller insertion group
 
 i. 1 Basilica
@@ -269,8 +257,7 @@ iv. 4-10 Crusaders as escorts and orbital fire support
 
 ## Reconnaissance
 
-1. **Observation Element**
-
+### 1. Observation Element
 a. Usually attaches to large fleets rather than acting alone
 
 i. 25–100 Herald ships
@@ -281,8 +268,7 @@ iii. 50–200 Gulls
 
 iv. 100–300 Spotlights
 
-2. **Patrol Group**
-
+### 2. Patrol Group
 a. Based out of a station or larger fleet
 
 i. 1 Herald

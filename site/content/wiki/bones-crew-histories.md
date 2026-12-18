@@ -11,7 +11,7 @@ The public roster of [[crown-air-wing|the Bones]] keeps callsigns, names, looks,
 
 ## The full-crown aces
 
-Only two pilots ever achieved a full crown. David Crowley, and Charles Marshal. Crowley was credited with 648 kills before he died. He had a few callsigns, but after intercepting a [[nephilim|Nephilim]] transmission, one name stuck. Scourge. He, at his peak, was worth nearly a full escort of Crusader-class ships *on his own* when going against enemy sub-capital ships*.* Scourge was known to rout full enemy task forces just by his appearance.
+Only two pilots ever achieved a full crown. David Crowley, and Charles Marshal. Crowley was credited with 648 kills before he died. He had a few callsigns, but after intercepting a [[nephilim|Nephilim]] transmission, one name stuck. Scourge. He, at his peak, was worth nearly a full escort of Crusader-class ships *on his own* when going against enemy sub-capital ships. Scourge was known to rout full enemy task forces just by his appearance.
 
 Charles was a different beast, and many military historians argue over which pilot would win against the other in a fair fight, but most side with Marshal. Marshal had a lifetime kill count of 696 and was known for his incredible skill at the sticks and his unmatchable knowledge of his airframe, where each part of it was and would need to be in any scenario, allowing him to fly in virtually any situation and be able to survive and succeed. His high risk-tolerance and obsessive training mixed with natural talent to create one of if not the greatest pilot the Kingdom ever saw.
 

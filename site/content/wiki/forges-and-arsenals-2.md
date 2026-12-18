@@ -26,7 +26,7 @@ source: "The Final Crusade worldbuilding document"
 
 - **Makes.** A Michael in about six weeks, and the heavy hulls the forward fleets lose most.
 
-### History
+#### History
 - It was lost around 5790, when the front collapsed through the Spokelands in the [[desperation-wars|Desperation Wars]], and the [[nephilim|Nephilim]] gutted its decks into a bio-refinery.
 
 - It changed hands several times during the [[operation-pendulum|Pendulum]], with each side wrecking what the other had rebuilt.
@@ -57,12 +57,12 @@ source: "The Final Crusade worldbuilding document"
 
 - **Where.** The Sol system, in the Reichlands. It fed first on Mercury and consumed it over its first centuries.
 
-### History
+#### History
 - It was lit around 3950, before unification. Large-scale automated foundry technology was invented here, the advance that let Astrea Vulcanus be built, and with her the megastructures and great capital ships that followed. Every later forge copies its decks.
 
 - It was the first structure to use a [[cascade-engine|Cascade Engine]] as the heat of the forge itself, not only for power. One engine powers the station. A second, open on one side, pours its output straight onto the forge. The Censer’s coals descend from it.
 
-### Makes
+#### Makes
 - **Cascade Engines.** It is one of the three places built to make them, with Vesta and Astrea Vulcanus.
 
 - **Foundry seeds.** Compact foundry cores that [[scaffold-class|Scaffold-class]] ships carry to set up a yard anywhere. The Blacksmith Campaign rebuilt the industry of retaken systems from Oven seeds.
@@ -288,7 +288,7 @@ The Eagle Sector, known for weapons and ammunition production, holds the Kingdom
 
 ## At a Glance
 
-| **Site** |** Type** |** Where** |** Makes** |
+| **Site** | **Type** | **Where** | **Makes** |
 | --- | --- | --- | --- |
 | Astrea Vulcanus | Star forge, engine works, seat of the [[kingdom-of-the-crown|High Council]] | Reichlands, Core | Everything, Michaels in days |
 | Castor and Pollux | Twin star forge | Motherlands, Outer Core | Radiances and Cathedrals; a Michael in about three weeks |

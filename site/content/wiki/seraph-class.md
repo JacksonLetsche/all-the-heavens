@@ -10,7 +10,7 @@ source: "The Final Crusade worldbuilding document"
 ---
 **Carries:** Hundreds to thousands of [[fighter-force|starfighters]] 
 
-### Design (latest build)
+#### Design (latest build)
 - **Hull:** an angled, almost naval prow flows into a flat hull of constant width from the end of the prow to the stern. The prow’s stem line continues as a lifted centerline across the top and belly, and a slight raised facet runs the length of each side. The hull is smooth, with no greebles beyond [[whipple-system|Whipple]] seams.
 
 - **Bridge:** a small bridge built into the nose behind a single window styled like a B-2’s cockpit glass, with any bridge bump aft of the first two nose cannons.

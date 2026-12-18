@@ -9,10 +9,10 @@ children: ["operation-starblight","nine-day-siege","knights-of-the-staff","drown
 infobox: {"Span":"11000–c. 11892"}
 source: "The Final Crusade worldbuilding document"
 ---
-### Strategic Situation
+## Strategic Situation
 - 10987: The **[[nephilim|Nephilim]] throneworld**, Bashan, is located; the war shifts from generalized attrition to a focused encirclement.
 
-### Theaters
+## Theaters
 1. **Probing into Nephilim territory**
 
 - Systems directly feeding the throneworld.

@@ -9,7 +9,7 @@ aliases: ["Patient Zero Catastrophe and Recapture","Patient Zero"]
 infobox: {"Location":"The Spokelands, Upriver","Date":"c. 5750","Era":"Era III"}
 source: "The Final Crusade worldbuilding document"
 ---
-- [[michael-class|Michael‑class]] *Lead Chariot*, later renamed* Patient Zero*, anchors a critical [[operation-upriver|Upriver]] sector during the Kingsman Bay Campaign.
+- [[michael-class|Michael‑class]] *Lead Chariot*, later renamed *Patient Zero*, anchors a critical [[operation-upriver|Upriver]] sector during the Kingsman Bay Campaign.
 
 - Coordinated [[nephilim|Nephilim]] strike, multiple ships delivering plagues and [[monstrosities|abominations]], kills the entire crew and leaves the hull adrift and infested.
 

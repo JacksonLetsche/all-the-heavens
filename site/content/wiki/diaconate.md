@@ -8,7 +8,8 @@ featured: true
 aliases: ["Diaconate","Death’s Diaconate","Deacons","Deacon"]
 source: "The Final Crusade worldbuilding document"
 ---
-### Elite Knights of the Kingdom
+*Elite Knights of the Kingdom.*
+
 ## Diaconate Ranking
 
 - **Deacon**: standard operative.
@@ -65,7 +66,7 @@ source: "The Final Crusade worldbuilding document"
 
 - Led by a Senior Deacon
 
-## I. IDENTITY AND PURPOSE
+## I. Identity and Purpose
 
 Death’s Diaconate exists as the **highest expression of human martial discipline**, not as an experiment in transhumanism, hero worship, or ritualized violence.
 
@@ -85,9 +86,9 @@ They are:
 
 They are deployed when failure is unacceptable and when conventional forces would suffer catastrophic loss, especially against [[armorbearers|Armorbearers]].
 
-## II. RECRUITMENT AND ELIGIBILITY
+## II. Recruitment and Eligibility
 
-### A. Eligibility
+#### A. Eligibility
 To be considered:
 
 - Male
@@ -112,9 +113,9 @@ Candidates are most often drawn from:
 
 - Rarely, but occasionally recruited directly out of basic training
 
-## III. ENHANCEMENT PROCEDURES
+## III. Enhancement Procedures
 
-### A. Doctrine of Enhancement
+#### A. Doctrine of Enhancement
 Enhancements exist solely to allow Deacons to:
 
 - Safely wear their armor
@@ -125,7 +126,7 @@ Enhancements exist solely to allow Deacons to:
 
 There is **no genetic modification**, no attempt to exceed human nature, and no ideological interest in transhumanism. The armor itself provides significant boosts to all abilities, and the surgeries exist only to be able to survive the armor.
 
-### B. Medical Reality
+#### B. Medical Reality
 - Procedures are standardized and well-understood
 
 - Mortality is *rare*
@@ -152,9 +153,9 @@ C. Liturgical Conditioning
 
 - Mechanical effect: AA fear/illusion powers are downgraded from “unit‑breaking” to “disorienting” against Deacons unless combined with other pressures.
 
-## IV. ARMOR SYSTEMS
+## IV. Armor Systems
 
-### A. Basic Characteristics
+#### A. Basic Characteristics
 Diaconate armor is best described as **heavy powered armor**, engineered for survivability and dominance in combat.
 
 **Appearance (in progress):** built for power and presence. A broad-shouldered, oversized frame of interlocking tech-armor plates conformed to the anatomy beneath, with no large backpack; the armor’s systems show on the plates themselves. A crusader-style helm crowned with bright steel spikes, a crown of thorns. Black and gold, for now.
@@ -209,7 +210,7 @@ Capabilities include:
 
 - Otherwise acts as a second set of eyes and mind that allow the Deacon to focus on the immediate.
 
-### B. Special Armor Types
+#### B. Special Armor Types
 
 - The Standard Frame
 
@@ -259,7 +260,7 @@ Capabilities include:
 
 - Slightly heavier chest and helm.
 
-### C. Fallen Armor Doctrine
+#### C. Fallen Armor Doctrine
 If armor is recovered after a Deacon’s death:
 
 - It is transported to Earth
@@ -270,9 +271,9 @@ If armor is recovered after a Deacon’s death:
 
 The armor is not reused, and the SI is either retired or acts as a record keeper for the deceased and provides information about their life to those who wish to learn or honor the fallen.
 
-## V. ARMAMENT DOCTRINE
+## V. Armament Doctrine
 
-### A. Weapons
+#### A. Weapons
 Deacons carry weapons far heavier than standard infantry issue:
 
 - Scaled-down capital-ship GWEs designed to fire rounds at excessive speed. High-mass bullets combine with this to create hypersonic sledgehammers capable of punching through staunch armor. They are expensive, difficult to produce, and impossible to handle well without a Deacon’s enhanced abilities, and are thus not standard issue to all troops, only to the Diaconate.
@@ -301,7 +302,7 @@ Deacons carry weapons far heavier than standard infantry issue:
 
 - Incendiary
 
-### B. Melee Combat
+#### B. Melee Combat
 - Deacons carry dedicated melee weapons
 
 - Swords or daggers as personal preference, always in the Spike model (a weapon shaped to imitate the cross) in case of AA contact.
@@ -324,9 +325,9 @@ When close combat is unavoidable, Deacons often:
 
 - Use overwhelming physical power
 
-## VI. TRAINING AND SQUAD DOCTRINE
+## VI. Training and Squad Doctrine
 
-### A. Training Philosophy
+#### A. Training Philosophy
 Training is exhaustive and uncompromising.
 
 Each Deacon must:
@@ -337,12 +338,12 @@ Each Deacon must:
 
 - Be capable of assuming leadership instantly
 
-### B. Squad Authority
+#### B. Squad Authority
 Squads operate with **exceptional autonomy**.
 
-## VII. VOWS, DISCIPLINE, AND LAW
+## VII. Vows, Discipline, and Law
 
-### A. Term of Service
+#### A. Term of Service
 Service is bound to a **24-Annum term**, barring:
 
 - Death
@@ -357,7 +358,7 @@ Upon completion, a Deacon may:
 
 Many choose the latter. Some choose life beyond war. Both paths are respected. Some struggle to readjust to a life they didn’t have, but many find a way to move on.
 
-### B. Vow Enforcement
+#### B. Vow Enforcement
 Discipline within the Diaconate is absolute.
 
 - **Minor infractions**: severe punishment, correction, or reassignment
@@ -374,12 +375,12 @@ The squad is granted full authority to:
 
 His armor is burned in a foundry upon his death.
 
-### C. Nature of the Vow
+#### C. Nature of the Vow
 - The Diaconate’s vow is a vow of service, not a ladder to holiness. A Deacon earns nothing toward salvation by keeping it.
 
 - The unmarried requirement is practical, following the Holy Text on undivided devotion (1 Cor 7:32–35). It is not a claim that the unmarried life is holier.
 
-## VIII. DEPLOYMENT DOCTRINE
+## VIII. Deployment Doctrine
 
 Death’s Diaconate is deployed when:
 
@@ -399,7 +400,7 @@ They are typically delivered via **[[dominion-class|Dominion-class]] dropships**
 
 Their arrival often marks the tipping point of a conflict, where the day is won or lost.
 
-## IX. CULTURAL REALITY
+## IX. Cultural Reality
 
 Within the Diaconate, it is understood:
 

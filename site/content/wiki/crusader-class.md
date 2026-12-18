@@ -8,10 +8,10 @@ aliases: ["Crusader-class","Crusaders"]
 infobox: {"Motto":"Deus Vult","Role":"Light Escort / Anti-Fighter Warfare","Length":"800 meters – 3 miles","Rarity":"853 million hulls"}
 source: "The Final Crusade worldbuilding document"
 ---
-### Definition
+#### Definition
 Crusader-class vessels exist to protect larger warships from asymmetric threats, particularly [[fighter-force|starfighters]] and drone swarms.
 
-### Characteristics
+#### Characteristics
 - Exceptional maneuverability
 
 - Dense anti-fighter [[ballistics-in-space|GWE]] and ballistic grids
@@ -24,5 +24,5 @@ Crusader-class vessels exist to protect larger warships from asymmetric threats,
 
 - Carries an embarked boarding-defense detachment besides its own crew
 
-### Doctrine
+#### Doctrine
 Crusader-class ships avoid engagement with heavier vessels unless necessary. Their purpose is protection.

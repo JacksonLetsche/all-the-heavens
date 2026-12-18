@@ -11,34 +11,34 @@ Everything the [[nephilim|Nephilim]] wear and carry is built for their six finge
 
 ## Crystal Armor
 
-### Construction
+#### Construction
 - Bio-smiths grow the outer layer as a super-hard crystal, a blend of metal and growth.
 
 - Each piece is grown whole: one crystal for the breastplate, one for the backplate, one for the right pauldron, and so on. Every piece looks like a single crystal rather than a conglomeration of many.
 
 - The crystals are extremely strong.
 
-### Color
+#### Color
 - Color shows a soldier’s Court and squad: each Court wears its seat’s color family, and squads within it are told apart by shade (see 11. Military Organization). Rank is etched into the plates rather than shown by color (see Helmets and Markings). A soldier’s armor is usually a single color, much as a Kingdom soldier’s armor is largely one color.
 
-### Paraspace tie and enhancement
+#### Paraspace tie and enhancement
 - The crystal is not alive the way flesh is, so its tie to [[paraspace|Paraspace]] is drastically weaker than a [[mourners|Mourner]]’s, and it vents drastically less damage into Paraspace.
 
 - The tie still enhances the wearer, noticeably but not dramatically. It strengthens his minor sorcery and raises his strength, speed, reaction time, focus, and the like.
 
 - The enhancement depends on the armor’s cohesion. New armor gives the full effect; damaged armor gives less, and badly damaged armor gives none.
 
-### Sense of the squad
+#### Sense of the squad
 - The tie is too weak to share sight or speech, so squads use radios and communicate normally.
 
 - It does give each soldier a close-range sense of his fellows, so he can perceive them nearby when all his other senses fail him.
 
-### Feeding the armor
+#### Feeding the armor
 - The armor is parasitic. A soldier can supercharge it, and his own abilities, by feeding it his own life force.
 
 - The enhancement grows for a short while, but the armor eats him alive, draining him over a short period.
 
-### Heat
+#### Heat
 - The armor does not run hot, though Nephilim weapons may.
 
 ## Helmets and Markings

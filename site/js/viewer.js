@@ -45,7 +45,7 @@ export class Viewer {
     this.renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false, preserveDrawingBuffer: !!opts.capture });
     this.renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
     this.renderer.toneMapping = THREE.ACESFilmicToneMapping; this.renderer.toneMappingExposure = 1.0;
-    this.renderer.setClearColor(getComputedStyle(el).getPropertyValue('--stage').trim() || '#121316');
+    this.renderer.setClearColor(0x010102); // near black; the stage's colour comes from the CSS glow layered over it
     el.prepend(this.renderer.domElement);
     this.scene = new THREE.Scene();
     this.camera = new THREE.PerspectiveCamera(opts.fov || 35, 1, 0.01, 5000);
@@ -94,11 +94,6 @@ export class Viewer {
     if (!gltf) { gltf = tagKeys(await loader.loadAsync(src, e => onProgress?.(e))); cache.set(src, gltf); }
     this.setObject(gltf.scene.clone(true));
     return this.model;
-  }
-  async loadFile(file) {
-    const buf = await file.arrayBuffer();
-    const gltf = tagKeys(await new Promise((res, rej) => loader.parse(buf, '', res, rej)));
-    this.setObject(gltf.scene); return this.model;
   }
   setObject(obj) {
     if (this.model) this.scene.remove(this.model);

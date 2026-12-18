@@ -49,7 +49,7 @@ const views = {
         <div class="eras">${eraRows()}</div>
       </div></section>
       <section class="band" style="background:var(--hull);border-block:1px solid var(--steel)"><div class="wrap">
-        <div class="sec-head"><div><h2>The armory</h2><p>Turn, explode and inspect the ships of both navies. Drop in your own glTF models.</p></div><a class="btn sm" href="#armory">All models</a></div>
+        <div class="sec-head"><div><h2>The armory</h2><p>Turn, fly and inspect the ships of both navies.</p></div><a class="btn sm" href="#armory">All models</a></div>
         <div class="grid">${S.models.map(m => `<a class="card" href="#armory-${m.id}"><span class="thumb" style="background-image:url(${thumb(m)})"></span><span class="k">${esc(m.faction)} · ${esc(m.scale)}</span><h3>${esc(m.title)}</h3><p>${esc(m.blurb)}</p></a>`).join('')}</div>
       </div></section>
       <section class="band"><div class="wrap reach">
@@ -132,9 +132,11 @@ const views = {
         </aside>
       </div>`;
     // outline
-    const hs = [...view.querySelectorAll('#prose h2, #prose h3')];
+    // Contents: sections, plus their named items when that stays short enough to scan.
+    let hs = [...view.querySelectorAll('#prose h2, #prose h3')];
+    if (hs.length > 22) hs = hs.filter(h => h.tagName === 'H2');
     if (hs.length > 2) {
-      $('#toc').innerHTML = '<b>Contents</b>' + hs.map(h => `<a class="l${h.tagName[1]}" href="#" data-to="${h.id}">${esc(h.textContent)}</a>`).join('');
+      $('#toc').innerHTML = '<b>Contents</b>' + hs.map(h => { const n = h.querySelector('.num'); return `<a class="l${h.tagName[1]}" href="#" data-to="${h.id}">${n ? `<i>${esc(n.textContent)}</i>` : ''}${esc((h.querySelector('.tt') || h).textContent)}</a>`; }).join('');
       $('#toc').onclick = e => { const t = e.target.closest('a'); if (!t) return; e.preventDefault(); document.getElementById(t.dataset.to)?.scrollIntoView({ behavior: 'smooth' }); };
       const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { view.querySelectorAll('#toc a').forEach(x => x.classList.toggle('on', x.dataset.to === en.target.id)); } }), { rootMargin: '-80px 0px -70% 0px' });
       hs.forEach(h => io.observe(h)); active.push({ dispose: () => io.disconnect() });
@@ -229,20 +231,18 @@ const views = {
 
   armory() {
     view.innerHTML = `<section class="wiki-top band"><div class="wrap"><h1>The armory</h1>
-      <p class="lede">Every ship, station and abomination you build for the series lives here. Open one to turn it, explode it into parts and read its hotspots.</p>
-      <div class="cta" style="display:flex;gap:10px;flex-wrap:wrap"><label class="btn red" for="own">Open your own model<input id="own" type="file" accept=".glb,.gltf" hidden></label><span class="note" style="align-self:center">glTF or GLB, viewed in your browser only.</span></div></div></section>
+      <p class="lede">The ships, stations and abominations of the war. Open one to turn it, work its controls and take it apart.</p></div></section>
       <section class="band"><div class="wrap"><div class="grid">${S.models.map(m => `<a class="card" href="#armory-${m.id}"><span class="thumb" style="background-image:url(${thumb(m)})"></span><span class="k">${esc(m.faction)} · ${esc(m.scale)}</span><h3>${esc(m.title)}</h3><p>${esc(m.blurb)}</p></a>`).join('')}</div>
-      <p class="note" style="margin-top:18px">The four starter models are stand-ins built for this site. Replace them by adding GLB files to <code>models/</code> and entries to <code>models/manifest.json</code>.</p></div></section>`;
-    $('#own').onchange = e => { const f = e.target.files[0]; if (f) { pendingFile = f; location.hash = 'armory-local'; } };
+      </div></section>`;
   },
 
   async inspect(id) {
-    const m = id === 'local' ? { id: 'local', title: pendingFile?.name || 'Your model', faction: 'Local file', scale: '', blurb: 'Viewed in your browser only; nothing is uploaded.', hotspots: [] } : model(id);
-    if (!m || (id === 'local' && !pendingFile)) return views.armory();
+    const m = model(id);
+    if (!m) return views.armory();
     setFaction(m.faction === 'Nephilim' ? 'nephilim' : null);
     const lights = Object.entries(LIGHTS).map(([k, L]) => `<option value="${k}">${L.label}</option>`).join('');
     view.innerHTML = `<div class="armory">
-      <div id="stage"><div class="vload" id="vl">Loading model…</div><div class="drop">Drop a .glb to view it</div><div class="vhud">Drag to orbit · scroll to zoom · right-drag to pan</div></div>
+      <div id="stage"><div class="vload" id="vl">Loading model…</div><div class="vhud">Drag to orbit · scroll to zoom · right-drag to pan</div></div>
       <aside>
         <nav class="crumbs"><a href="#armory">Armory</a><span>›</span><span>${esc(m.faction)}</span></nav>
         <h1>${esc(m.title)}</h1><p>${esc(m.blurb)}</p>
@@ -257,9 +257,8 @@ const views = {
         </div>
         ${m.controls ? `<div class="ctl" id="ctl">${controlsHTML(m.controls)}</div>` : `<label for="ex">Exploded view</label><input id="ex" type="range" min="0" max="1" step="0.01" value="0">`}
         <label for="lt">Lighting</label><select id="lt">${lights}</select>
-        <label>Parts <span class="muted">(click to hide or show)</span></label><ul class="parts" id="parts"></ul>
+        <details class="partsdd" id="pdd"><summary><span>Show or hide parts</span><span class="muted" id="pcount"></span></summary><div class="pbar"><button class="btn sm" id="pall" type="button">Show all</button><button class="btn sm" id="pnone" type="button">Hide all</button></div><ul class="parts" id="parts"></ul></details>
         ${m.hotspots?.length ? `<label>Hotspots</label><ol class="ui" style="padding-left:1.2em;margin:0">${m.hotspots.map((h, i) => `<li><a href="#" data-h="${i}">${esc(h.label)}</a></li>`).join('')}</ol>` : ''}
-        <label class="btn sm" for="own2" style="margin-top:18px;color:var(--bone)">Open your own model<input id="own2" type="file" accept=".glb,.gltf" hidden></label>
       </aside></div>`;
     const stage = $('#stage');
     const v = keep(new Viewer(stage, { pan: true, ...(m.view ? { dir: m.view } : {}) }));
@@ -282,14 +281,16 @@ const views = {
       $('#st').innerHTML = `<div><b>${st.tris.toLocaleString()}</b><span>Triangles</span></div><div><b>${m.rig ? new Set(v.parts.map(p => p.userData.label).filter(k => !/~|^FX /.test(k))).size : st.parts}</b><span>Parts</span></div><div><b>${st.materials}</b><span>Materials</span></div><div><b>${m.scale || '—'}</b><span>Scale in canon</span></div>`;
       groups = [...v.parts.reduce((g, p) => { const k = p.userData.label || 'Part'; if (!/~|^FX /.test(k)) (g.get(k) || g.set(k, []).get(k)).push(p); return g; }, new Map())];
       $('#parts').innerHTML = groups.map(([k], i) => `<li data-i="${i}"><input type="checkbox" checked aria-label="Show ${esc(k)}" tabindex="-1">${esc(k)}</li>`).join('');
+      $('#pcount').textContent = groups.length;
       v.setHotspots(m.hotspots, stage, pick);
     };
     let groups = [];
     $('#parts').onclick = e => { const li = e.target.closest('li'); if (!li) return; const ps = groups[li.dataset.i][1]; const show = li.classList.contains('off'); ps.forEach(p => p.layers.set(show ? 0 : 1)); li.classList.toggle('off', !show); li.querySelector('input').checked = show; };
+    const setAll = show => view.querySelectorAll('#parts li').forEach(li => { groups[li.dataset.i][1].forEach(p => p.layers.set(show ? 0 : 1)); li.classList.toggle('off', !show); li.querySelector('input').checked = show; });
+    $('#pall').onclick = () => setAll(true); $('#pnone').onclick = () => setAll(false);
     $('#parts').onpointerover = e => { const li = e.target.closest('li'); view.querySelectorAll('.parts li').forEach(x => x.classList.toggle('hot', x === li)); };
     try {
-      if (id === 'local') await v.loadFile(pendingFile);
-      else await v.load(m.src, ev => { if (ev.total) $('#vl').textContent = `Loading model… ${Math.round(ev.loaded / ev.total * 100)}%`; });
+      await v.load(m.src, ev => { if (ev.total) $('#vl').textContent = `Loading model… ${Math.round(ev.loaded / ev.total * 100)}%`; });
       if (m.rig) bindRig(v, m, await (await fetch(m.rig)).json());
       after();
     } catch (err) { $('#vl').textContent = 'This model could not be loaded: ' + err.message; }
@@ -302,11 +303,6 @@ const views = {
     if ($('#ex')) $('#ex').oninput = e => v.setExplode(+e.target.value);
     $('#lt').onchange = e => v.setLight(e.target.value);
     view.querySelectorAll('[data-h]').forEach(a => a.onclick = e => { e.preventDefault(); const i = +a.dataset.h; pick(m.hotspots[i], i, v.pins[i].b); });
-    const openFile = async f => { if (!f) return; pendingFile = f; if (id !== 'local') { location.hash = 'armory-local'; return; } try { await v.loadFile(f); $('h1', view).textContent = f.name; after(); } catch (err) { toast('Could not read that file'); } };
-    $('#own2').onchange = e => openFile(e.target.files[0]);
-    stage.addEventListener('dragover', e => { e.preventDefault(); stage.classList.add('dragging'); });
-    stage.addEventListener('dragleave', () => stage.classList.remove('dragging'));
-    stage.addEventListener('drop', e => { e.preventDefault(); stage.classList.remove('dragging'); openFile(e.dataTransfer.files[0]); });
   },
 
   brand() { view.innerHTML = BRAND; },
@@ -315,7 +311,6 @@ const views = {
     view.innerHTML = `<section class="band"><div class="wrap"><h1>Lost in Paraspace</h1><p class="lede">There is no page called “${esc(slug)}” yet.</p><div class="cta" style="display:flex;gap:10px"><a class="btn red" href="#new-${esc(slugify(slug))}">Create it</a><a class="btn" href="#wiki">Back to the wiki</a></div></div></section>`;
   },
 };
-let pendingFile = null;
 
 // Ship control panels (production models with a baked rig).
 function controlsHTML(list) {
@@ -379,29 +374,29 @@ const BRAND = `
 <section class="wiki-top band"><div class="wrap"><h1>Brand identity</h1><p class="lede">How All the Heavens looks, sounds and builds. Use this page when making anything for The Final Crusade: covers, trailers, store pages and the site itself.</p></div></section>
 <section class="band"><div class="wrap">
   <h2>The mark</h2>
-  <p style="max-width:44em">A sword passing through the ring of the heavens, a star above. The ring is the Reaches and the Proclamation’s “all the heavens”; the blade is the Crusade, drawn in Kingdom gold, with the guard and pommel forming a cross.</p>
+  <p style="max-width:44em">A sword held between two raised angel wings. The wings are the heavens and the angels who keep them; the blade is the Crusade, pointing down into the war. Each wing is five swept feathers, the leading feather hooked like a blade. In the wordmark a small pair of the same wings frames the word “the”.</p>
   <div class="lockups">
-    <div class="lockup"><div style="display:flex;align-items:center;gap:18px"><img src="assets/mark.svg" width="84" height="84" alt=""><div><div style="font:600 30px/1 var(--f-display);letter-spacing:.1em">ALL THE HEAVENS</div><div class="ui muted" style="margin-top:6px">The Final Crusade</div></div></div></div>
+    <div class="lockup wide"><div class="brand" style="transform:scale(1.45)">${document.querySelector('.top .brand')?.innerHTML.replace(/id="w([lr])"/g, 'id="bw$1"').replace(/url\(#w([lr])\)/g, 'url(#bw$1)') || ''}</div></div>
     <div class="lockup"><img src="assets/mark.svg" width="140" height="140" alt="The mark alone"></div>
-    <div class="lockup red"><div style="font:600 34px/1 var(--f-display);letter-spacing:.1em">ALL THE HEAVENS</div></div>
+    <div class="lockup light"><img src="assets/mark-ink.svg" width="120" height="120" alt="The one-colour mark"></div>
   </div>
-  <div class="spec" style="margin-top:28px"><div class="lbl">Clear space</div><div>Keep the height of the pommel diamond clear on every side. Never set the mark smaller than 20px on screen or 8mm in print.</div></div>
-  <div class="spec"><div class="lbl">Grounds</div><div>The mark sits on Kingdom grey, on vellum or on gold. On vellum the ring turns grey and the blade stays gold; on gold the whole mark is grey.</div></div>
+  <div class="spec" style="margin-top:28px"><div class="lbl">Clear space</div><div>Keep the width of the leading feather clear on every side. Never set the mark smaller than 20px on screen or 8mm in print.</div></div>
+  <div class="spec"><div class="lbl">Grounds</div><div>The full-colour mark (gilt wings, parchment blade) sits on Kingdom grey or Nephilim purple. On vellum, paper or gold, use the one-colour ink mark.</div></div>
 </div></section>
 <section class="band" style="border-top:1px solid var(--steel)"><div class="wrap">
-  <h2>Colour</h2><p style="max-width:44em">Two factions, two palettes. Kingdom pages are dark grey and gold, with vellum bands for long reading. Nephilim pages turn to dark purple, with a hint of red and bone white. The Bones keep their red, and only on their own livery.</p>
+  <h2>Colour</h2><p style="max-width:44em">Two factions, two palettes, never flat. Kingdom pages are graphite and gold, lit from the edges: a warm gold glow from one corner, a cool steel-blue night from the other, and gold worked as a gradient (gilt) rather than a flat fill. Vellum bands carry long reading. Nephilim pages turn to dark purple lit with crimson, with bone white for the brightest light. The Bones keep their red, and only on their own livery.</p>
   <h3 style="margin-top:28px">The Kingdom</h3>
   <div class="swatches">${[
-    ['Kingdom grey', '#1e1f22', 'Ground of every Kingdom page'], ['Hull', '#27282c', 'Panels, cards, infoboxes'], ['Steel', '#3d3e44', 'Rules and borders'], ['Ash', '#aaa59b', 'Secondary text'],
-    ['Parchment', '#ede6d3', 'Text and the mark'], ['Kingdom gold', '#c5a14e', 'The accent: actions, the blade, current place'], ['Gold ink', '#dcbd6e', 'Gold that must be read as text'], ['Vellum', '#e8e0cc', 'Light reading bands'],
+    ['Kingdom graphite', '#17181c', 'Ground of every Kingdom page'], ['Hull', '#212228', 'Panels, cards, infoboxes'], ['Night slate', '#2b3343', 'The cool light: glows, panel tint, era bars'], ['Steel', '#383943', 'Rules and borders'], ['Ash', '#aaa59b', 'Secondary text'],
+    ['Parchment', '#ede6d3', 'Text and the mark'], ['Kingdom gold', '#c5a14e', 'The accent: actions, current place'], ['Gilt', 'linear-gradient(100deg,#8e6a2b,#d9b866 28%,#f4e2a4 46%,#c9a24f 64%,#8e6a2b)', 'Gold as metal: the mark, rules, buttons, numerals'], ['Gold ink', '#dcbd6e', 'Gold that must be read as text'], ['Vellum', '#e8e0cc', 'Light reading bands'],
   ].map(([n, h, u]) => `<div class="sw"><i style="background:${h}"></i><div><b>${n}</b><br><code>${h}</code><br><span class="muted">${u}</span></div></div>`).join('')}</div>
   <h3 style="margin-top:28px">The Nephilim</h3>
   <div class="swatches" data-faction="nephilim" style="background:none">${[
-    ['Renowned purple', '#22162a', 'Ground of Nephilim pages'], ['Flesh', '#2c1d36', 'Panels'], ['Blood', '#b8354a', 'The accent'], ['Bone white', '#f6f2f7', 'Text'],
+    ['Renowned purple', '#1a1020', 'Ground of Nephilim pages'], ['Flesh', '#261830', 'Panels'], ['Bruise', '#5a2a52', 'The cool light'], ['Blood', '#b8354a', 'The accent'], ['Blood gilt', 'linear-gradient(100deg,#7d1f31,#c23a52 30%,#fbe9ee 48%,#c23a52 66%,#6b1a2b)', 'Accent as metal'], ['Bone white', '#f6f2f7', 'Text'],
   ].map(([n, h, u]) => `<div class="sw"><i style="background:${h}"></i><div><b>${n}</b><br><code>${h}</code><br><span class="muted">${u}</span></div></div>`).join('')}</div>
   <h3 style="margin-top:28px">Shared</h3>
   <div class="swatches">${[['Bones red', '#a3242c', 'The Bones’ livery and nothing else'], ['Paraspace', '#9fdcf0', 'Drive glow, hotspots, focus rings']].map(([n, h, u]) => `<div class="sw"><i style="background:${h}"></i><div><b>${n}</b><br><code>${h}</code><br><span class="muted">${u}</span></div></div>`).join('')}</div>
-  <div class="spec" style="margin-top:24px"><div class="lbl">Proportion</div><div>Roughly 75 parts grey, 20 parchment and vellum, 5 gold. Gold marks what to do next or what was earned; if a layout looks gold, it has too much.</div></div>
+  <div class="spec" style="margin-top:24px"><div class="lbl">Proportion</div><div>Roughly 70 parts graphite, 15 night slate in the light, 10 vellum, 5 gold. Gold marks what to do next or what was earned; if a layout looks gold, it has too much.</div></div>
 </div></section>
 <section class="band" style="border-top:1px solid var(--steel)"><div class="wrap">
   <h2>Type</h2>

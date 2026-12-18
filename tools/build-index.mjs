@@ -23,7 +23,7 @@ for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.md')).sort()) {
 arts.sort((a, b) => (a.order ?? 1e9) - (b.order ?? 1e9));
 const bySlug = Object.fromEntries(arts.map(a => [a.slug, a]));
 for (const a of arts) a.backlinks = arts.filter(b => b.links.includes(a.slug)).map(b => b.slug);
-for (const a of arts) a.links = a.links.filter(l => bySlug[l]);
+for (const a of arts) { a.links = a.links.filter(l => bySlug[l]); if (Array.isArray(a.children)) a.children = a.children.filter(c => bySlug[c]); }
 fs.writeFileSync(path.join(root, 'index.json'), JSON.stringify({ built: new Date().toISOString().slice(0, 10), articles: arts }));
 fs.writeFileSync(path.join(root, 'search.json'), '[\n' + search.map(s => JSON.stringify(s)).join(',\n') + '\n]');
 console.log(arts.length, 'articles indexed');

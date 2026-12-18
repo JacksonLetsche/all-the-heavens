@@ -14,7 +14,7 @@ source: "The Final Crusade worldbuilding document"
 
 The Basilica Class is used when sheer mass and permanence are required.
 
-### A. Core Characteristics
+#### A. Core Characteristics
 - Significantly larger than Dominion dropships
 
 - Extremely heavy armor
@@ -25,7 +25,7 @@ The Basilica Class is used when sheer mass and permanence are required.
 
 - Designed to endure sustained ground fire during descent
 
-### B. Deployment Capabilities
+#### B. Deployment Capabilities
 Basilica vessels are used to deploy:
 
 - Large artillery batteries
@@ -38,12 +38,12 @@ Basilica vessels are used to deploy:
 
 They do not operate in rapid cycles; each descent is a logistical event. In all cases, Basilicas can land inside and operate out of [[dominion-class|Dominion-class]] carriers. 
 
-## WALKING ARMOR
+## Walking Armor
 
 ### Heavy Assault and Special Operations Platform
 Built by the Armor Hangars (see [[chartered-companies|Chartered Companies]]).
 
-### A. Physical Characteristics
+#### A. Physical Characteristics
 - Approximately three stories tall
 
 - Fully enclosed, piloted
@@ -52,7 +52,7 @@ Built by the Armor Hangars (see [[chartered-companies|Chartered Companies]]).
 
 - Exceptional dexterity and balance
 
-### B. Tactical Use Cases
+#### B. Tactical Use Cases
 Walking Armor is deployed when:
 
 - Terrain renders tracked or wheeled armor ineffective
@@ -63,7 +63,7 @@ Walking Armor is deployed when:
 
 - Special operations demand both firepower and mobility
 
-### C. Deployment Method
+#### C. Deployment Method
 - Dropped from low to mid altitude by Basilica Class vessels
 
 - Inserted directly into combat zones

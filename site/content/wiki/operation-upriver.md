@@ -11,10 +11,10 @@ source: "The Final Crusade worldbuilding document"
 ---
 - **Goal:** Defend key strategic/resource planets and evacuation channels, escorting civilian populations and materiel inward.
 
-### Forces
+#### Forces
 - Transitional pre-war fleets.
 
-- Early wartime [[michael-class|Michaels]] **Kingdom Come** and** [[patient-zero|Patient Zero]]**.
+- Early wartime [[michael-class|Michaels]] **Kingdom Come** and **[[patient-zero|Patient Zero]]**.
 
 - Legacy Michaels (Big Iron, Headstone Engine, Wayward Scalpel) provide occasional back-stop support.
 

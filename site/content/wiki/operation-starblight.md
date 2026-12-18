@@ -11,7 +11,7 @@ source: "The Final Crusade worldbuilding document"
 ---
 - **Goal:** Cut off the throneworld by destroying or corrupt-cleansing [[nephilim|Nephilim]] staging systems, logistics nodes, and approach corridors - “blighting” their star network.
 
-### Forces
+#### Forces
 - All [[michael-class|Michaels]] participate at different times.
 
 - [[mourners|Abaddons]] and Mourners counterstrike where possible.

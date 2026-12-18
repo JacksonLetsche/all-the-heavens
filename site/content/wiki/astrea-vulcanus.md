@@ -13,8 +13,8 @@ The single largest non-natural object ever created reaching over 40 million mile
 
 **Role**: High command, head foundry, hyperstructure
 
-### Details
-### History and Construction
+#### Details
+## History and Construction
 - Her star was always the target of a Dyson ring suite due to its incredibly compact size for its power output. Her system’s planets and moons were used to build the rings, but scientists wanted more power.
 
 - Then large-scale automated foundry technology was invented at [[forges-and-arsenals|the Oven]], and Humanity discovered the ability to feed raw materials into the foundry and use it to build anything they could dream of. Much of the rest of the Astrea Vulcanus system was used to construct her MHD sphere.
@@ -25,21 +25,21 @@ The single largest non-natural object ever created reaching over 40 million mile
 
 - Construction took just over 2000 [[dates-and-the-annum|Annums]] and innumerable tons of resources, but she grew into the hyperstructure she is now and houses 3 trillion humans with a theoretical maximum of 1 septillion. 
 
-### Nature & Philosophy
+## Nature & Philosophy
 - At her heart sits a Dyson Ring Suite and the hybrid Star-Lift/magnetohydrodynamic sphere. Over centuries the structure grew outward from its luminous center, using the power of the star and the resources of the system to build foundry decks, inhabited galleries, dock spines, chapel complexes, and command warrens layering themselves around the core.
 
 - From a distance she reads as an enormous starship with a softly glowing orb in her center, not the hard geometric silhouette of a purely utilitarian megastructure. She is organic and luminous, like a lantern wrapped in lacework and armor. Her outer superstructure is tiered and curved, pointed at the top with great engines at the bottom. Sweeping buttresses connect habitation rings to dock clusters, and vast open atriums glow amber and white from the energy conduits threading through her interior. The aesthetic language her architects chose was gentle grandeur. The scale is incomprehensible, but every surface a human being actually inhabits is proportioned, ornamented, and deliberately beautiful.
 
 - She can be rotated on any axis around her core, but she is not mobile.
 
-### The Core — Dyson Ring Suite & MHD Sphere
+## The Core — Dyson Ring Suite & MHD Sphere
 - The innermost layer visible from within the structure is the Dyson Ring Suite: a rotating array of concentric rings beginning at 3 stellar radii from the Wolf-Rayet star's surface, their mirror-collectors and energy receivers in constant subtle motion, adjusting to the star's output fluctuations. The rings are visible from the inner atrium decks of the station, great luminous arcs sweeping across the interior sky, and are considered among the most beautiful sights in human space, albeit only viewed with heavy shielding due to the star’s incredible brightness.
 
 - Surrounding them at 15 stellar radii is the Magnetohydrodynamic Sphere or MHD Sphere: less a solid shell than a thick lattice of superconducting magnetic containment frames and plasma-channeling conduits that simultaneously harvest stellar wind kinetic energy and serve as the primary Star-Lift apparatus. The lifted stellar matter, carbon, oxygen, helium, neon, flows outward through conduit arteries directly into the foundry decks above.
 
 Together the Dyson Suite and the MHD sphere produce energy and raw material on a scale that makes every other foundry in Kingdom controlled space look like a rounding error.
 
-### Structure and Scale
+## Structure and Scale
 - Astrea Vulcanus is organized as functional layers built outward from the core:
 
 - The Inner Galleries sit just beyond the MHD Sphere's outer boundary. They are the oldest inhabited sections, dimly lit by the star's filtered glow through the ring array, and architecturally the most ornate. The [[kingdom-of-the-crown|High Council]] chambers are buried here, surrounded by command galleries, [[choir-class|Choir-class]] SI vaults, and the most heavily defended complexes in human space. The stone, carbon-composite and star-forged, has watched generations of inhabitants
@@ -52,12 +52,12 @@ Together the Dyson Suite and the MHD sphere produce energy and raw material on a
 
 - She is famous for her bells. A sprawling network of resonant bells distributed through the hyperstructure keep time, announce events, and in emergencies produce a tone felt more than heard through the decks, a deep harmonic that has no equal anywhere in human space.
 
-### The Unassailable System
+## The Unassailable System
 - Five Bastion-class stations sit in stable pentagonal orbits around Astrea Vulcanus, forming an inner defensive array that controls all approach vectors and serves as overflow docks and secondary yards. They are her outriders and her shield.
 
 - The rest of the system has long since been stripped but are home to tug fleets and Cascade-drive pusher barges for incoming planets, moons, and asteroids.
 
-### Weapon: The Eye of God
+## Weapon: The Eye of God
 Astrea Vulcanus bears many conventional weapons, mostly arrayed near docking zones, but she bears the strongest weapon known to mankind, even above the Jericho round.
 
 - The Dyson Ring Suite, the MHD Sphere, the Star-Lift conduits, and the four supermassive [[cascade-engine|Cascade Engines]] each running 30 singularities rather than the standard 10 are the energetic heart of the hyperstructure. They can be reconfigured over the course of a week to fire the Stellar Round.
@@ -80,7 +80,7 @@ Astrea Vulcanus bears many conventional weapons, mostly arrayed near docking zon
 
 - The Eye is significantly faster than light but not accurate against targets more than a few systems away. Because Astrea sits deep in Kingdom territory, the Eye guards the Kingdom’s heart and cannot be used as an offensive weapon.
 
-### Role in the Kingdom
+## Role in the Kingdom
 - The High Council rules here, making it humanity’s strategic and command centerpiece. 
 
 - It is unequivocally the most powerful foundry in creation, able to build Michael Class warships in days.

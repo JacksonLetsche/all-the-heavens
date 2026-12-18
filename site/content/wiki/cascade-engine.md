@@ -11,18 +11,18 @@ Originally created during the Colonization Period, the Cascade Engine is the sin
 
 Humanity still uses fission as a cheaper alternative where an application needs less risk, lower output and a lower construction bill, and fission plants kindle cold engines (Section VII). Because of the engine’s risk and complexity, [[fighter-force|starfighters]] and other small craft run on high-impact fusion instead.
 
-### I. Principle of Operation
+## I. Principle of Operation
 Every usable watt a Cascade Engine makes passes through a singularity, and that is the governing limit of the machine.
 
-- **Pillars and Ember.** At its simplest, the engine is a pair of conductive** pillars** mounted on the ceiling and floor of a heavily shielded chamber, the hearth. Their points nearly touch. When active, the pillars compress reality into a small glowing orb, the** Ember**, which releases energy without limit.
+- **Pillars and Ember.** At its simplest, the engine is a pair of conductive **pillars** mounted on the ceiling and floor of a heavily shielded chamber, the hearth. Their points nearly touch. When active, the pillars compress reality into a small glowing orb, the **Ember**, which releases energy without limit.
 
 - **Dark yield.** That energy is useless on its own. It comes out *dark*: it barely interacts with matter, the way a flood of neutrinos passes through a planet. Coils, plates and shielding are all transparent to it.
 
-- **The singularity as translator.** The one thing that catches every form of energy is an event horizon, because gravity couples to all energy without exception. The engine therefore induces one or more small** singularities** beside the Ember, each held off matter by a containment fence in its own cradle. Each singularity drinks the Ember’s dark yield and re-radiates it as ordinary energy into the chamber’s collector lining which feeds the ship’s power bus.
+- **The singularity as translator.** The one thing that catches every form of energy is an event horizon, because gravity couples to all energy without exception. The engine therefore induces one or more small **singularities** beside the Ember, each held off matter by a containment fence in its own cradle. Each singularity drinks the Ember’s dark yield and re-radiates it as ordinary energy into the chamber’s collector lining which feeds the ship’s power bus.
 
 - **The cradle walls.** Each fence also presents its singularity to the ship at one-hundredth of its true mass, the same misreporting a Jericho’s Walls use at a thousandth. A 100,000-tonne singularity weighs on its cradle and pulls on the hull like 1,000 tonnes. The walls rise at the strike and hold until the unwind. Unlike a Jericho, a cradle runs up no debt: its walls pay what the hidden mass is owed as it comes due, from a vanishing fraction of the singularity’s own throughput. (A Jericho in flight has no Ember feeding it, so its debt accrues.) When a fence fails, its walls fall with nothing owed, and the singularity is simply its full mass again.
 
-- **The square law.** A singularity can drink only as fast as its horizon allows, and a horizon’s capture area grows with the square of its mass. The Ember can give infinitely, but every singularity has a maximum safe size:** the Brink.**
+- **The square law.** A singularity can drink only as fast as its horizon allows, and a horizon’s capture area grows with the square of its mass. The Ember can give infinitely, but every singularity has a maximum safe size: **the Brink.**
 
 To make more power, an engine runs more singularities. A 1 Sig engine runs one and is the smallest built, and a 10 Sig engine is typically the largest. The exception is [[astrea-vulcanus|Astrea Vulcanus]], which runs four 30 Sig engines.
 
@@ -30,8 +30,8 @@ To make more power, an engine runs more singularities. A 1 Sig engine runs one a
 
 - At Full, each singularity passes the mass-equivalent of about 426 million tonnes per second while holding only 100,000 tonnes. A feed imbalance of one part in a million shifts its mass by about 0.4% per second. One part in a hundred thousand carries it from Full to the Brink in about five seconds.
 
-### Cascade Engine terms
-| **Term** |** Meaning** |
+#### Cascade Engine terms
+| **Term** | **Meaning** |
 | --- | --- |
 | Hearth | The shielded chamber that houses the engine |
 | Pillars | The paired conductive pillars that compress reality |
@@ -47,10 +47,10 @@ To make more power, an engine runs more singularities. A 1 Sig engine runs one a
 | Orphan | A lit singularity whose pillars are lost or otherwise disconnected |
 | Grave | The permanent singularity a runaway leaves behind |
 
-### II. Units and Core Figures
+## II. Units and Core Figures
 One Sig is about 100 Suns of usable power, delivered by a singularity of 100,000 tonnes that its cradle walls present to the ship as 1,000 tonnes (Section I).
 
-| **Figure** |** Value** |** Notes** |
+| **Figure** | **Value** | **Notes** |
 | --- | --- | --- |
 | 1 Sig | ~3.8 × 10²⁸ W (100 Suns) | Rated output of one singularity |
 | 10 Sig at Full | ~1,000 Suns | Outshines every red dwarf and Sun-like star, as well as Sirius, Vega and Arcturus. Falls short of blue giants, supergiants, O-type stars and Wolf-Rayets like Astrea’s star. |
@@ -65,12 +65,12 @@ One Sig is about 100 Suns of usable power, delivered by a singularity of 100,000
 | Fence load | ~10 million N | Per singularity, per g of ship acceleration, through the cradle walls. About 1 billion N bare. |
 | Gravity of a rated singularity | ~0.07 g at 1 cm | Through the cradle walls. Bare, about 7 g at 1 cm and under 1/1,000 g at 1 m. |
 
-### III. Throttle, Ramps and Heat
+## III. Throttle, Ramps and Heat
 Output per singularity equals (mass ÷ rated mass)², so the last tenth of mass carries the last fifth of the power. The most power always lives closest to the Brink.
 
 Heat is a fixed fraction of output up to Full. Past Full, a stretched singularity translates less cleanly: the heat fraction triples at Redline and rises eightfold on the Brink.
 
-| **State** |** Mass** |** Output** |** Hearth heat (per Sig of rating)** |** Radiators** |** Use** |
+| **State** | **Mass** | **Output** | **Hearth heat (per Sig of rating)** | **Radiators** | **Use** |
 | --- | --- | --- | --- | --- | --- |
 | Floor | 15% | 2.25% | ~0.02 TW | Stowed | Passed through, never held |
 | Banked | 30% | 9% | 0.09 TW | Stowed | Port, holding, standby |
@@ -79,7 +79,7 @@ Heat is a fixed fraction of output up to Full. Past Full, a stretched singularit
 | Redline | 110% | 121% | 3.6 TW | Deployed | Captain’s order |
 | The Brink | 120% | 144% | 11.5 TW | Deployed | The deliberate gamble (Section V) |
 
-### Ramp rates
+#### Ramp rates
 - **Standard:** 0.5% of rated mass per second; banked to Full in about 2.5 minutes.
 
 - **Combat:** 2% per second; banked to Full in about 35 seconds.
@@ -90,10 +90,10 @@ In balance terms, a combat ramp is the SI deliberately unbalancing the feed by a
 
 **Redline doctrine.** Redline requires the captain’s order and deployed radiators. Each 5-minute window carries about a 1-in-700 flashpoint risk and wears pillar tips 25 times faster. 
 
-### IV. Radiators
+## IV. Radiators
 Stowed radiators carry everything up to Full; Redline and the Brink require deploying them. Heat is a vanishing fraction of a Cascade Engine’s output, but at stellar scale that fraction still demands radiators beyond any real material.
 
-|  | **Stowed** |** Deployed** |
+|  | **Stowed** | **Deployed** |
 | --- | --- | --- |
 | Capacity | 2 TW per Sig of rating | 15 TW per Sig of rating |
 | Configuration | Panels in armored troughs behind sliding shutters, one face radiating | Booms extend extra panels from the troughs to about 4× the stowed area, both faces radiating |
@@ -111,14 +111,14 @@ Stowed radiators carry everything up to Full; Redline and the Brink require depl
 
 The governing rule: a ship can only run as many Sigs and at the power levels its surviving radiators can carry. A ship whose radiators are shot away must throttle back, and its Whipple System and guns weaken with it (Humanity and the Whipple System, VII).
 
-### V. Running on the Brink
+## V. Running on the Brink
 A commander who runs on the Brink gets 144% output and more power than every system can use at its standard rate, effectively supercharging everything, at the price of exposed radiators and an engine at the edge of instability. On the Brink, a 20 Sig Michael makes 28.8 Sig, about 2,880 Suns.
 
 **The radiator risk.** Brink heat is 11.5 TW per Sig, nearly six times what stowed radiators carry. The gamble rests on deployed panels that [[nephilim|Nephilim]] attrition doctrine is built to shred. If the extended panels are shot away, the troughs still carry stowed capacity, but the thermal spine’s 20-second buffer lasts only about two seconds at Brink heat.
 
 A combat ramp back to Full takes ten seconds and overruns the spine by about half. Only a crash ramp, about four seconds, gets the ship down in time, and it carries its own flashpoint risk.
 
-### The engine risk.
+#### The engine risk
 - An undamaged engine with healthy SI breaches the Brink about once per 130 ten-minute stretches.
 
 - Damage near a hearth or a degraded SI multiplies that rate.
@@ -131,10 +131,10 @@ A combat ramp back to Full takes ten seconds and overruns the spine by about hal
 
 - Pillar tips wear 100 times faster on the Brink.
 
-### VI. Regulation and Crew
+## VI. Regulation and Crew
 Regulation load scales linearly: each singularity is one unit of work, and every Cascade Engine is at least partly run by the ship’s SI. Holding balance to parts per million takes about ten million trim corrections per second per singularity, far beyond human speed. The crew set postures, authorize ramps and Brink runs, and watch the SI; the SI does the trimming.
 
-| **Engine** |** Load** |** SI regulation threads** |** Engineers per watch** |
+| **Engine** | **Load** | **SI regulation threads** | **Engineers per watch** |
 | --- | --- | --- | --- |
 | 1 Sig | 1 | 1 | 2 |
 | 5 Sig | 5 | 5 | 8 |
@@ -147,10 +147,10 @@ The flood is drinkable only near the Ember, and a singularity drinks it in propo
 
 A 10 Sig hearth stands about 120 m tall and fires at about 10,000 tonnes. A 30 Sig hearth stands about 400 m and fires at about 30,000 tonnes.
 
-### VII. Lighting, Banking and Shutdown
+## VII. Lighting, Banking and Shutdown
 Lighting a cold engine takes hours and shutting one down takes longer, so ships almost never go cold but bank instead.
 
-### Lighting a cold engine
+#### Lighting a cold engine
 1. **Kindling.** The pillars need about 10 GW per Sig of rating to energize, supplied by an onboard, temporarily installed, or otherwise connected fission plant. An engine that is already lit can kindle another.
 
 2. **The Ember forms** in about an hour.
@@ -159,11 +159,11 @@ Lighting a cold engine takes hours and shutting one down takes longer, so ships 
 
 4. **Cold to banked** takes about 1.5 hours for a 1 Sig engine and about 4.5 hours for a 10 Sig.
 
-**Shutdown.** The engine draws down to the Floor, then the pillars** unwind** each singularity back into the Ember, at about 45 minutes per singularity. A 10 Sig engine takes about 8 hours to go cold. Unwinding is the only clean way to dispose of a singularity, because its mass-energy has to go somewhere.
+**Shutdown.** The engine draws down to the Floor, then the pillars **unwind** each singularity back into the Ember, at about 45 minutes per singularity. A 10 Sig engine takes about 8 hours to go cold. Unwinding is the only clean way to dispose of a singularity, because its mass-energy has to go somewhere.
 
 **Pillar tips.** Tips are rated for about 50,000 lit hours at or below Full. Banked hours count at a quarter, Redline hours at 25 times and Brink hours at 100 times. Replacement requires a full unwind and takes 2–4 days alongside a [[scaffold-class|Scaffold-class]] or in a yard, so captains who redline often come home early.
 
-### VIII. Hearth Layout
+## VIII. Hearth Layout
 A 10 Sig hearth is a chamber about 120 m tall built around an Ember about from 1 to 18 m across depending on intensity and intended power output.
 
 - **Pillar tips:** 10–20 cm apart.
@@ -180,17 +180,17 @@ Nobody enters a lit hearth. Each singularity’s own Hawking glow at rated mass 
 
 **Lens duct.** On the few hulls that carry a weapon lens, one 10 Sig hearth is refitted to duct its whole output into the lens instead of the power bus for the length of a shot (see Cascade Lenses, Heavy Warship Weaponry 6).
 
-### IX. Failure and Emergency Caging
+## IX. Failure and Emergency Caging
 When an engine fails, the SI cages every active singularity in it, and the cages are thrown clear to spin out safely.
 
-| **Failure** |** Cause** |** Result** |
+| **Failure** | **Cause** | **Result** |
 | --- | --- | --- |
 | Flashpoint | The Ember outruns the singularity: over-compression, a ramp too fast, a misfired strike, or a singularity below the Floor | Unconverted dark yield spills out. Pillars cut compression within about 10 ms, and only about one part in 10¹⁶ couples to matter: roughly 20 tons of TNT on a 10 Sig, mostly in the hearth. If a strike misfires, the misfired Sig could increase that to well over 50 megatons depending on the age of the Sig. |
 | Orphan | The pillars are lost while singularities are lit; the fences hold | The singularities can’t be unwound and must be caged. |
 | Brink breach | A singularity grows past the Brink | The fence can no longer hold it off matter, so it must be caged before it reaches anything. |
 | Runaway | A fence fails and the cage misses, or a breach outgrows the cage | The singularity reaches matter. Its capture grows with mass squared, so its growth runs away in finite time: a destroyer is consumed in seconds, a Michael in about a minute, most of it in the last few seconds. |
 
-### The caging sequence
+#### The caging sequence
 1. Every cradle holds a standby cage, rated to 125,000 t: a lighter cousin of the Jericho cage, which holds ten times that. Standby cages are never drawn for Jericho stock.
 
 2. On any failure, the SI cages every active singularity in that engine at once. Cages close in about 5 ms.
@@ -205,12 +205,12 @@ When an engine fails, the SI cages every active singularity in it, and the cages
 
 **Recovery.** If the pillars survived, as after a Brink breach, the Ember stays lit and fresh singularities can be struck at about 20 minutes each. An orphaned engine is dead until repaired.
 
-**Graves.** A runaway leaves a permanent singularity of roughly the ship’s mass, which fleets chart as a** grave**. Nephilim avoid striking a lit hearth directly when they want the wreck for salvage.
+**Graves.** A runaway leaves a permanent singularity of roughly the ship’s mass, which fleets chart as a **grave**. Nephilim avoid striking a lit hearth directly when they want the wreck for salvage.
 
-### X. Fits Across the Fleet
+## X. Fits Across the Fleet
 Engine fits run from a single 1 Sig on a Crusader to two 10 Sig engines on the largest Michaels, which outshine 2,000 Suns at Full.
 
-| **Class** |** Engines** |** Sig at Full** |** Suns at Full** |
+| **Class** | **Engines** | **Sig at Full** | **Suns at Full** |
 | --- | --- | --- | --- |
 | Crusader | One 1–2 Sig | 1–2 | 100–200 |
 | Steeple | One 3–5 Sig | 3–5 | 300–500 |
@@ -225,7 +225,7 @@ The Warden’s oversized engine in a small hull is why the class is so volatile.
 
 Astrea’s star, at about 1.2 million Suns, outshines her engines about a hundred times over; the engines thread and steer the Stellar Round, and the star fuels it. Filling the Eye of God’s threading reserve takes about 200–900 million Sig-seconds, which is why recharge takes weeks to months.
 
-### XI. Michael Class Power Budget and Costs
+## XI. Michael Class Power Budget and Costs
 In combat, a 20 Sig Michael puts 12 Sig into its armor, the Whipple System’s standard operating power. Whipple strength below is a percentage of that figure; a rupture requires 67% or less (Whipple System, IX).
 
 | Posture | Engine state | Output (Sig) | Drives | Heavy guns | Whipple (strength) | Banks | PD & services | Radiators |
@@ -256,7 +256,7 @@ What things cost
 
 - Conventional turret GWEs: negligible at this scale.
 
-### XII. Paraspace Energy
+## XII. Paraspace Energy
 A rupture requires a ship to reach an energy threshold set by its mass, while the [[paraspace|Guide Anchor]] costs every hull the same.
 
 Rupture threshold. Threshold = 3 × 10¹³ J × (ship mass in kg)^0.85. The ship’s current kinetic energy counts toward it, and the rupture drive supplies the rest.

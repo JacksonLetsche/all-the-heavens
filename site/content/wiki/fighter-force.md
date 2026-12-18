@@ -8,36 +8,35 @@ model: "rapier"
 aliases: ["Rapier","Rapiers","starfighter","starfighters"]
 source: "The Final Crusade worldbuilding document"
 ---
-### Kingdom of the Crown – Naval & Planetary Air Arms
 Two rival companies build the Air Wing: Slughorn Starcraft builds the vacuum and hybrid fighters, and Holloway Aircraft the sub-orbital fighters and bombers. All of them burn skipjack from the Skipjack Fuel Company in atmosphere (see [[chartered-companies|Chartered Companies]]).
 
-### I. UNIVERSAL TECHNICAL FOUNDATIONS
+## I. Universal Technical Foundations
 
-### Propulsion (Space-Capable Craft)
+#### Propulsion (Space-Capable Craft)
 All starfighters and hybrids utilize **Fusion Drives**, optimized for:
 
 - Vacuum operation
 
 - High thrust-to-mass ratios
 
-### Atmospheric vs Orbital Flight
+#### Atmospheric vs Orbital Flight
 - Space and hybrid craft rely on **directional jet arrays** and vectored thrust
 
 - Little reliance on wings, tails, or ailerons
 
 - Sub-orbital craft rely entirely on aerodynamic control surfaces
 
-### Armament Doctrine
+#### Armament Doctrine
 - Vacuum combat: [[ballistics-in-space|GWE]] guns (limited energy weapons on extremely rare and experimental hulls)
 
 - Atmospheric combat: GWE guns, rockets, bombs
 
 - No energy shielding
 
-### FTL
+#### FTL
 Rupture drives are not mounted on fighter-size craft, with minor exceptions such as small couriers. Power and mass are not the limit, since a fusion craft can pay a rupture threshold. The limit is the [[paraspace|Paraspace]] Rupture Drive itself, which shapes that power into a successful rupture.
 
-### II. PURE STARFIGHTERS (VACUUM-ONLY)
+## II. Pure Starfighters (Vacuum-only)
 
 ### 1. Valor
 **Role:** Space Superiority Starfighter
@@ -67,7 +66,7 @@ Rupture drives are not mounted on fighter-size craft, with minor exceptions such
 
 - High pilot attrition accepted as necessary
 
-### Notes
+#### Notes
 The Valor is the most widely produced space fighter in human service and forms the backbone of fleet engagements.
 
 ### 2. Arbiter
@@ -92,7 +91,7 @@ The Valor is the most widely produced space fighter in human service and forms t
 
 - Operates in layered defensive screens
 
-### Notes
+#### Notes
 Arbiters are often deployed with capital ships rather than other fighter squadrons.
 
 ### 3. Kestrel
@@ -115,10 +114,10 @@ Arbiters are often deployed with capital ships rather than other fighter squadro
 
 - Often paired with Spotlight and [[choir-class|Choir-class]] vessels
 
-### Notes
+#### Notes
 The information tendrils of the Communication and Surveillance corps. Comm Surv ships are their only mobile launchers, though stations carry Kestrels as well.
 
-### III. HYBRID FIGHTERS (SPACE + ATMOSPHERE)
+## III. Hybrid Fighters (Space + Atmosphere)
 
 ### 4. Rapier
 **Role:** Hybrid Superiority Fighter
@@ -142,7 +141,7 @@ The information tendrils of the Communication and Surveillance corps. Comm Surv 
 
 - Pilots rigorously screened for skill
 
-### Notes
+#### Notes
 The Rapier is expensive, rarer, and lethal—seen as the pinnacle of single-seat fighter design.
 
 ### 5. Halberd
@@ -167,7 +166,7 @@ The Rapier is expensive, rarer, and lethal—seen as the pinnacle of single-seat
 
 - Often small first craft into contested gravity wells
 
-### IV. SUB-ORBITAL / ATMOSPHERIC FIGHTERS
+## IV. Sub-orbital / Atmospheric Fighters
 
 ### 6. Archer
 **Role:** Atmospheric Air Superiority Fighter
@@ -191,7 +190,7 @@ The Rapier is expensive, rarer, and lethal—seen as the pinnacle of single-seat
 
 - Emphasis on reliability and maintainability
 
-### Notes
+#### Notes
 The Archer is the planetary equivalent of the Valor: simple, numerous, and effective.
 
 ### 7. Goose
@@ -218,14 +217,14 @@ The Archer is the planetary equivalent of the Valor: simple, numerous, and effec
 
 - Often coordinates directly with ground commanders
 
-### Notes
+#### Notes
 The Goose is loved by infantry and despised by enemies. “Coming in hot” and “danger close” are a Goose pilot’s favorite phrases.
 
-### V. BOMBERS (NO HYBRIDS)
+## V. Bombers (No Hybrids)
 
 ### 8. Sledge
 **Role:** Heavy Orbital Bomber
-### Primary Mission
+#### Primary Mission
 - Planetary bombardment after orbital dominance
 
 - Anti-capital ship assault when additional firepower is required
@@ -246,7 +245,7 @@ The Goose is loved by infantry and despised by enemies. “Coming in hot” and 
 
 - Used to beat enemy forces into submission with raw firepower
 
-### Notes
+#### Notes
 The Sledge is a blunt instrument, used when precision is not preferred over leveling a cardinal direction.
 
 ### 9. Sling

@@ -9,7 +9,7 @@ children: ["starship-adagio"]
 infobox: {"Span":"3318–5702"}
 source: "The Final Crusade worldbuilding document"
 ---
-### Foundations
+## Foundations
 - 3318: **[[paraspace|Paraspace]] discovered**, enabling time-based FTL and opening interstellar colonization.
 
 - 3318–3994: Early, cautious colonization; Paraspace hazards and Dimensional Shear Events (DSEs) become part of spacer culture and theology.
@@ -32,5 +32,5 @@ source: "The Final Crusade worldbuilding document"
 
 - c.5670–5702: The **Long Search** sends exploration fleets beyond known human space, a missionary expedition first and a military one second, pushing Paraspace to new edges and picking up disturbing hints of non-human bio-wreckage.
 
-### Theaters
+## Theaters
 - No true “war theaters” yet; the Kingdom is consolidating internal space and mapping outward routes.

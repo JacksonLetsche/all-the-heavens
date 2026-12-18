@@ -18,8 +18,7 @@ source: "The Final Crusade worldbuilding document"
 
 - **Design note:** The faith closely follows historic Christianity, simplified the way Narnia simplifies it, and stays within Evangelical Reformed Protestant orthodoxy. Only the divine titles, the factions, and the church’s vocabulary shift a shade. Biblical people and places keep their real names (Adam, Noah, Golgotha, Jericho, Goliath, Michael, Gehenna). The account follows the Bible as written up to the Flood; after the Flood it is purposely kept vague.
 
-1. **The One Throne**
-
+### 1. The One Throne
 a. The King Beyond the Stars is one God in three Persons, together called **the One Throne** (Rev 22:1: one throne shared by God and the Lamb).
 
 i. **The King Beyond the Stars**: in the strict sense, the Father.
@@ -32,9 +31,8 @@ b. The three are not three gods, and they are not one Person wearing three roles
 
 c. “Prince” names the Son’s relation to the King as Son and Heir, never a lesser rank. The Holy Text calls him Prince of Peace (Isa 9:6) and heir of all things (Heb 1:2), and in the Heir Psalm the King gives his Son the nations as an inheritance (Ps 2). At the Return he is hailed King of Kings (Rev 19:16).
 
-2. **Names of the Faith**
-
-| **What it is** |** Kingdom name** |** Note** |
+### 2. Names of the Faith
+| **What it is** | **Kingdom name** | **Note** |
 | --- | --- | --- |
 | God, the whole Trinity | The King Beyond the Stars; “the King”; “the Name” | The three levels of formality |
 | The Father | The King Beyond the Stars (strict sense) |  |
@@ -42,7 +40,7 @@ c. “Prince” names the Son’s relation to the King as Son and Heir, never a 
 | The Holy Spirit | The Breath (formally, the Breath of the King) |  |
 | The Trinity | The One Throne | Rev 22:1 |
 | Satan | [[nephilim|The Accuser]] | What *satan* means |
-| The Bible | The Holy Text: *The Promise* and* The Kept Promise* |  |
+| The Bible | The Holy Text: *The Promise* and *The Kept Promise* |  |
 | The gospel | The Word of the Kingdom | Matt 13:19 |
 | Believers / the church | The Faithful |  |
 | Unbelievers | The Sodden | Pairs with the Flood: the drowned |
@@ -55,8 +53,7 @@ c. “Prince” names the Son’s relation to the King as Son and Heir, never a 
 | Calendar | *[[dates-and-the-annum|Anno Principis]]* (A.P.) | Counted like AD; Latin is the theological language on every world |
 | The state | The Kingdom (formally the Kingdom of The King Beyond the Stars; also the Kingdom of the Crown) |  |
 
-3. **Central beliefs**
-
+### 3. Central beliefs
 a. There is one ultimate God who made everything and rules over it.
 
 b. Human beings are fallen in Adam and morally flawed, and they need forgiveness and restoration from that God.
@@ -71,8 +68,7 @@ e. The Holy Text was given through the prophets and the Prince’s apostles and 
 
 f. The Nephilim and the demonic refuse the King by nature and stand outside redemption, and they must be destroyed. Humans are different: the sword can restrain crime but cannot create faith, and conversion is the Breath’s work through the Word.
 
-4. **Core values**
-
+### 4. Core values
 a. Worship God and love other people deeply.
 
 b. Practice humility, repentance, forgiveness, honesty, and mercy.
@@ -83,14 +79,12 @@ d. Seek truth, goodness, and a life shaped by moral discipline rather than self-
 
 e. Seek out evil and destroy it.
 
-5. **Life and hope**
-
+### 5. Life and hope
 a. Followers are expected to gather in community, worship, pray, and live by moral teachings.
 
 b. The faith looks toward the Return of the Crown Prince, the resurrection of the body, the final judgment, and a new heaven and new earth without evil or suffering. The Proclamation’s promise of that Return is what prompted the Final Crusade.
 
-6. **The Story as the Holy Text Tells It**
-
+### 6. The Story as the Holy Text Tells It
 a. **Before the stars.** The King, the Prince, and the Breath exist eternally as the One Throne. They create the [[angels-and-paraspace|angels]], and then the heavens and the earth. The Accuser leads a rebellion of angels, who become demons.
 
 b. **The Garden.** The account follows Genesis as written: Adam and Eve, the Fall, and sin passing to every child of Adam. It includes the first promise, that the woman’s offspring will crush the serpent’s head (Gen 3:15). The Faithful read this as the first word about the Prince.
@@ -125,11 +119,10 @@ e. The Return is triggered by proclamation, not by every soul believing. The Pro
 
 f. The Kingdom never claims to force the Return. The King ordained the means along with the end, so the Crusade is a means he appointed, not a lever on him.
 
-8. **The Confession of the One Throne**
-
+### 8. The Confession of the One Throne
 *I believe in the King Beyond the Stars, the Father Almighty, Maker of the heavens and the earth, of all things seen and unseen.*
 
-*I believe in the Crown Prince, his only Son, true King from true King, begotten, not made, one in being with the Father. For us and for our rescue he came down from beyond the stars, took flesh by the Breath of the King, and was born of a virgin. He was nailed to the Tree, bore the judgment due his people, died, and was buried. On the third day he rose again, as the prophets foretold. He ascended beyond the stars and sits at the King’s right hand. He will return in glory to judge the living and the dead, an**d his Kingdom will have no end.*
+*I believe in the Crown Prince, his only Son, true King from true King, begotten, not made, one in being with the Father. For us and for our rescue he came down from beyond the stars, took flesh by the Breath of the King, and was born of a virgin. He was nailed to the Tree, bore the judgment due his people, died, and was buried. On the third day he rose again, as the prophets foretold. He ascended beyond the stars and sits at the King’s right hand. He will return in glory to judge the living and the dead, and his Kingdom will have no end.*
 
 *I believe in the Breath of the King, the Lord and Giver of life, who spoke by the prophets and gives faith to the dead.*
 
@@ -137,8 +130,7 @@ f. The Kingdom never claims to force the Return. The King ordained the means alo
 
 a. “Gives faith to the dead” expresses Ephesians 2: the King alone makes the spiritually dead alive. “Unbreakable Word” draws on John 10:35 (“Scripture cannot be broken”) and confesses the inerrancy of the Holy Text.
 
-9. **The Church in Practice**
-
+### 9. The Church in Practice
 a. **Leadership.** Each congregation is led by a minister and a body of elders, with deacons for works of mercy. Congregations answer to a world assembly, worlds to sector synods, and synods to the Bright Council. The Bright Council guards and confesses doctrine, but it stands under the Holy Text, never over it: councils can err, and the Text cannot. There is no papacy.
 
 b. **No priests.** The Crown Prince is the only mediator between the King and humanity (1 Tim 2:5). Ministers and chaplains preach, teach, and counsel; they do not stand between the Faithful and the King.

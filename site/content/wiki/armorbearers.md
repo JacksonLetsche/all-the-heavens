@@ -7,7 +7,7 @@ visibility: "public"
 aliases: ["Accuser’s Armorbearers","Armorbearers","Armorbearer"]
 source: "The Final Crusade worldbuilding document"
 ---
-### 1. Core Nature and Role
+## 1. Core Nature and Role
 - Exactly **six Armorbearers exist at any given time**.
 
 - They are [[nephilim|Nephilim]] of extraordinary innate physical and sorcerous power, further empowered by The Accuser himself.
@@ -32,7 +32,7 @@ source: "The Final Crusade worldbuilding document"
 
 - **Lahmi** (Direct Offense), after Goliath’s brother (1 Chr 20:5). Lahmis are typically the most hotheaded, and the most interested in destruction.
 
-### 2. Lifecycle
+## 2. Lifecycle
 - Armorbearers are **born**, not created.
 
 - They cannot be engineered or ordained outside of being born with potential.
@@ -45,7 +45,7 @@ source: "The Final Crusade worldbuilding document"
 
 - Ordinary Nephilim rarely live past 150. Armorbearers slow their aging significantly once they come into their power, and can live naturally to 500, if they survive their fellow Nephilim.
 
-### 3. Combat and Power
+## 3. Combat and Power
 - Presence and Terror
 
 - Fear Field

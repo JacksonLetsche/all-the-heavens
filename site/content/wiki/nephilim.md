@@ -8,7 +8,7 @@ featured: true
 aliases: ["Nephilim","Renowned","the Renowned","Bashan","The Accuser"]
 source: "The Final Crusade worldbuilding document"
 ---
-### 1. Origin and Nature
+## 1. Origin and Nature
 - The Nephilim are **biologically descended from pre-Flood giants**.
 
 - They are **part-human, part-demon**.
@@ -37,7 +37,7 @@ source: "The Final Crusade worldbuilding document"
 
 - Each has a minor gift: a lesser version of one [[armorbearers|Armorbearer]] power, or another minor sorcery of its own, such as kindling a small flame or sensing the living through a wall.
 
-### 2. Theology and Allegiance
+## 2. Theology and Allegiance
 - The Nephilim worship **The Accuser** as their god.
 
 - They hate [[king-beyond-the-stars|The King Beyond the Stars]] and all his works.
@@ -50,14 +50,14 @@ source: "The Final Crusade worldbuilding document"
 
 - They heard the Word of the Kingdom at First Contact and refused it; the Kingdom holds that proclamation as testimony against them.
 
-### 3. Society and Civilization
+## 3. Society and Civilization
 - The Nephilim possess a **centralized civilization**.
 
 - Governed by the **Accuser’s Armorbearers (AA)** as a ruling caste who commune with The Accuser for direction. A demonic theocracy.
 
 - They call themselves **the Renowned**, after the “men of renown” of Gen 6:4. In Hebrew the phrase means, literally, “men of the Name.” The Kingdom calls the King the Name; the Nephilim claim the title for themselves.
 
-- They speak two languages. **Old Speech** descends from the one language all humans spoke before Babel (Gen 11:1).** Brim**, the language of the demons, is their liturgical and high language.
+- They speak two languages. **Old Speech** descends from the one language all humans spoke before Babel (Gen 11:1). **Brim**, the language of the demons, is their liturgical and high language.
 
 - Their throneworld is **Bashan**, a name from their own legends, perhaps of a mountain from before the Flood. The Kingdom reads it through Ps 68:15–16, where the many-peaked mountain of Bashan looks with envy at the mountain the King chose for His dwelling (see 10. Bashan).
 
@@ -87,7 +87,7 @@ source: "The Final Crusade worldbuilding document"
 
 - A strategic weapon.
 
-### 4. Reproduction
+## 4. Reproduction
 - Nephilim reproduce naturally.
 
 - Demons still come down to the most attractive Nephilim women, which keeps the demonic lineage strong. Being chosen is an exceedingly great privilege in Nephilim society.
@@ -100,7 +100,7 @@ source: "The Final Crusade worldbuilding document"
 
 - Maximum: ~150 Annums.
 
-### 5. Attitude Toward Humanity
+## 5. Attitude Toward Humanity
 - Humanity is hated as The King Beyond the Stars’ favored and saved creation.
 
 - Conversion is rejected violently and absolutely.
@@ -115,7 +115,7 @@ source: "The Final Crusade worldbuilding document"
 
 - Escape from Nephilim captivity is nearly impossible and being captured is the worst fate.
 
-### 6. Why the Nephilim Never Found Earth
+## 6. Why the Nephilim Never Found Earth
 - The galaxy is unbelievably vast. Even with humanity spread across more than a million worlds, the Nephilim would have had to make a long chain of incredibly specific choices to run into it: a needle in a haystack.
 
 - The Nephilim are less populous than the Kingdom but more densely settled, and far less focused on outward expansion.
@@ -124,7 +124,7 @@ source: "The Final Crusade worldbuilding document"
 
 - The demons know where Earth is, but the King forbids them to give it to the Nephilim, and they cannot cross a limit He sets (compare Job 1:12; 2:6).
 
-### 7. Paraspace Power
+## 7. Paraspace Power
 - Paraspace is neither good nor evil in itself. The demons taught the Nephilim to grow creatures that draw their power directly from it instead of needing food and water. Every Mourner and every grown creature runs on Paraspace energy. Some, like the Wine Beasts, are less connected and must also refuel off their victims.
 
 - Each creature can draw only so much power at once before it explodes. The limit scales with its size.
@@ -147,27 +147,27 @@ source: "The Final Crusade worldbuilding document"
 
 - **Defense.** The Kingdom far outclasses them in firepower, but the Nephilim hold a heavy defensive advantage: Mourner armor vents much of each strike into Paraspace (see The Nephilim and Regrowth).
 
-### 8. Growth and Nurseries
+## 8. Growth and Nurseries
 - Mourners hatch from eggs. The hatchling is the Mourner Core, which can be grown to any size with enough biomass and engineering.
 
 - Growth slows as size rises. A Carrion grows to size in 4 months, a Blight in an Annum, a Butcher in about 2 Annums, and an Abaddon in 50 Annums. A Red Wolf takes 6 months, longer than a Carrion, because it needs more specific functions and higher thought.
 
 - Every Nephilim creation lacks one of the five senses. Even with demonic guidance, the Bio-smiths have never grown a creature with all five at once. Machine-based creations such as Mourners and fighters simply lack taste. The soldier-type abominations, large and small, are the ones distinctly missing a sense, with their other senses heightened or more visibly present to make up for it. Nephilim creations can still be exceedingly skillful in any number of ways.
 
-- Because they can grow so much so fast, the Nephilim built **nursery worlds** and** nursery stations**: whole worlds and stations given over to growing new soldiers and ships.
+- Because they can grow so much so fast, the Nephilim built **nursery worlds** and **nursery stations**: whole worlds and stations given over to growing new soldiers and ships.
 
 - Nurseries are a weak point. A Kingdom assault on one can degrade Nephilim production in a way the Nephilim taking an ordinary Kingdom world cannot.
 
 - Every nursery world processes humans into raw biomass. For how the Kingdom decides whether to go in, see [[technology-and-warfare|Technology and Warfare]], 6.
 
-### 9. Communication
+## 9. Communication
 - **Bio-connection.** Nephilim creatures are linked to one another, which also gives Mourners coordinated fire control between ships. Because they draw on Paraspace, the link reaches faster than light. Across light-years, though, it takes a creature whose sole purpose is communication, focusing heavily.
 
 - **DSE flashing.** When no link is available, the Nephilim signal with patterned DSE flashes. They use them in emergencies, when communication lines have broken down, or for single-instruction messages, since flashes are less reliable than the link.
 
 - **Messenger ships.** Like the Kingdom, the Nephilim can send a messenger ship through Paraspace to beam its message once in-system and rupture out again. The other two methods are uniquely Nephilim.
 
-### 10. Bashan
+## 10. Bashan
 - Bashan is the pinnacle of the Nephilim, their Eden of sorts: a fertile garden world of lovely highlands.
 
 - It is kept for the Nephilim alone. No nurseries, refineries, or Beasts are kept there, apart from an honor guard of select Beasts for higher-ranking individuals. The one human exception is a small circle of high-level cult leaders: defectors who proved themselves, or whose ancestors did, loyal to the Renowned, and who are allowed shelter in the capital. Late in the war, the Nephilim pull back every force they can to guard Bashan, human cult armies among them.
@@ -190,7 +190,7 @@ source: "The Final Crusade worldbuilding document"
 
 - Last, all six Armorbearers together: the one force strong enough to bend orbital mechanics, which is why the war ends on the ground.
 
-### 11. Military Organization
+## 11. Military Organization
 - **Strength and cunning.** Rank is taken, not given. A Nephilim rises by strength, challenging a superior to single combat for his place, or by cunning, outmaneuvering or disgracing him. Scheming is legitimate if it succeeds; failure means death.
 
 - **Recognizing talent.** The Nephilim are smart enough to recognize power when they see it. When a subordinate’s strength is visible enough, promoting him is often the better play, because recognizing and promoting talent looks good to one’s own superiors.

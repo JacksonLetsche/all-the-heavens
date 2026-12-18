@@ -65,7 +65,7 @@ Pilots have specific ranks and limits as well as categories
 
 - **Equivalent rank:** T Officer
 
-- **Ship Classes:** ** **simulators, trainers, probationary flights
+- **Ship Classes:**  simulators, trainers, probationary flights
 
 - **Wingman Pilot** – qualified combat pilot usually following a lead
 

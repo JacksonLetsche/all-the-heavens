@@ -11,7 +11,7 @@ source: "The Final Crusade worldbuilding document"
 ---
 - **Goal:** Reforge retaken systems into strongholds—purging corruption, rebuilding industry, and setting up staging points for the [[overview|Final Crusade]].
 
-### Forces
+#### Forces
 - Reconstruction fleets, ground forces, and ecclesiastical teams.
 
 - **Tone:** Purification and preparation; the galaxy is being purged of evil and made re-inhabitable. 

@@ -7,13 +7,12 @@ visibility: "public"
 aliases: ["Lord Regent","High Council","Bright Council","Ausrameistis"]
 source: "The Final Crusade worldbuilding document"
 ---
-### The Kingdom
+## The Kingdom
 - The Kingdom is a unified human civilization ruled largely from [[astrea-vulcanus|Astrea Vulcanus]], where the High Council sits in the Inner Galleries. Earth remains its symbolic heart: Ausrameistis, the largest and most beautiful city on Earth, is humanity’s capital in name and ceremony, and the government returns there for great events and occasions. Its political structure is designed to preserve merit, suppress corruption, and maintain order across a vast imperial territory.
 
 - The system is intentionally hierarchical, but not hereditary by default. Office is earned through education, apprenticeship, review, and moral fitness rather than bloodline alone.
 
-1. **Supreme Authority**
-
+### 1. Supreme Authority
 - The highest ruling authority is the Lord Regent. He is the sovereign executive of the Kingdom in all but name, the face of the state, and the final civil authority, constrained only by the High Council’s veto and by the need for its approval for war and glassing.
 
 - The Kingdom has no human king. Its King is the [[king-beyond-the-stars|Crown Prince]], who will take his throne at the Return, and the Lord Regent holds that throne in trust until then. In the Great Hall at Ausrameistis the throne stands empty, and the Regent’s seat stands below it.
@@ -22,15 +21,14 @@ source: "The Final Crusade worldbuilding document"
 
 - The Lord Regent may remove Cores directly, and in practice serves as the final arbiter of kingdom-wide executive action.
 
-2. **High Council**
-
+### 2. High Council
 - Below the Lord Regent sits the High Council, the Kingdom’s top territorial ruling body. It is an oligarchical council made up of representatives from the Kingdom’s major territories, with modest population weighting so larger territories have more sway without overwhelming smaller ones.
 
 - A territory like the [[the-reaches|Reichlands]] may have up to three representatives, while smaller territories may have one. This keeps the council broad, representative, and still balanced.
 
 - The High Council reports to the Lord Regent as a body, and individual members also answer to both the council and the Regent. The council constrains the Lord Regent in two ways. Most of his decisions stand unless the council vetoes them: by unanimity for smaller-impact decisions, and by supermajority for major ones. War and glassing work the other way. They need both the Regent’s order and a council supermajority in favor, so nothing happens until the council approves.
 
-### Cores
+## Cores
 - The Cores are the heads of ministry across the major functions of the Kingdom. They are not territorial rulers; their authority is functional, not geographic.
 
 - Cores sit on the High Council and vote as councilmembers, but their power outside the council is tied to their ministry. They are independently authoritative inside their own ministries unless the Lord Regent intervenes.
@@ -139,8 +137,7 @@ source: "The Final Crusade worldbuilding document"
 
 - Service of The King Beyond The Stars
 
-3. **Bright Council**
-
+### 3. Bright Council
 - The Bright Council is the Kingdom’s religious authority. It is composed of Bright Lords and a Presiding Minister, and it governs doctrine and theological matters.
 
 - The Presiding Minister rotates every 7 [[dates-and-the-annum|Annums]].
@@ -155,8 +152,7 @@ source: "The Final Crusade worldbuilding document"
 
 - The Bright Council does not declare war. It rules only on whether the sword is lawful; the Lord Regent and High Council declare war.
 
-4. **Territorial Layers**
-
+### 4. Territorial Layers
 - Below the High Council are the territorial ranks that govern the empire in descending scale.
 
 - Counts each oversee a sector, a large slice of their territory’s space, beneath the purview of its High Council members.
@@ -173,8 +169,7 @@ source: "The Final Crusade worldbuilding document"
 
 - These layers are administrative rather than military. Only the Lord Regent holds military rank in this structure; the others are political offices.
 
-5. **Merit System**
-
+### 5. Merit System
 - To enter any office, even a low administrative post such as financial manager, a person must pass through the Sword and Shovel College. The College is the Kingdom’s rigorous merit gateway for public life.
 
 - The pipeline is:
@@ -197,24 +192,21 @@ source: "The Final Crusade worldbuilding document"
 
 - This system self-selects for competence over time. Those who perform well may rise to higher levels of power, others may plateau, and those who fail are removed from the pipeline.
 
-6. **Character Standards**
-
+### 6. Character Standards
 - Competence is necessary, but moral character is equally essential. Any unrepentant immorality is grounds for immediate removal from office.
 
 - Any grievous immorality, repentant or not, is also grounds for removal, though restoration may be possible much later. This applies to all offices at every level of government.
 
 - Sexual immorality, idolatry, and unnecessary violence are treated with exceptional severity. Private life counts as well as public conduct; an official’s hidden affair can result in public stripping of title and punishment if exposed and corroborated.
 
-7. **Review and Removal**
-
+### 7. Review and Removal
 - Every office, from the bottom to the top, is subject to periodic review and reassignment. This keeps the state flexible and prevents office from becoming personal property.
 
 - An official may not be removed without proof of wrongdoing corroborated by at least two witnesses. This protects against vendettas and false accusations while still allowing discipline when corruption is established.
 
 - Removal and punishment are distinct and must both occur. Punishment may follow as fines, restitution, flogging, exile, or death, depending on the offense and the applicable law.
 
-8. **Punishment System (Not limited to officials)**
-
+### 8. Punishment System (Not limited to officials)
 The Kingdom does not use prisons. 
 
 - Instead, its punishment categories are:
@@ -231,22 +223,19 @@ The Kingdom does not use prisons.
 
 - This keeps punishment public, direct, and final rather than custodial. It also fits the Kingdom’s theological and legal seriousness.
 
-9. **Succession and Advancement**
-
+### 9. Succession and Advancement
 - No office is hereditary by nature. A son may succeed his father only if he independently progresses through the proper channels and earns the role.
 
 - The same is true at the top. The Lord Regent is not hereditary, and when a Regent dies or falls vacant, the High Council gathers at Astrea Vulcanus to vote in a new one.
 
 - The new Lord Regent does not have to be a sitting High Council member, though that is common. The rule preserves legitimacy through selection rather than inheritance.
 
-10. **Lord Regent Succession**
-
+### 10. Lord Regent Succession
 - When the Lord Regent dies or the office becomes vacant, the High Council convenes in one of Astrea Vulcanus’s innermost galleries and votes on a replacement. This ritual reinforces both continuity and the symbolic centrality of Astrea Vulcanus.
 
 - The Lord Regent and the High Council rule largely from Astrea Vulcanus, with stints on Earth for coronations, memorials, and other events. Ausrameistis remains the imperial capital in name and ceremony, and the palace and Great Hall are located there.
 
-11. **Core Principles**
-
+### 11. Core Principles
 The ruling system is built on five principles:
 
 - Merit over birth.
@@ -259,8 +248,7 @@ The ruling system is built on five principles:
 
 - Spiritual authority separated from civil administration
 
-12. **Law and Order**
-
+### 12. Law and Order
 - Planets are self-governing under Kingdom principles.
 
 - **Inquisitors** exist:
@@ -279,8 +267,7 @@ The ruling system is built on five principles:
 
 - Civilians have ready access to starships, by charter or ownership. A non-believer who finds the location of a Nephilim world, station, or outpost can rupture there. Those not shot down on arrival are likely turned into thralls or [[monstrosities|abominations]] by Nephilim bio-processes. They go out of hatred for the Kingdom and what it stands for, deluded into believing the Nephilim empire is better.
 
-13. **Military Eligibility and Service Limits**
-
+### 13. Military Eligibility and Service Limits
 - **Expected service applies only to men aged 18–62**.
 
 - Men outside this age range are **explicitly prohibited** from military service.
@@ -303,8 +290,7 @@ The ruling system is built on five principles:
 
 - Avoidance of total societal militarization
 
-14. **Non-Serving Male Roles**
-
+### 14. Non-Serving Male Roles
 - Not all eligible men must serve in direct combat roles.
 
 - Married men are exempt from service for one Annum starting on the day of their wedding.
@@ -327,12 +313,10 @@ The ruling system is built on five principles:
 
 - A functioning post-war society rather than a hollowed empire
 
-15. **Marriage and Family Policy**
-
+### 15. Marriage and Family Policy
 - **All married men, regardless of role**, are entitled to:
 
-### One full month of marriage leave per Annum
-- This leave is:
+- **One full month of marriage leave per Annum.** This leave is:
 
 - Mandatory to honor
 

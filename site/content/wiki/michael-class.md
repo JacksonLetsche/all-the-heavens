@@ -11,9 +11,9 @@ source: "The Final Crusade worldbuilding document"
 ---
 **Names**: *Big Iron, Devil May Cry, The Indomitable Human Spirit (Called The Indomitable), Wayward Scalpel, [[patient-zero|Patient Zero]], Headstone Engine, White Raven, Nevermore*
 
-### Name Persona
+## Named ships
 ### Big Iron
-- The oldest Michael class and the first ship to be fitted with a [[ballistics-in-space|relativity weapon]], *Big Iron* was the first display of the true power the Kingdom was capable of. She was the first of everything, the first of her class, the first with a relativity weapon, and the first to be deployed in combat against the [[nephilim|Nephilim]]. She participated in nearly every outer planet conflict she could get her hands on, and the Nephilim only were able to tear the systems away when* Big Iron *wasn’t present.
+- The oldest Michael class and the first ship to be fitted with a [[ballistics-in-space|relativity weapon]], *Big Iron* was the first display of the true power the Kingdom was capable of. She was the first of everything, the first of her class, the first with a relativity weapon, and the first to be deployed in combat against the [[nephilim|Nephilim]]. She participated in nearly every outer planet conflict she could get her hands on, and the Nephilim only were able to tear the systems away when *Big Iron* wasn’t present.
 
 - Veteran crew claim she growls before firing, and all crew feel she has a different personality from the other ships in her class. Her SI, “Marshall,” has seen countless battles and has the ability and experience of a full [[choir-class|Choir]] Loft vessel of his own. Big Iron is revered as the juggernaut that built the dreadnoughts, the first of the Michael Class.
 
@@ -28,9 +28,9 @@ source: "The Final Crusade worldbuilding document"
 - Her SI, “Florence,” is calm, deliberate, and oddly uncaring for self-preservation, though many assume that’s because it watched its entire crew die.
 
 ### The Indomitable Human Spirit
-- As the largest Michael Class ever built at 150 miles, *The Indomitable* is the flagship of the Kingdom’s navy. She is the sword belted to humanity’s thigh.* The Indomitable* is the only vessel equipped with 4 relativity weapons due to her titanic size and crew capacity, vaporizing entire cardinal directions with both speed and precision.* The Indomitable*’s arrival is not an attempt to win the fight, but a quiet hand raised to signal that your time has come to an end.
+- As the largest Michael Class ever built at 150 miles, *The Indomitable* is the flagship of the Kingdom’s navy. She is the sword belted to humanity’s thigh. *The Indomitable* is the only vessel equipped with 4 relativity weapons due to her titanic size and crew capacity, vaporizing entire cardinal directions with both speed and precision. *The Indomitable*’s arrival is not an attempt to win the fight, but a quiet hand raised to signal that your time has come to an end.
 
-- *The Indomitable* boasts the most powerful ship-borne SI system in the Kingdom’s navy, “John.” John is not only a warmind of his own, but also the custodian of the titanic flagship in a way the other Michael [[synthetic-intelligences|SIs]] are not. It is deeply concerned with its crew’s spiritual wellbeing and the supporting role that* The Indomitable *provides to the rest of the fleet.* The Indomitable *rarely attempts to take the spotlight, often opting to provide support rather than fly in and take the glory but may do the former if the situation requires it. 
+- *The Indomitable* boasts the most powerful ship-borne SI system in the Kingdom’s navy, “John.” John is not only a warmind of his own, but also the custodian of the titanic flagship in a way the other Michael [[synthetic-intelligences|SIs]] are not. It is deeply concerned with its crew’s spiritual wellbeing and the supporting role that *The Indomitable* provides to the rest of the fleet. *The Indomitable* rarely attempts to take the spotlight, often opting to provide support rather than fly in and take the glory but may do the former if the situation requires it. 
 
 ### Wayward Scalpel
 - The smallest of the Michael Class, her design prioritized rapid deployment, making her the fleet’s precision tool. If you’ve seen a Michael-class hull, you’ve probably seen Wayward Scalpel. She’s always on the move and almost always on deployment. 
@@ -45,23 +45,23 @@ source: "The Final Crusade worldbuilding document"
 - Headstone Engine is the scarred, weathered backbone of the Kingdom’s navy.
 
 ### White Raven
-- Once believed to be cursed during construction, *White Raven* was one of the last Michael Class vessels built in the last days of the Kingdom’s golden era. Delays, unexplained accidents, sabotage, and a [[cascade-engine|Cascade Engine]] misfire during its first ignition fueled decades of superstition around the ship. When it finally joined the fleet,* White Raven* proved itself terrifyingly efficient in annihilation campaigns, performing beyond her design limits as if she had been waiting for the right time to come into being.
+- Once believed to be cursed during construction, *White Raven* was one of the last Michael Class vessels built in the last days of the Kingdom’s golden era. Delays, unexplained accidents, sabotage, and a [[cascade-engine|Cascade Engine]] misfire during its first ignition fueled decades of superstition around the ship. When it finally joined the fleet, *White Raven* proved itself terrifyingly efficient in annihilation campaigns, performing beyond her design limits as if she had been waiting for the right time to come into being.
 
 - Unlike her sisters, *White Raven* has no fixed home port and is almost never seen in formation; its presence is an omen that an operation has already been written off as terminal. Its SI core, “Miriam,” is rumored to run on fragments of predictive warfare simulations so advanced they approach prophecy, giving the ship an uncanny awareness of imminent threats and a tendency to act moments before incoming fire or dangerous situations, saving both her crew and coming to the rescue of other fleets in need of support. She heads The Conspirator Squadron.
 
-- The hull is the only Michael to be painted. She is matte black with white feathers painted along her and bears a single inscription near the prow in gold paint: *For all must end.* Among the fleet,* White Raven* is not spoken of casually. Yet every commander who’s served aboard describes it as both calm and compassionate.
+- The hull is the only Michael to be painted. She is matte black with white feathers painted along her and bears a single inscription near the prow in gold paint: *For all must end.* Among the fleet, *White Raven* is not spoken of casually. Yet every commander who’s served aboard describes it as both calm and compassionate.
 
 ### Nevermore
 - *Nevermore* was rushed out to meet the emergent Nephilim threat perhaps a little ahead of ideal timing. In the early war chaos, when [[mourners|Mourners]] and Abaddons were smashing unprepared Rim defenses and refugee corridors like the [[last-stand-of-dead-ahead|Andronicus Corridor]] were being covered by doomed ships such as *Dead Ahead*, the rushed dreadnought was thrown into the line before doctrine said it should be.
 
 - She was a mid-sized hull as far as Michaels go and slightly less armed and armored due to the rush. That didn’t make her much less of a threat, as her firepower was still incredible. Her SI was likewise rushed and not given appropriate training time, “Virginia” lacked the unstoppable power and comprehensive knowledge that other Michaels had. She took on the persona of a girl rather than a woman, which some of the crew found unnerving. Her crew was also somewhat green. Many systems were cross-trained on other capital ships, so many crewmembers adapted easily, but the Kingdom didn’t have as firm a plan as they had an insistent need.
 
-- *Nevermore* found combat immediately and freed multiple sectors before a full Abaddon-led strike group hunted her down. In that confrontation,* Nevermore* and her escort group heavily injured one of the two present Abaddon-class ships and scythed through its strike group before the second Abaddon ruptured in close and caught her with its Quasar Core Lance. It bled fire, chemicals, and crew into the void as it fell apart. The whole escort group fled or fell. Nephilim forces broke down the hull and used the salvage to bolster their own war effort, making it a large morale point for their aggressive assault at that point in the war.
+- *Nevermore* found combat immediately and freed multiple sectors before a full Abaddon-led strike group hunted her down. In that confrontation, *Nevermore* and her escort group heavily injured one of the two present Abaddon-class ships and scythed through its strike group before the second Abaddon ruptured in close and caught her with its Quasar Core Lance. It bled fire, chemicals, and crew into the void as it fell apart. The whole escort group fled or fell. Nephilim forces broke down the hull and used the salvage to bolster their own war effort, making it a large morale point for their aggressive assault at that point in the war.
 
-### Definition
+#### Definition
 The Michael-class represents the absolute apex of human naval engineering. These vessels were not originally designed for battles, but for the resolution of wars. Now with the emergence of the Nephilim threat, they transformed into the Kingdom’s flagships.
 
-### Characteristics
+#### Characteristics
 - Houses:
 
 - Relativity weapon arrays
@@ -82,10 +82,10 @@ The Michael-class represents the absolute apex of human naval engineering. These
 
 - Lead firepower provider
 
-### Doctrine
+#### Doctrine
 A Michael-class is committed only when desperate need calls for aid or unfathomable firepower is required. They are the flagships or central warships large scale naval organization and structures are built around.
 
-### Weapon count:
+#### Weapon count
 **Main battery triple**: 26
 
 **Heavy twin:** 38

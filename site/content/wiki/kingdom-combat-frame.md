@@ -45,7 +45,7 @@ The combat frame consists of three perpendicular axes: longitudinal, lateral, an
 
 The KCF is transmitted at first contact, at the beginning of a planned action, and whenever the tactical picture becomes confused.
 
-The frame of origin is called the **Datum.** It is the defined point from which all persistent grid points are measured, most often the lead capital ship in an engagement. A complete frame declaration includes: the** Datum**, the** Line** vector, the** Zenith** vector, and the time the frame becomes active.
+The frame of origin is called the **Datum.** It is the defined point from which all persistent grid points are measured, most often the lead capital ship in an engagement. A complete frame declaration includes: the **Datum**, the **Line** vector, the **Zenith** vector, and the time the frame becomes active.
 
 **Example of establishing a KCF**: “All Kingdom elements, establish combat frame. Datum is *The Boneyard*. Line is zero-four-five towards hostile center. Zenith is stellar north. Frame active mark zero-six.
 
@@ -65,42 +65,42 @@ This is particularly important for [[paraspace|Paraspace]] actions. A ship’s h
 ### Distance Standardization
 The Kingdom retains the Imperial mile as the foundational close-range unit. It adds a factor-of-one-hundred ladder so crews can speak across the enormous spaces of fleet combat without strings of five- or six-digit numbers.
 
-### Mile
+#### Mile
 - **Distance**: 1 mile
 
 - **Typical use**: docking, formation, dogfights, close-in weapons or major fleet clashes
 
 - **Spoken**: mile(s)
 
-### Centimile
+#### Centimile
 - **Distance**: 100 miles
 
 - **Typical use**: fighter screens, escort geometry, local fleet maneuver, defensive firing solutions
 
 - **Spoken**: cent(s)
 
-### Myriamile
+#### Myriamile
 - **Distance**: 10,000 miles
 
 - **Typical use**: fleet separation, long range intercepts, operational fire geometry
 
 - **Spoken**: myr [meer] (singular), myria [meer-ia] (plural)
 
-### Megamile
+#### Megamile
 - **Distance**: 1,000,000 miles
 
 - **Typical use**: system scale posture, distant force locations, cross-system firing solutions, major approach vectors
 
 - **Spoken**: meg(s)
 
-### Examples
+#### Examples
 - Fighter pilot: “Heavy contact, twelve-point-five cents.”
 
 - Fire control data: “Track 461: range twelve-point-four-nine-eight-one myria. Solution follows.”
 
 The human voice net gives only the precision required to decide; the Choir or a ship’s tactical system carries the full precision through encrypted data. That suits a civilization whose Gull vessels supply long-range detection and whose Choir systems provide exceptional tactical computation and fire-control coordination.
 
-### Operational range bands
+#### Operational range bands
 - **Hand Range:** 0-10 miles
 
 - Docking, boarding approach, collision danger, close dogfight
@@ -122,7 +122,7 @@ The human voice net gives only the precision required to decide; the Choir or a 
 - Major force positioning, strategic approach, system defense posture
 
 ### Position and Bearing
-The Kingdom uses two related methods: **bearing and elevation** **calls** for moving or newly detected contacts, and** Datum grid calls** for fixed positions, persistent targets, rendezvous volumes, firing boxes, mines, survivors, wreckage, or named maneuver points.
+The Kingdom uses two related methods: **bearing and elevation** **calls** for moving or newly detected contacts, and **Datum grid calls** for fixed positions, persistent targets, rendezvous volumes, firing boxes, mines, survivors, wreckage, or named maneuver points.
 
 ### Bearing and Elevation Calls
 Bearing is a three-digit angular value measured around the Line, Gale, Wake, Lee plane.
@@ -159,7 +159,7 @@ Bearing is a three-digit angular value measured around the Line, Gale, Wake, Lee
 
 - Line-Lee
 
-Elevation is stated relative to that plane with **Zen plus for** Zenithward elevation and** Nad minus for** Nadirward elevation.** Plane** or** zero** when the contact is level with the combat plane.
+Elevation is stated relative to that plane with **Zen plus for** Zenithward elevation and **Nad minus for** Nadirward elevation. **Plane** or **zero** when the contact is level with the combat plane.
 
 **Examples:** “Devil pair, thirty-eight miles, bearing zero-six-zero, Zen plus one-five, hot.”
 
@@ -265,7 +265,7 @@ Use the shortest, reliable class term. Things like “three devils” are helpfu
 - **Ballistic** – enemy or friendly is operational but no longer has control of thrust or orientation and is now fully ballistic
 
 ### Standard radio examples
-### Isolated fighter fight
+#### Isolated fighter fight
 A four-ship patrol has no [[seraph-class|Seraph]], station, or capital support. The lead spots enemy fighters.
 
 “Bones One to flight: free frame. Datum One. Line on hostile lead. Zen is my dorsal. Frame now.”
@@ -286,7 +286,7 @@ A four-ship patrol has no [[seraph-class|Seraph]], station, or capital support. 
 “Second devil Wakeward, opening.”
 “Copy. Reform Lineward, forty miles. Frame holds.”
 
-### Seraph-led strike wing
+#### Seraph-led strike wing
 A Seraph controls a strike group approaching an enemy screen.
 
 “All strike elements, carrier frame stands. Datum Seraph *The Boneyard*. Line is targetward. Zen is local stellar north.”
@@ -300,7 +300,7 @@ A Seraph controls a strike group approaching an enemy screen.
 “Two copies. Committing Line-Gale.”
 “Strike group is clear. Bombers cleared hot.”
 
-### Capital-fleet brawl
+#### Capital-fleet brawl
 A [[deployment-groups|strike fleet]] has entered a system and now fights a Nephilim formation.
 
 “All ships, fleet frame stands. Datum *[[michael-class|Big Iron]]*. Line on enemy center. Zen is regional stellar north. No reset without flag command.”
@@ -316,12 +316,12 @@ A [[deployment-groups|strike fleet]] has entered a system and now fights a Nephi
 “Enemy capital kindling, Line zero-one-zero, Zen six.”
 “[[radiance-class|Radiance]] battery, target confirmed. Fire when solution is clean.”
 
-### Persistent target grid
+#### Persistent target grid
 “Target package at Datum grid: Line twelve myria, Gale three-point-two, Nad point-eight. Enemy carrier is holding Wake of the package by four cents.”
 
 “Copy package. We approach from Lee-Zen, maintain standoff two cents.”
 
-### Distress call
+#### Distress call
 “Mayday, Mayday, this is [[crusader-class|Crusader-class]] *Flammable*. Datum grid Line six cents, Lee one-point-two, Nad point-four. Mobility kill, boarders inbound from Gale. Friendly IFF valid.”
 
 ### Doctrine extract
@@ -330,11 +330,11 @@ A [[deployment-groups|strike fleet]] has entered a system and now fights a Nephi
 ### Coordinate grammar
 The same simple grammatical rules apply everywhere:
 
-- **Line** and** Wake** replace positive/negative longitudinal numbers.
+- **Line** and **Wake** replace positive/negative longitudinal numbers.
 
-- **Gale** and** Lee** replace positive/negative lateral numbers.
+- **Gale** and **Lee** replace positive/negative lateral numbers.
 
-- **Zen** and** Nad** replace positive/negative vertical numbers.
+- **Zen** and **Nad** replace positive/negative vertical numbers.
 
 - Never state a naked negative number when a directional word will remove ambiguity.
 

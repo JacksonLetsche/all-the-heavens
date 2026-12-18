@@ -39,4 +39,4 @@ Thematic Core
 
 - **A righteous war that still scars the righteous**.
 
-### The cost of doing what must be done
+## The cost of doing what must be done

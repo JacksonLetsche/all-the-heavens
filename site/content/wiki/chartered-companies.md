@@ -553,7 +553,7 @@ The Grape Cluster’s other great wine house, and Clos de l’Étoile Blanche’
 
 ## Chartered Companies at a Glance
 
-| **Company** |** Seat** |** Makes or does** |** Ties into** |
+| **Company** | **Seat** | **Makes or does** | **Ties into** |
 | --- | --- | --- | --- |
 | Imbrex Chronoceramics | Superterrainia, Outer Core | Chronoceramic lattice for capital tiles | Varda, tensing |
 | The Goode Corporation | Great Espania, Middling | Escort tiles, jettison bolts | Nehemiah Station, Navalia |

@@ -7,7 +7,7 @@ visibility: "public"
 aliases: ["Cascade Lenses","lens beam"]
 source: "The Final Crusade worldbuilding document"
 ---
-**The Boomerang System (BS-7) – Time Dilation Waiver and Physics Compensator**
+## The Boomerang System (BS-7): Time Dilation Waiver
 
 ### Reasoning
 - A system embedded into all FTL weapon rounds designed to commit fraud to the universe.
@@ -179,7 +179,7 @@ source: "The Final Crusade worldbuilding document"
 ### Reference Table
 - One row per waived speed. Energies are per kilogram of round: carried in flight, and delivered on contact while the waiver holds. One kilogram of rest energy is 9.0 × 10¹⁶ J, or 21.5 megatons of TNT.
 
-| **Waived speed** |** Book speed** |** Presented speed** |** Carried per kg (Mt TNT)** |** Delivered on contact per kg (Mt TNT)** |** Dissonance χ** |** Light-boom half-angle** |** Paradox needs launchers parting above** |
+| **Waived speed** | **Book speed** | **Presented speed** | **Carried per kg (Mt TNT)** | **Delivered on contact per kg (Mt TNT)** | **Dissonance χ** | **Light-boom half-angle** | **Paradox needs launchers parting above** |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1c | 0.707c | 0.9c | 8.9 | 27.8 | 0 | 90° | never |
 | 1.1c | 0.740c | 0.921c | 10.5 | 33.5 | 0.091 | 65.4° | 0.9955c |
@@ -200,10 +200,10 @@ source: "The Final Crusade worldbuilding document"
 
 - The two-anchor case under Causality is the two-way form of Tolman’s 1917 paradox, the tachyonic antitelephone, applied to anchored shots.
 
-### 1. Golgotha - Penetrator Cross
+## 1. Golgotha - Penetrator Cross
 The standard relativistic cruciform round optimized for line-breaking and internal shredding.
 
-### Core concept
+#### Core concept
 - A dense tungsten-class cruciform rod of about 200,000 tonnes, roughly 17 m from arm tip to arm tip and 78 m long. The BS-7’s Waiver Ring sits around its waist, so end-on the round reads as a Celtic cross.
 
 - The arms fragment on first impact to seed spall and secondary fragments.
@@ -218,10 +218,10 @@ The standard relativistic cruciform round optimized for line-breaking and intern
 
 - A Golgotha can also be fired without its ring. It then leaves at 0.740c as an ordinary sub-light round and hits for about 2.1 Pt, about as hard as a [[radiance-class|Radiance]] spinal round. The softest waived shot hits three times harder.
 
-### Yield
+#### Yield
 - A hit delivers the kinetic energy of its presented speed, (γₚ − 1)mc²: about 4.3 Pt for each rest energy of the 200,000-tonne cross. Each extra multiple of c multiplies it about 3.2 times.
 
-| **Waived speed** |** Book speed** |** Presented speed** |** Hit** |** Snap if it lapses** |** Sig-seconds per second of flight** |** Holds charged for** |** Range at 6 seconds** |
+| **Waived speed** | **Book speed** | **Presented speed** | **Hit** | **Snap if it lapses** | **Sig-seconds per second of flight** | **Holds charged for** | **Range at 6 seconds** |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1.1c | 0.740c | 0.921c | 6.7 Pt | 4.6 Pt | 39 | 15 hours | 1.2 megs |
 | 1.5c | 0.832c | 0.968c | 12.9 Pt | 9.5 Pt | 75 | 8 hours | 1.7 megs |
@@ -240,7 +240,7 @@ The standard relativistic cruciform round optimized for line-breaking and intern
 
 - A missed shot snaps in open space (Debt Overflow), releasing the surplus in the table. A standard shot’s Snap ablates unarmored surfaces out to about 1.8 megs, past the edge of Fleet Range; a 5c Snap reaches about 12 megs, and a 10.1c Snap about 240 megs, the whole battlespace.
 
-### Effects
+#### Effects
 - One target: single-shot, multi-kill penetrator. It enters at one end of a capital ship at its waived speed and exits as a glowing line, and the vessel tears itself apart if not vaporized by the snap.
 
 - Multiple targets: fired through a tight column or wall of ships. After transiting the first hulls, Golgotha fractures, lancing nearby escorts and crippling anything unlucky enough to share its vector. The snap creates a blast that wipes out anything else, though the BS-7’s fuse is difficult to set at such high speeds.
@@ -251,7 +251,7 @@ The standard relativistic cruciform round optimized for line-breaking and intern
 
 - Every shot kicks a 10-trillion-tonne Michael back about 6.6 m/s, whatever its waived speed: the barrel only ever launches at 0.740c, and the anchor’s push has no recoil.
 
-### Cost
+#### Cost
 - The BS-7’s anchor charges 25 Sig-seconds per second of causal debt ([[cascade-engine|Cascade Engine]], XI), so cost rises with both speed and flight time. Debt follows the presented speed, so each extra multiple of c multiplies the bill about 3.2 times, in step with the hit. Accelerating the slug itself barely registers.
 
 - The anchor costs the same whatever the round weighs (BS-7, Composition), so the cross’s 200,000 tonnes add nothing to the bill.
@@ -262,7 +262,7 @@ The standard relativistic cruciform round optimized for line-breaking and intern
 
 - Only a 1-second shot at about 2.2c or below costs less than a Jericho’s 200 Sig-seconds. A Golgotha that outhits a Jericho costs far more: about 1,500 Sig-seconds at 3.9c and 4,800 at 4.9c. Per Sig-second, the Jericho stays the hardest-hitting round the Kingdom fires.
 
-### Doctrine
+#### Doctrine
 - The default warhead for the Michael Class warships.
 
 - Standard fire is 2c billed for 1 second, which reaches 37 myria, about the main battery’s reach; covering all of Fleet Range takes 3 seconds and three times the charge. A Michael on alert can carry a charged standard round for about 4 hours, a 3c round for about an hour and a 5c round for a few minutes, so it usually opens a fight with one charged. Past about 8c a round holds only seconds and cannot be carried at all, and past five nines its charge gives the ship away, so the fastest shots are charged on the spot for targets worth the wait. While one gun charges, a Michael’s other relativity gun fires crosses without their rings every 20 to 25 seconds. Those shots spend no Waiver Rings.
@@ -273,10 +273,10 @@ The standard relativistic cruciform round optimized for line-breaking and intern
 
 - Used for both Radiance and Michael Class.
 
-### 2. Jericho - Micro Singularity Shell
+## 2. Jericho - Micro Singularity Shell
 A rare, “last argument” round that weaponizes constrained singularities rather than raw kinetic mass.
 
-### Core concept
+#### Core concept
 - The shell carries a ring of ten micro black holes, each grown to about 1.2 million tonnes, ten times the Cascade Engine’s Brink, for about 12 million tonnes in all. Each sits in its own magnetic cage, stabilized by exotic-field generators and reaction mass.
 
 - The cages are Jericho cages, rated to 1.25 million tonnes: heavier cousins of the standby cage every Cascade cradle holds (Cascade Engine, IX), which is rated to only 125,000.
@@ -287,7 +287,7 @@ A rare, “last argument” round that weaponizes constrained singularities rath
 
 - Where Golgotha cheats the universe about its speed, Jericho cheats it about its mass.
 
-### In the magazine
+#### In the magazine
 - The Ember’s flood can be drunk only close to the hearth, and a singularity drinks it in proportion to the square of its mass (Cascade Engine, I and VI). At ten times the Brink, a Jericho singularity drinks a working share even from outside the hearth, about a fifth of a Sig, so a racked shell puts out about 2 Sig.
 
 - An equipped Michael carries four Jerichoes, racked two to a hearth in grate-lined cradles hooked into the power bus. The SI trims their singularities as it trims Sigs and holds each at 1.2 million tonnes.
@@ -300,7 +300,7 @@ A rare, “last argument” round that weaponizes constrained singularities rath
 
 - A shell whose trim fails is drawn out of the flood at once, before it can outgrow its cages. A breach that reaches the engine room reaches the racked shells too, and a broken cage turns the wreck into a grave (Cascade Engine, IX).
 
-### The Walls
+#### The Walls
 - The Walls, a mass-only derivative of the BS-7 Physics Compensator, present the shell to local spacetime at about one-thousandth of its true mass: roughly 12,000 tonnes. The mass never leaves the shell; it is only misreported.
 
 - The GWE accelerates the presented mass, not the true mass. Recoil is scaled down the same way.
@@ -313,7 +313,7 @@ A rare, “last argument” round that weaponizes constrained singularities rath
 
 - Crews call the two states “walls up” and “walls down.”
 
-### Arming and detonation
+#### Arming and detonation
 - Armed after being fired to prevent misfire while on board.
 
 - In flight, walls up, the shell behaves (to targeting) like a dense projectile of about 12,000 tonnes.
@@ -336,7 +336,7 @@ A rare, “last argument” round that weaponizes constrained singularities rath
 
 - A fast shell throws its burst forward. Half the burst falls within about 60° of the line of flight at 0.5c, 37° at 0.8c, and 18° at 0.95c.
 
-### Effects
+#### Effects
 - Against a *ship*: the shell punches in at relativistic velocity, then the Walls fall inside the hull. For microseconds the collection pulls bulkheads, atmosphere, and armor inward before the ring flashes off as ridiculous radiation and particle spray.
 
 - Against a *formation*: timed detonation just off a ship’s skin creates a lopsided gravity spike. It shears masts, tears escorts out of position, and wrecks firing solutions across the enemy line before a colossal explosion vaporizes or tears things apart at the atomic level.
@@ -345,7 +345,7 @@ A rare, “last argument” round that weaponizes constrained singularities rath
 
 - The Whipple System cannot touch it. The collection warps the geometry the field sits in, and the gamma burst passes through Phase One entirely.
 
-### Risk
+#### Risk
 - Requires immense energy from firing vessel. Arming and launch draw about 200 Sig-seconds (Cascade Engine, XI), close to a minute of a 20 Sig Michael’s combat allocation to its heavy guns. Nearly all of it goes into raising the Walls. The GWE’s share is under a ten-millionth of that.
 
 - Energy signature cannot be hidden. The ring’s glow and the draw of the Walls are visible across a system.
@@ -356,14 +356,14 @@ A rare, “last argument” round that weaponizes constrained singularities rath
 
 - Cage failure in the magazine: a 1.2-million-tonne singularity that reaches matter becomes a runaway (Cascade Engine, IX). It starts ten times heavier than a Brink-mass runaway, so it consumes a Michael in seconds rather than a minute.
 
-### Doctrine and risk
+#### Doctrine and risk
 - Only equipped Michael Class vessels can fire this projectile.
 
 - Standard launch is 0.8c. Doctrine keeps every friendly hull at least 13 megs from the aimpoint, and the line of flight beyond the target clear far past that. At 0.8c a shell takes about 90 seconds to cross the standoff.
 
 - Misfires risk catastrophic field failure and self-strike; the whole dreadnought drills evacuation and compartmental sealing plans specifically for Jericho loading cycles.
 
-### 3. Nails - Fragmentation Rod Cluster
+## 3. Nails - Fragmentation Rod Cluster
 A formation-murder round: less about overkilling one capital, more about turning a volume of space into a relativistic thresher.
 
 - Core concept
@@ -390,7 +390,7 @@ A formation-murder round: less about overkilling one capital, more about turning
 
 - Used when the goal is to collapse enemy protection around more valuable assets: AA flagships, bio-war barges, [[nephilim|Nephilim]] carriers, before launching conventional salvos.
 
-### 4. Pillar - Kinetic Planet-Spike
+## 4. Pillar - Kinetic Planet-Spike
 A non-exotic, massive planet-killer warhead.
 
 - Core concept 
@@ -451,10 +451,10 @@ A non-exotic, massive planet-killer warhead.
 
 - Rarely used in a combat sense. Firing it requires the [[kingdom-of-the-crown|Lord Regent]]’s order and a High Council supermajority in favor. Humanity’s only dedicated ship-mounted planet-killer weapon.
 
-### 5. Censer - Orbital Hearth System
+## 5. Censer - Orbital Hearth System
 A Caustic-class system that sets live coals around a world and lets them burn it down.
 
-### Core concept
+#### Core concept
 - No fuel a squadron can carry holds enough energy to glass a world. The Ember is the exception: its yield has no limit, and a hearth’s output is capped only by its singularities.
 
 - A coal is a 1 Sig hearth stripped and given a lens: pillars, Ember, one singularity and its fence. Its hearth is open on one side, so the output that would feed a ship’s power bus instead pours straight out into a focusable lens.
@@ -465,7 +465,7 @@ A Caustic-class system that sets live coals around a world and lets them burn it
 
 - At Full, a coal puts out about 3.8 × 10²⁸ W, the light of a hundred suns, and its lens passes about 80% of that onto the world. Six coals lay the light of nearly five hundred suns on a world.
 
-### Laying the coals
+#### Laying the coals
 - Each coal is kindled, struck and banked aboard its Caustic before release, about an hour and a half from cold. Each coal strikes its own singularity in its own hearth; nothing is drawn from the Caustic’s engines which run separately.
 
 - The aggressor engines and their coals are deployed from their recesses into cleansing position as the Caustics slip into natural orbits about one planetary radius up, open faces turned to the world, spaced so that between them they see the whole globe.
@@ -482,7 +482,7 @@ A Caustic-class system that sets live coals around a world and lets them burn it
 
 - Running the coals below Full stretches the same sentence over a longer burn. Banked, a Melt takes about ten minutes.
 
-### Effects
+#### Effects
 - Air is not needed. On an airless world the coals’ light falls straight onto the rock.
 
 - On a world with air, the atmosphere glows along each coal’s light, so from the ground each coal stands over the world as a pillar of fire.
@@ -491,12 +491,12 @@ A Caustic-class system that sets live coals around a world and lets them burn it
 
 - The planet itself is left whole. Nothing leaves it but gas and rock vapor, so a plague world scatters no fragments. The gas will reform due to the planet’s mass.
 
-### Recovery
+#### Recovery
 - When the sentence is served, each coal is drawn down to the Floor and its singularity unwound, about 45 minutes, and is retracted back into its armored housing.
 
 - A sentence can be stayed at any moment by drawing the coals down.
 
-### Risk
+#### Risk
 - A coal must never touch the world. A lit singularity that reaches a planet’s matter runs away (Cascade Engine, IX), and the world becomes a grave instead of glass.
 
 - A coal whose fence fails is caged and thrown clear of the world at once. If the cage misses, the runaway consumes the coal and leaves a grave of its mass circling the world, which must be driven off before its orbit can decay.
@@ -505,10 +505,10 @@ A Caustic-class system that sets live coals around a world and lets them burn it
 
 - The coals are lit hearths, and their signature is visible across the system.
 
-### Cost
+#### Cost
 - The power costs nothing; the Ember supplies it. The cost is six hearths built to be risked over a dying world.
 
-### Doctrine
+#### Doctrine
 - Used when a world must be cleansed but not broken. Breaking a plague world with a Pillar scatters its corruption across the system in fragments; the Censer leaves nothing to scatter.
 
 - Requires the Lord Regent’s order and a High Council supermajority in favor, as the Pillar does.
@@ -517,10 +517,10 @@ A Caustic-class system that sets live coals around a world and lets them burn it
 
 - The system takes its name from the angel’s censer in Revelation 8:5, filled with fire from the altar and cast to the earth. Its coals take theirs from the live coal the seraph carried from the altar in Isaiah 6:6.
 
-### 6. Cascade Lenses - Sig Beam
+## 6. Cascade Lenses - Sig Beam
 A single-use crystal optic that lets a hearth fire its output as one beam. It comes in two grades: weapon-grade, fired by a few warships, and Caustic-grade, spent by the Censer.
 
-### Brothlutur
+#### Brothlutur
 - The crystals that survive a hearth’s output grow on one world, Brothlutur, and only under strict conditions. No second source has ever been found.
 
 - Early lenses were made before the war and fitted to the Caustic class. After first contact in 5702 the Kingdom tried to greatly accelerate lens production and could not grow the crystals anywhere else, whatever its technology. Money, labor and industry do not change this, which is why lenses cannot be printed the way [[michael-class|Michaels]] are.
@@ -531,7 +531,7 @@ A single-use crystal optic that lets a hearth fire its output as one beam. It co
 
 - The system is heavily defended, with multiple stations across it, and its location is top secret. The stations are staffed by soldiers and their families so that as few people as possible leave carrying it. Only a few [[synthetic-intelligences|SIs]] hold its location.
 
-### Weapon-grade lens
+#### Weapon-grade lens
 - Single use. Losses are negligible, about one part in 10¹², yet a standard shot still leaves about 90 Mt of equivalent energy in the lens. It survives one 10 Sig engine at Full for a single shot.
 
 - It is a smaller [[astrea-vulcanus|Eye of God]] in spirit, fed by the firing ship’s own Sigs. It fires at light speed; a faster-than-light version was set aside for complexity and cost.
@@ -540,20 +540,20 @@ A single-use crystal optic that lets a hearth fire its output as one beam. It co
 
 - The beam is energy, and PIPs misfire against energy weapons, so it cannot be screened. An energy strike also vents poorly, so about 29 Et kills an [[mourners|Abaddon]] in combat posture and about 33 Et braced; a standard shot carries about three times that.
 
-### Firing
+#### Firing
 - The lens takes one whole 10 Sig engine for the length of the burn, so only hulls with a 10 Sig engine can carry one.
 
 - A Michael fights that second on its other engine. Its armor holds at about three-quarters of standard strength, and its drives and heavy guns go quiet (Cascade Engine, XI). One with its four Jerichoes still racked keeps their 8 Sig too: enough to hold its armor at full strength, with about 5 Sig left for drives and heavy guns.
 
 - *The Eyepatch* has only the one engine, so it goes dark to fire: for that second it has no drives or guns, and its armor holds only what its banks carry.
 
-### Doctrine
+#### Doctrine
 - A weapon-grade lens is never wasted on a world. Caustic-grade lenses exist for worlds, and spending a weapon-grade one there throws away as much as a year of Brothlutur’s output.
 
 - Firing one at a world takes extreme circumstances, because a commander and the ship’s SI would both rather keep it for an imminent naval threat.
 
-### Fitting and delivery
-- Only Michaels and one Radiance, *The Eyepatch*, may carry a lens beam: about 10 to 20 hulls at any time, including* Big Iron* and* The Indomitable*. “Sig weapon” means this beam only; Golgothas and Jericho rounds keep their own rules.
+#### Fitting and delivery
+- Only Michaels and one Radiance, *The Eyepatch*, may carry a lens beam: about 10 to 20 hulls at any time, including *Big Iron* and *The Indomitable*. “Sig weapon” means this beam only; Golgothas and Jericho rounds keep their own rules.
 
 - A ship must be reconfigured to duct one of its 10 Sig engines into a lens, so only select hulls can take one. The ship is de-crewed, flown to Brothlutur under a tight skeleton crew of approved Brothlutur workers, retrofitted, returned to known space and re-crewed with its standard crew.
 
@@ -561,10 +561,10 @@ A single-use crystal optic that lets a hearth fire its output as one beam. It co
 
 - A carrier holding the Brothlutur data wipes all of it, logs included, if it is boarded.
 
-### Caustic-grade lens
+#### Caustic-grade lens
 - Molecularly imperfect, passing about 80% (the Censer’s figure). A Caustic washes a world with no strict time limit and can run its coals below Full, so a flawed lens still serves, and it is spent on each sentence.
 
 - Cut from crystal that failed weapon-grade inspection. Rejects pile up faster than Caustics use them, so the supply is effectively unlimited. Caustic lenses are stockpiled at Brothlutur and handed to shipyards only for mass refits, when necessary.
 
-### Nephilim response
+#### Nephilim response
 - The Nephilim have no concrete way to counter the beam. Some encounters report Abaddons taking full-scale shots with major damage and still surviving intact. The Kingdom assumes [[armorbearers|Armorbearer]] powers were involved, or a special Paraspace venting ability. Lensed ships rarely meet Abaddons, and the event has not been repeated.

@@ -9,17 +9,17 @@ aliases: ["The Piston Campaign","Piston Campaign","the Piston"]
 infobox: {"Location":"Core Theater","Date":"c. 6800–7400","Era":"Era IV"}
 source: "The Final Crusade worldbuilding document"
 ---
-### Goal
+#### Goal
 - Harden Core defenses.
 
 - Push back [[nephilim|Nephilim]] access routes like a piston driving outward from the Core.
 
-### Forces
+#### Forces
 - Core fleets rebuilt after [[astrea-vulcanus|Astrea]].
 
 - Station construction, [[warden-class|denial field]] networks.
 
-### Tone
+#### Tone
 - Fear that nowhere is truly safe after the attack on Astrea Vulcanus.
 
 - Policy debates over Eye of God usage and how much of the Core to turn into fortified citadels.

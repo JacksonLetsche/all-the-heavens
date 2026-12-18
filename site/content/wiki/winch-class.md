@@ -10,7 +10,7 @@ source: "The Final Crusade worldbuilding document"
 ---
 **Characteristics:** Depends wildly on purpose. Ship tugs all share similar designs: large, powerful engines, high-output and high-sig [[cascade-engine|Cascade Engines]], and GWEs (Gravitational Wave Emitters) for focused non-contact hauling. Planet tugs are deployed in an array and have titanic earth grappling anchors, massive Cascade Engine complexes, the most powerful GWEs ever built, and engines big and strong enough to pull planets into habitable zones (and to temporarily reposition them to heat or cool them rapidly to allow for terraforming and colonization).
 
-### Doctrine
+#### Doctrine
 - Ship tugs are deployed at scale around all stations, orbital emplacements and shipyards, and any space-based docking system that accommodates moderate to large vessels. They are used to guide these vessels in the docking sequence with a precision that the native thrusters may not always allow. Winch-class ships are often minimally crewed with much of the command coming from SI systems onboard.
 
 - Planet tugs are a different beast. These hardly look like ships at all in a traditional sense, though they do have a bridge and engine. These are massive, brick-like creations with truly gobsmacking engines bolted to the back.

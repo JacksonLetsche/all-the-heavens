@@ -7,7 +7,7 @@ visibility: "public"
 aliases: ["GWE","relativity weapon","relativity weapons","Quasar Core Lance"]
 source: "The Final Crusade worldbuilding document"
 ---
-### 1. Small and Mid-Caliber Weapons
+## 1. Small and Mid-Caliber Weapons
 - **GWE (gravitational wave emitters) replace most small-to-mid caliber cartridge weapons** in space combat. (Colloquially called “gooeys”)
 
 - Rationale:
@@ -30,7 +30,7 @@ source: "The Final Crusade worldbuilding document"
 
 - The bore field has to be fenced the way a hearth is. A field leak of hundreds of billions of g inside the hull would shred everything near the barrel
 
-### 2. Large-Caliber Ship Weapons
+## 2. Large-Caliber Ship Weapons
 Slugger Naval Ordnance builds the fleet’s large-caliber GWE batteries, turrets and spinal guns (see [[chartered-companies|Chartered Companies]]).
 
 - Large-caliber cannons are **more frequently** GWE based because:
@@ -53,7 +53,7 @@ Slugger Naval Ordnance builds the fleet’s large-caliber GWE batteries, turrets
 
 - Heavy casings can be safely retained within reinforced ship structures
 
-### 3. In-Atmosphere and Gravity-Well Combat
+## 3. In-Atmosphere and Gravity-Well Combat
 ### GWE-based firearms of all sizes remain standard
 - On planets
 
@@ -69,10 +69,10 @@ Slugger Naval Ordnance builds the fleet’s large-caliber GWE batteries, turrets
 
 - Logistical simplicity
 
-### 4. Kingdom Turret GWEs
+## 4. Kingdom Turret GWEs
 Every Kingdom gun turret, from a Crusader’s point-defense quad to a Michael’s main battery, is built to one of a handful of fleet-standard GWE designs and scaled to its hull. One set of rules gives every mount its numbers.
 
-### How a turret fires
+#### How a turret fires
 - The round never touches the barrel. The bore field holds it in place and fires it by gravitational field induction, so barrel strength sets no limit; the kick passes through the field into the hull’s frame.
 
 - Every bore runs the fleet-standard field of 100 billion g, ten times the Maw’s pull, so muzzle speed depends only on barrel length.
@@ -85,10 +85,10 @@ Every Kingdom gun turret, from a Crusader’s point-defense quad to a Michael’
 
 - Reach is how far a round flies in 5 seconds against ships, 1 second against fighters and munitions, or half a second for point defense. Beyond that, a target’s own motion outruns the fire-control prediction.
 
-### Throats
+#### Throats
 Each mount runs the throat its job calls for, and a gun can load either way: an Aegis hub’s heavy twin fires the precision round, while a line heavy twin fires the 1/100 round.
 
-| **Throat** |** Role** |** Mounts** |
+| **Throat** | **Role** | **Mounts** |
 | --- | --- | --- |
 | 1/200 | Precision: fighters, munitions and incoming rounds | Point-defense quads, rotaries, dual-purpose triples, Aegis hubs, Rope Wall nodes |
 | 1/125 | Extreme accuracy at extreme range | Rampart batteries |
@@ -99,7 +99,7 @@ Each mount runs the throat its job calls for, and a gun can load either way: an 
 ### Michael class
 Counts are a typical Michael’s: about three-quarters of the hull battery on *[[michael-class|The Indomitable]]*, the largest and most heavily armed of the class (Michael Class, Weapon count). Every Michael carries her full 20 Aegis hubs and 24 PIP launchers. Sizes come from the fleet-standard guns. A typical Michael firing every barrel at once puts about 1.9 Pt downrange. At full cycle its batteries deliver about 16 Pt a minute: about three-fifths of one standard Golgotha hit, and about two-fifths of what its Golgothas deliver in combat posture, waived and ringless together.
 
-| **Mount (count)** |** Size in the model** |** Bore / barrel** |** Throat: round** |** Muzzle speed** |** Yield per round** |** Cycle / reach** |
+| **Mount (count)** | **Size in the model** | **Bore / barrel** | **Throat: round** | **Muzzle speed** | **Yield per round** | **Cycle / reach** |
 | --- | --- | --- | --- | --- | --- | --- |
 | Main battery triple (26) | 4.4 km turret, 3 barrels | 290 m / 7.1 km | 1/50: 14,500 t, 5.8 × 29 m | 111,600 km/s (37.2% c) | **24 Tt** | 7.5 s / 34.7 myria |
 | Broadside casemate (16) | 3.1 km casemate, 2 barrels | 145 m / 4.0 km | 1/50: 1,810 t, 2.9 × 14.5 m | 85,700 km/s (28.6% c) | **1.7 Tt** | 5 s / 26.6 myria |
@@ -110,12 +110,12 @@ Counts are a typical Michael’s: about three-quarters of the hull battery on *[
 | Aegis hub (20) | 1.5 km barbette: 1 heavy twin, 4 DP triples | Hub gun 63 m / 930 m | 1/200: hub gun 2.3 t, 0.32 × 1.6 m | 42,400 km/s (14.1% c) | **510 Mt** hub gun; 145 kt DP | 2.5 s and 0.5 s / 13.2 myria vs ships, 2.6 myria vs munitions |
 | PIP launcher (24) | 2 pods of 3 tubes | 1.5 m / 7.5 m | PIP flare | ~3,800 km/s | None | — / 24 cents |
 
-### Other hulls
+#### Other hulls
 Other classes carry the same designs at their own scale, with the Michael’s throats and cycles; ×k is a mount’s scale against the fleet-standard original. A Michael’s heavy twins are ×9.2 and its dual-purpose triples ×5. Counts come from each class’s render; the Steeple has none yet, so its column holds placeholders. Spinal and nose guns are GWEs too: their bores come from the renders, and their barrels, which run inside the hull, are set to each class’s role. The [[radiance-class|Radiance]]’s spinal gun grows with its hull.
 
-| **Mount** |** Radiance** |** Cathedral** |** Steeple** |** Crusader** |
+| **Mount** | **Radiance** | **Cathedral** | **Steeple** | **Crusader** |
 | --- | --- | --- | --- | --- |
-| Spinal or nose gun (1/50) | Heavy GWE loadout: ~1 km bore, with a barrel about a fifth of the hull’s length, from 10.5 km on a 30-mile hull to 24 km on a 69-mile hull. 715,000 t at 44–61% c; **~1.8–4 Pt** (about 2.5 Pt on a 43-mile hull); fires at most once every 30 seconds, set by loading; reach 41–57 myria. Select hulls mount a constrained relativity weapon instead. | Spinal gun: 390 m bore, 1.2 km barrel. 35,400 t at 16% c;** ~10 Tt**; every 30 seconds; reach 14.9 myria. | Placeholder nose gun: 85 m bore, 2 km barrel. 367 t at 20.6% c;** ~170 Gt**; every 3 seconds; reach 19.2 myria. | Nose gun: 28 m bore, 2 km barrel. 13.4 t at 20.6% c;** ~6.3 Gt**; about once a second; reach 19.2 myria. |
+| Spinal or nose gun (1/50) | Heavy GWE loadout: ~1 km bore, with a barrel about a fifth of the hull’s length, from 10.5 km on a 30-mile hull to 24 km on a 69-mile hull. 715,000 t at 44–61% c; **~1.8–4 Pt** (about 2.5 Pt on a 43-mile hull); fires at most once every 30 seconds, set by loading; reach 41–57 myria. Select hulls mount a constrained relativity weapon instead. | Spinal gun: 390 m bore, 1.2 km barrel. 35,400 t at 16% c; **~10 Tt**; every 30 seconds; reach 14.9 myria. | Placeholder nose gun: 85 m bore, 2 km barrel. 367 t at 20.6% c; **~170 Gt**; every 3 seconds; reach 19.2 myria. | Nose gun: 28 m bore, 2 km barrel. 13.4 t at 20.6% c; **~6.3 Gt**; about once a second; reach 19.2 myria. |
 | Triples (1/50) | 8 heavy (×5): 92 Gt. 28 standard (×3.5): 22 Gt. | 10 heavy (×3.28): 17 Gt. | — | 1 forward (×0.63): 23 Mt. |
 | Heavy twin (1/100) | 32 (×6): 8.5 Gt | 15 (×4): 1.66 Gt | 4 (×2.5): 250 Mt | 4 (×1): 6.5 Mt |
 | Casemates (1/50) | Spine: 51 guns, 65 m bore, 61 Gt. Broadside: 32 guns, 22 Gt. | — | — | — |
@@ -124,7 +124,7 @@ Other classes carry the same designs at their own scale, with the Michael’s th
 | Aegis hub | 6 (×3): hub gun 66 Mt, DP 19 kt | 4 (×2): hub gun 13 Mt, DP 3.68 kt | Set with the render | 2 (×1): hub gun 820 kt, DP 230 t |
 | PIP launcher | 42 (×2): ~5,400 km/s | 32 (×2): ~5,400 km/s | Set with the render | 5 (×1): ~3,800 km/s |
 | Small twin (1/3) | 22,692 (×1): 240 kt | 8,664 (×1): 240 kt | Set with the render | 368 (×1): 240 kt |
-| **Output a minute** |** ~5.2 Pt** |** ~27 Tt** |** ~3.5 Tt** |** ~410 Gt** |
+| **Output a minute** | **~5.2 Pt** | **~27 Tt** | **~3.5 Tt** | **~410 Gt** |
 
 ### Seraph class
 The [[seraph-class|Seraph]]’s guns are its own builds, sized from its render with the Michael’s throats and cycles: 4 dual-purpose triples (×1, 230 t), 24 interceptor twins (1.9 t), 72 point-defense quads (70 t), 14 PIP launchers and 50 small twins (×0.57, 25 kt). Together they deliver about 1.3 Gt a minute, most of it from the small twins.
@@ -140,11 +140,11 @@ The [[seraph-class|Seraph]]’s guns are its own builds, sized from its render w
 
 - **Interceptor twin.** The Seraph’s munition interceptor: a twin with 36 cm bores and 19 m barrels on the precision (1/200) throat, built to destroy incoming munitions. Each round is 0.4 g (1.8 × 9 mm) at 6,100 km/s (2.0% c), about 1.9 t. Each barrel fires 80 rounds a second, like a point-defense quad, reaching 38 cents against munitions.
 
-### 5. Kingdom Weapons Master Table
+## 5. Kingdom Weapons Master Table
 Every Kingdom weapon built out so far. Weapons with set yields run largest first; the rest still need numbers. Yields are in TNT equivalent: one teraton (Tt) is 4.184 × 10²¹ J, petatons (Pt), exatons (Et) and zettatons (Zt) each step up by a thousand, and gigatons (Gt), megatons (Mt) and kilotons (kt) each step down by a thousand.
 
-### Yields set
-| **Weapon** |** Platform** |** Yield** |** Notes** |
+#### Yields set
+| **Weapon** | **Platform** | **Yield** | **Notes** |
 | --- | --- | --- | --- |
 | [[astrea-vulcanus|Eye of God]] | Astrea Vulcanus | About a quetta-ton (~4 × 10³⁹ J) per full charge | Faster than light; accurate only within a few systems; recharges over weeks to months. |
 | Pillar | Caustic class, through the Maw | ~1 Zt at 0.9c to ~170 Zt at 0.99999c | Planet-killer; needs the [[kingdom-of-the-crown|Lord Regent]]’s order and a High Council supermajority. |
@@ -170,8 +170,8 @@ Every Kingdom weapon built out so far. Weapons with set yields run largest first
 | Interceptor twin | Seraph | 1.9 t | 0.4 g at 6,100 km/s; 1/200 throat; 80 rounds a second per barrel. |
 | PIP launcher | Michael, Radiance, Cathedral, Crusader, Seraph | None | Throws PIP flares at about 3,800 km/s onto incoming munition vectors. |
 
-### Yields not yet set
-| **Weapon** |** Platform** |** Notes** |
+#### Yields not yet set
+| **Weapon** | **Platform** | **Notes** |
 | --- | --- | --- |
 | Nails | Heavy warships | Sub-light rod cluster; negligible power cost, limited by loading time; select waived variants. |
 | Fighter GWE guns | Valor, Arbiter, [[fighter-force|Rapier]], Halberd | Main starfighter armament. |
@@ -185,10 +185,10 @@ Every Kingdom weapon built out so far. Weapons with set yields run largest first
 | Deacon grenades | Diaconate | Thermobaric, radiation, fragmentation and incendiary. |
 | Spikes | Diaconate, Bannermen | Melee weapons shaped like the cross; immune to [[armorbearers|Armorbearer]] influence. Forged only by church-sponsored smiths; no company makes them. |
 
-### 6. Nephilim Ship Weapons
+## 6. Nephilim Ship Weapons
 [[mourners|Mourner]] guns are grafted machines run on Paraspace power (see 7. Paraspace Power). Their railguns throw conventional or crystal shells at about 6–9.5% of light speed, far slower than GWE rounds, so Kingdom main batteries reach about four times as far. Mourners close the range by rupture, and Kingdom captains fight to hold it open. The fights in [[nephilim|The Nephilim]] and Regrowth, VIII assume a Mourner has closed to lance range, about 3 myria, well inside its guns’ reach.
 
-### Rules
+#### Rules
 - **Crystal penetrators.** Any railgun can load them. They fall on the [[whipple-system|Whipple System]]’s non-conductive row, where 35% of a hit gets through instead of 15%. They are grown, not made in the field, so loads are rationed: about 30% of an Abaddon’s heavy rounds, 20% of a Butcher’s and 10% of a Carrion’s.
 
 - **Lances** are plasma weapons: 10% of a pulse gets through a Whipple tile, and no gun or PIP flare can screen them. They fire about once a minute, hold full strength to about 3 myria and fade with the square of range beyond.
@@ -201,8 +201,8 @@ Every Kingdom weapon built out so far. Weapons with set yields run largest first
 
 - **Heavy shells.** A shell of a million tonnes or more breaks a Steeple or Crusader outright instead of punching through it. Only the Abaddon fires them (Humanity and the Whipple System, XI).
 
-### Weapons
-| **Weapon** |** Round** |** Speed** |** Yield** |** Cycle** |** Reach (5 s)** |
+#### Weapons
+| **Weapon** | **Round** | **Speed** | **Yield** | **Cycle** | **Reach (5 s)** |
 | --- | --- | --- | --- | --- | --- |
 | Quasar Core Lance | Micro-quasar beam, 5-second burst | Light | ~300 Pt per burst | 3 min | See below |
 | Spinal cannon | 2 million t | 9.5% c | ~200 Tt | 60 s | 8.8 myria |
@@ -221,7 +221,7 @@ Every Kingdom weapon built out so far. Weapons with set yields run largest first
 ### The Quasar Core Lance
 The lance fires a 150 m beam that holds its width out to 10 miles. Beyond that it widens and loses coherence, and its energy per square meter falls with the cube of range. It recharges in three minutes.
 
-| **Range** |** Quasar Core Lance held on a target** |
+| **Range** | **Quasar Core Lance held on a target** |
 | --- | --- |
 | Under 10 mi | One sweep cuts a Michael in two |
 | 30 mi | Kills any Kingdom ship |
@@ -230,8 +230,8 @@ The lance fires a 150 m beam that holds its width out to 10 miles. Beyond that i
 | 10 cents | A few percent of a capital ship’s tile depth |
 | 1 myr | Nothing |
 
-### Loadouts
-| **Mourner** |** Guns** |** Output a minute** |
+#### Loadouts
+| **Mourner** | **Guns** | **Output a minute** |
 | --- | --- | --- |
 | Abaddon | Quasar Core Lance; 12 spinal cannons; 36 heavy cannons; 30 heavy lances; heat beams; plague and monstrosity launchers | ~21 Pt, plus the Quasar Core Lance |
 | Blight | 800 attrition macrocannons; about 200 bio-barrage launchers; about one melt-shell a minute; heat beams. No lances: its doctrine is continuous pressure. | ~3.4 Pt |

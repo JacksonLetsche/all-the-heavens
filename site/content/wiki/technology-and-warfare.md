@@ -6,7 +6,7 @@ order: 7
 visibility: "public"
 source: "The Final Crusade worldbuilding document"
 ---
-### 1. Paraspace
+## 1. Paraspace
 - Dimensional FTL travel medium.
 
 - Entry requires enormous energy.
@@ -31,7 +31,7 @@ source: "The Final Crusade worldbuilding document"
 
 - Communication across light-years: the Kingdom folds information-dense beams across galactic distances almost instantly (see 7. Fold Comms) and keeps messenger ships for when folds cannot get through. The Nephilim use messenger ships and two methods of their own (see the Nephilim, 9. Communication).
 
-### 2. Military Doctrine
+## 2. Military Doctrine
 - Humanity favors:
 
 - Ballistics.
@@ -58,7 +58,7 @@ source: "The Final Crusade worldbuilding document"
 
 - Ballistics.
 
-### 3. Ethics of War
+## 3. Ethics of War
 - No codified crusader code beyond Scripture.
 
 - Policies established by precedent:
@@ -73,7 +73,7 @@ source: "The Final Crusade worldbuilding document"
 
 - Chaplains serve on all mid-to-large vessels as moral authorities and as mediators of disputes among the crew. They are ministers, not priests: the [[king-beyond-the-stars|Crown Prince]] is the only mediator between the King and humanity.
 
-### 4. Gender Roles
+## 4. Gender Roles
 - Women are barred from military service.
 
 - Women are viewed as precious and essential to civilization.
@@ -88,7 +88,7 @@ source: "The Final Crusade worldbuilding document"
 
 - Preserve faith and culture during war.
 
-### 5. Nephilim Combat Doctrine (Naval vs Planetary)
+## 5. Nephilim Combat Doctrine (Naval vs Planetary)
 ### Nephilim naval warfare
 - Relies heavily on conventional ballistic and energy weapons
 
@@ -110,7 +110,7 @@ source: "The Final Crusade worldbuilding document"
 
 - Planetary assaults as exercises in cruelty and corruption
 
-### 6. Why the War Is Not Won From Orbit
+## 6. Why the War Is Not Won From Orbit
 - **Biomass.** Both sides need it. The Nephilim need far more: it feeds their population, grows their soldiers, ships, and many of their weapons, and heals their creatures. The Kingdom has farming worlds and agriculturally designed megastructures, but it still needs living worlds to support its population and keep its worlds habitable.
 
 - **Worlds worth retaking.** For the first half of the war or more, the Kingdom is fighting over planets it once held. It will not burn and salt land it means to retake.
@@ -125,7 +125,7 @@ source: "The Final Crusade worldbuilding document"
 
 - **[[armorbearers|Armorbearers]].** Above all, an orbital strike is not ultimately effective against a large group of Armorbearers.
 
-### 7. Fold Comms
+## 7. Fold Comms
 - **The fold.** The Kingdom’s gravity folding, the technology behind a [[diaconate|Deacon]]’s Shear Blips, cannot fold significant mass over long distances. It can fold brief, information-dense beams across galactic distances almost instantly.
 
 - **Strengths.** Practically instant communication at galactic scale, with little meaningful way to jam it.

@@ -16,10 +16,14 @@ const wiki = path.join(src, 'content', 'wiki');
 const pub = path.join(out, 'content', 'wiki'), priv = path.join(out, 'private', 'wiki');
 fs.mkdirSync(pub, { recursive: true }); fs.mkdirSync(priv, { recursive: true });
 let n = 0, p = 0;
-for (const f of fs.readdirSync(wiki).filter(f => f.endsWith('.md'))) {
+const files = fs.readdirSync(wiki).filter(f => f.endsWith('.md'));
+const hidden = files.filter(f => parseDoc(fs.readFileSync(path.join(wiki, f), 'utf8')).meta.visibility === 'private').map(f => f.slice(0, -3));
+// Public copies never name a private article, not even in front matter.
+const scrub = t => hidden.reduce((s, h) => s.replace(new RegExp(`"${h}",?`, 'g'), ''), t).replace(/,\]/g, ']');
+for (const f of files) {
   const text = fs.readFileSync(path.join(wiki, f), 'utf8');
   fs.writeFileSync(path.join(priv, f), text);
-  if (parseDoc(text).meta.visibility !== 'private') { fs.writeFileSync(path.join(pub, f), text); p++; }
+  if (!hidden.includes(f.slice(0, -3))) { fs.writeFileSync(path.join(pub, f), scrub(text)); p++; }
   n++;
 }
 const node = process.execPath;

@@ -9,12 +9,12 @@ children: ["operation-upriver","patient-zero","desperation-wars","glass-rain","s
 infobox: {"Span":"c. 5720–6798"}
 source: "The Final Crusade worldbuilding document"
 ---
-### Strategic Situation
+## Strategic Situation
 - The initial blitz slows as humanity learns [[nephilim|Nephilim]] tactics and deploys heavier fleets, but the front is still fluid and bloody, unstable, and collapsing towards the Kingdom’s core.
 
 - The Kingdom’s priority is to preserve population and key resources while buying time to militarize.
 
-### Theaters
+## Theaters
 1. **[[the-reaches|The Stretch]] Theater / [[operation-upriver|Upriver]] Line**
 
 - Retreating but still contested; focus on holding “upstream” systems feeding into the core.

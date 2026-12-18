@@ -8,10 +8,10 @@ aliases: ["Cathedral-class","Cathedrals"]
 infobox: {"Motto":"Pray that we do not find you","Role":"Sustained Combat / Line Holding","Length":"10-29 miles","Rarity":"72 million hulls"}
 source: "The Final Crusade worldbuilding document"
 ---
-### Definition
+#### Definition
 Cathedral-class warships are the backbone of the fleet line. They are optimized for durability, sustained fire, operational endurance, and heavy firepower.
 
-### Characteristics
+#### Characteristics
 - Heavy broadside [[ballistics-in-space|GWE]] batteries
 
 - A short spinal GWE in the prow, about 10 Tt a round (Kingdom Turret GWEs)
@@ -22,5 +22,5 @@ Cathedral-class warships are the backbone of the fleet line. They are optimized 
 
 - Capable of months-long independent operations
 
-### Doctrine
+#### Doctrine
 Cathedral-class ships form the immovable core of battle lines and defensive formations.

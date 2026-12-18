@@ -14,7 +14,7 @@ source: "The Final Crusade worldbuilding document"
 
 The Dominion Class is the backbone of human planetary assault logistics.
 
-### A. Core Characteristics
+#### A. Core Characteristics
 - Semi-capital scale deployment vessel
 
 - Remains in **very low orbit**, never fully entering atmosphere
@@ -29,7 +29,7 @@ The Dominion Class is the backbone of human planetary assault logistics.
 
 - Lightly armed; relies on escorts and orbital fire support
 
-### B. “Russian Doll” Deployment Architecture
+#### B. “Russian Doll” Deployment Architecture
 Dominion vessels function as **mother ships** for dropships:
 
 - Internal bays house multiple troop dropships and can take in [[basilica-class|Basilica-class]] vessels
@@ -46,14 +46,14 @@ Dominion vessels function as **mother ships** for dropships:
 
 Dominion vessels may remain on station for extended campaigns, serving as a continuous insertion hub.
 
-## III. STANDARD DROPSHIP (DOMINION-EMBARKED)
+## III. Standard Dropship (Dominion-embarked)
 
-### A. Capacity
+#### A. Capacity
 - **40 standard soldiers**, or
 
 - **15 elite troops** (The [[diaconate|Diaconate]])
 
-### B. Flight Profile
+#### B. Flight Profile
 - Hybrid-capable
 
 - Not designed for extended space flight
@@ -70,7 +70,7 @@ Dominion vessels may remain on station for extended campaigns, serving as a cont
 
 - Low maneuverability
 
-### C. Protection & Armament
+#### C. Protection & Armament
 - Heavily armored for its size
 
 - Armament:
@@ -85,7 +85,7 @@ Dominion vessels may remain on station for extended campaigns, serving as a cont
 
 - Close air support under duress when other CAS airframes are not available
 
-### D. Logistics & Payload Flexibility
+#### D. Logistics & Payload Flexibility
 - Internal bay may carry:
 
 - One light tank or artillery piece

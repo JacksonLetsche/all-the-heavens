@@ -11,9 +11,9 @@ source: "The Final Crusade worldbuilding document"
 ---
 - **Goal:** Slowly swing the strategic balance away from stalemate by winning key campaigns and stabilizing supply and resource lines.
 
-### Forces
+#### Forces
 - Full interstellar navies on both sides.
 
 - [[michael-class|Michaels]] rotating between fronts.
 
-### Legends
+#### Legends

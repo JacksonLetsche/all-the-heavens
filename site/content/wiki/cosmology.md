@@ -6,14 +6,14 @@ order: 18
 visibility: "public"
 source: "The Final Crusade worldbuilding document"
 ---
-### 1. Objective Reality
+## 1. Objective Reality
 - [[king-beyond-the-stars|The King Beyond the Stars]] is a completely divine, benevolent, and omnipotent being beyond all sub-metaphysical comprehension. His will is done, even when it doesn’t look like it outwardly
 
 - Evil is **ontological**, not circumstantial or cultural.
 
 - Good and evil are not relative or misunderstood; they are real, opposed forces.
 
-### 2. God, Angels, and Miracles
+## 2. God, Angels, and Miracles
 - The King Beyond the Stars is omnipotent, omniscient, and sovereign.
 
 - He is one God in three Persons, the One Throne: the King Beyond the Stars, his Son the Crown Prince, and the Breath.
@@ -30,7 +30,7 @@ source: "The Final Crusade worldbuilding document"
 
 - Angelic encounters are recorded and accepted as historical truth, not legend.
 
-### 3. Magic and Demonic Power
+## 3. Magic and Demonic Power
 - **Magic is inherently evil**.
 
 - All magic originates from demonic or accursed sources.

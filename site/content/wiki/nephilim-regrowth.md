@@ -6,7 +6,7 @@ order: 10
 visibility: "public"
 source: "The Final Crusade worldbuilding document"
 ---
-### I. The Nephilim Answer: Regrowth, Not the Whipple System
+## I. The Nephilim Answer: Regrowth, Not the Whipple System
 [[nephilim|The Nephilim]] do not field the [[whipple-system|Whipple System]]. The [[mourners|Mourners]] are grown rather than forged, and their solution to the same ballistic punishment is biological and opposite in character.
 
 A Mourner's dense, mineralized carapace is biologically deposited, a living ceramic-mineral shell, the natural analog of the Kingdom's refractory composite. Beneath it, clotting pressure-tissue serves the function of the shear-thickening membrane and the spall liner in one living medium: it hardens under trauma, catches fragments, and holds pressure. Reinforcement spars carry the structural load. And, critically, the Mourner's living core provides regeneration and limited self-repair under armor plates and constantly replenishes structural integrity and internal systems between barrages, so that a Mourner can self-heal without returning to an orbital anchorage, where a Kingdom ship must withdraw to re-plate and re-condition its tiles.
@@ -15,18 +15,18 @@ A Mourner's dense, mineralized carapace is biologically deposited, a living cera
 
 Where the Kingdom's armor is an active powered machine that buys time by spreading, slowing, and shouldering each strike across surface and duration, the Nephilim's armor is a living thing that renews itself as it is eroded. The two solutions fail in opposite regimes:
 
-- The Kingdom's Whipple System excels at surviving **brief, intense** punishment: a close-range duel, crossing a macrocannon sector, the opening seconds of an ambush, because its powered phases exist to smear and absorb a spike in time. It fails, like most armor, over time to** sustained** punishment once every tile is finite and dead, and heat accumulates faster than damaged radiators can shed it.
+- The Kingdom's Whipple System excels at surviving **brief, intense** punishment: a close-range duel, crossing a macrocannon sector, the opening seconds of an ambush, because its powered phases exist to smear and absorb a spike in time. It fails, like most armor, over time to **sustained** punishment once every tile is finite and dead, and heat accumulates faster than damaged radiators can shed it.
 
-- The Nephilim's living carapace excels at surviving **sustained** punishment: a Mourner grinding in the line of fire for hours because its armor regrows as fast as it is eroded. It fails against** catastrophic instantaneous** strikes beyond what it can vent, because biology cannot regenerate faster than a relativistic impact, a high-mass GWE round, or a cutting lance depositing its energy.
+- The Nephilim's living carapace excels at surviving **sustained** punishment: a Mourner grinding in the line of fire for hours because its armor regrows as fast as it is eroded. It fails against **catastrophic instantaneous** strikes beyond what it can vent, because biology cannot regenerate faster than a relativistic impact, a high-mass GWE round, or a cutting lance depositing its energy.
 
 This is the material root of the stalemate. The Kingdom outnumbers the Nephilim and brings overwhelming firepower and superior peak-defense engineering, but cannot finish the grind, because Nephilim armor vents much of each strike into Paraspace and regrows the rest faster than the Kingdom can erode it. The Nephilim cannot break the Kingdom's core, because their terror and sorcery have limited range and can be rendered ineffective, and because Kingdom capital ships survive long enough in any single engagement through the Whipple System to return devastating fire before they must withdraw to re-plate. The armor doctrines are not arbitrary engineering; they are the material expression of each side's strategic character, and the Whipple System is specifically what closed the Kingdom's survivability gap enough to turn the early-war rout into the centuries-long standoff.
 
 The stalemate runs through every element of the war, not only its armor. The Kingdom broadly has the better gear, equipment, soldiers, and ships, and it significantly outnumbers the Nephilim proper. But the Nephilim grow and create their soldiers in volumes and at speeds that far exceed the Kingdom’s birth and growth rate. Those creations are often a degree less capable than human soldiers and human gear. They are effective, quite so, but a step behind, and their sheer numbers and replaceability are what make the sandblasting doctrine work. The Nephilim themselves, and Nephilim-specific gear, armor, and weapons, often outperform their human counterparts, but they are rarer. The two balance, and that balance is the stalemate.
 
-### II. The Vent
+## II. The Vent
 Every strike on a Mourner meets its Paraspace tie before it meets the carapace. The tie vents a share of the strike’s energy straight into Paraspace, and the carapace takes only what is left. The share depends on how hard the Mourner is focusing on its armor and on what hit it.
 
-| **Posture** |** Kinetic rounds** |** Energy weapons** |** What it costs** |
+| **Posture** | **Kinetic rounds** | **Energy weapons** | **What it costs** |
 | --- | --- | --- | --- |
 | Unfocused | 30% | 15% | Travel, feeding, or the first seconds of an ambush |
 | Combat | 60% | 30% | Nothing: full guns and full maneuver |
@@ -41,7 +41,7 @@ Every strike on a Mourner meets its Paraspace tie before it meets the carapace. 
 
 - **Spacetime weapons.** Nothing vents a Jericho. Its collection strikes the geometry the carapace sits in, not the plate (VIII).
 
-### III. The Carapace Limit
+## III. The Carapace Limit
 Whatever the vent does not take, the living carapace spreads across its plate network. Each class has a carapace limit: the most energy one strike can leave behind as a wound the Mourner can regrow (VII).
 
 - **Wound.** A strike that leaves up to the carapace limit behind breaks plates but nothing beneath them, and it regrows.
@@ -52,17 +52,17 @@ Whatever the vent does not take, the living carapace spreads across its plate ne
 
 - **Bracing** doubles the largest kinetic strike a Mourner can take as a wound, because it halves what the vent leaves behind.
 
-### IV. Stacking
+## IV. Stacking
 Damage on an open wound adds up, so rounds that land together on one spot count as one strike, and a hit on an unhealed wound counts against what is still open there. Mourners roll under fire to turn wounds away from the guns while they heal, and they avoid tight formations, where a Golgotha or a synchronized volley can find them.
 
-### V. Regrowth, Slurry and Heat
+## V. Regrowth, Slurry and Heat
 - **Regrowth.** The living core heals open damage at its class’s regrowth rate (VII) for as long as it has slurry.
 
 - **Slurry.** Healing costs about 2,000 t of slurry per Tt of damage. About one capital plate, roughly 300,000 t, breaks for every 150 Tt the carapace absorbs; the rest is heat. Each class carries a reserve measured in minutes of full regrowth. Styes carry 2–60 billion t, and Carrions refill from the wreckage they digest.
 
 - **Heat.** Absorbed energy is heat, and the tie bleeds it off as the carapace heals, so the regrowth rate is also the heat limit. A Mourner taking damage faster than it heals builds up wounds and heat together until it withdraws.
 
-### VI. Plates and Depth
+## VI. Plates and Depth
 - A capital plate is about 150 m across and a few meters thick, and the carapace is several plates deep (VII).
 
 - A wound’s width is set by the class: about 1.2 km on a Butcher, 4 km on a Blight and 22 km on an Abaddon.
@@ -71,10 +71,10 @@ Damage on an open wound adds up, so rounds that land together on one spot count 
 
 - An Abaddon’s carapace is deep enough that no sub-light round reaches its body.
 
-### VII. Class Ratings
+## VII. Class Ratings
 Ratings are for a fresh Mourner. The largest wound-only strike is the carapace limit divided by the share the vent leaves behind.
 
-| **Class** |** Carapace limit** |** Largest wound-only strike (combat / braced)** |** Regrowth per minute** |** Slurry reserve** |** Plate layers** |
+| **Class** | **Carapace limit** | **Largest wound-only strike (combat / braced)** | **Regrowth per minute** | **Slurry reserve** | **Plate layers** |
 | --- | --- | --- | --- | --- | --- |
 | Abaddon | 10 Et | 25 / 50 Et | 2 Et | 2 hours (~480 billion t) | 12 |
 | Blight | 250 Pt | 625 / 1,250 Pt | 4 Pt | 1 hour (~480 million t) | 10 |
@@ -84,10 +84,10 @@ Ratings are for a fresh Mourner. The largest wound-only strike is the carapace l
 | Woe | 20 Gt | 29 / 33 Gt | 5 Gt | — | 3 |
 | Watcher | 2 Gt | 2.9 / 3.3 Gt | 0.5 Gt | — | 1 |
 
-### VIII. Against the Kingdom’s Weapons
+## VIII. Against the Kingdom’s Weapons
 The fights below assume each side keeps hitting the same wound or patch (Humanity and the Whipple System, XI). The second column is how long the Kingdom ship takes to kill the Mourner; the third is what the Mourner does to it meanwhile. They also assume a Michael with no Jerichoes racked, waived Golgothas billed for 1 second of flight on combat posture’s 3.5 [[cascade-engine|Sig]], and the first shot charged before the fight. Its second relativity gun fires ringless crosses every 20 to 25 seconds. Its four racked shells add about 8 Sig on top of its engines ([[heavy-warship-weaponry|Heavy Warship Weaponry]], Jericho). Half goes to the heavy guns, and every Golgotha shot is paid for in Sig-seconds, so it can fire them about 2.1 times as often; each hit is the same size, and the kills it makes with Golgothas shorten about as much. Each Jericho it fires takes a quarter of that extra with it. Fleet fights move only a few percent, because [[michael-class|Michaels]] deliver about a twentieth of the Kingdom’s heavy fire.
 
-| **Single-ship fight** |** Kingdom kills it in (combat / braced)** |** The Mourner meanwhile** |** Usual winner** |
+| **Single-ship fight** | **Kingdom kills it in (combat / braced)** | **The Mourner meanwhile** | **Usual winner** |
 | --- | --- | --- | --- |
 | Michael vs Blight, 5c Golgothas | ~26 / ~53 minutes | Strips about a third of the armor where it fires; never cripples it | Michael, every time |
 | Michael vs Blight, 2c Golgothas | ~26 / ~64 minutes | Strips about a third of the armor where it fires; never cripples it | Michael, every time |
@@ -99,7 +99,7 @@ The fights below assume each side keeps hitting the same wound or patch (Humanit
 
 Escorts fight at screen range, where Mourner fire lands tighter (Humanity and the Whipple System, XI).
 
-| **Escort fight** |** Result** |
+| **Escort fight** | **Result** |
 | --- | --- |
 | 1 Crusader vs Carrion | The Carrion wins in about 4 minutes |
 | 3 [[crusader-class|Crusaders]] vs Carrion | The Crusaders win about four times in five, in about 3 minutes, usually without loss. If the Carrion braces, a coin flip, about 22 minutes; when it wins, about three-quarters of its slurry is gone |

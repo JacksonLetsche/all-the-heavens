@@ -9,14 +9,14 @@ children: ["last-stand-of-dead-ahead","last-light-of-fraiser-station"]
 infobox: {"Span":"5702–c. 5720"}
 source: "The Final Crusade worldbuilding document"
 ---
-### Strategic Situation
+## Strategic Situation
 - 5702: **First [[nephilim|Nephilim]] contact**; missionary overtures are rejected with hatred, exposing the Nephilim as ontologically evil and absolutely opposed to [[king-beyond-the-stars|The King Beyond the Stars]] and humanity.
 
 - 5714: First major Nephilim strike; the [[kingdom-of-the-crown|Bright Council]] rules the sword lawful against the Nephilim, and the Lord Regent and High Council declare an exterminating **[[overview|Final Crusade]]** in principle.
 
 - 5716–5718: The **Stretch** Rim – Nephilim blitzkrieg smashes through **[[the-reaches|The Stretch]]**, a wide belt of “outer planets” far from Earth/[[astrea-vulcanus|Astrea Vulcanus]] and closer to Nephilim space.
 
-### Theaters
+## Theaters
 1. **The Middling**
 
 - A large belt of planets between the Outer Core and the Spokelands. The bulk of humanity’s worlds are in the Middling.
@@ -27,5 +27,5 @@ source: "The Final Crusade worldbuilding document"
 
 - Rapid losses as [[mourners|Mourners]], Abaddons, and Woe-class weapons overwhelm unprepared defenses.
 
-### Key Operations
+## Key Operations
 - No named large operations yet; this is the shock phase where the Kingdom is still scrambling, but two early legends emerge.
