@@ -11,7 +11,7 @@ source: "The Final Crusade worldbuilding document"
 
 - Evil is **ontological**, not circumstantial or cultural.
 
-- Good and evil are not relative or misunderstood; they are real, opposed forces.
+- Good and evil are not relative or misunderstood. They are real, opposed forces.
 
 ## 2. God, Angels, and Miracles
 - The King Beyond the Stars is omnipotent, omniscient, and sovereign.

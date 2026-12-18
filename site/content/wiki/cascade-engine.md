@@ -80,18 +80,18 @@ Heat is a fixed fraction of output up to Full. Past Full, a stretched singularit
 | The Brink | 120% | 144% | 11.5 TW | Deployed | The deliberate gamble (Section V) |
 
 #### Ramp rates
-- **Standard:** 0.5% of rated mass per second; banked to Full in about 2.5 minutes.
+- **Standard:** 0.5% of rated mass per second, banked to Full in about 2.5 minutes.
 
-- **Combat:** 2% per second; banked to Full in about 35 seconds.
+- **Combat:** 2% per second, banked to Full in about 35 seconds.
 
-- **Crash:** 5% per second; about 14 seconds, with sharply higher flashpoint risk.
+- **Crash:** 5% per second, about 14 seconds, with sharply higher flashpoint risk.
 
 In balance terms, a combat ramp is the SI deliberately unbalancing the feed by about five parts per million.
 
 **Redline doctrine.** Redline requires the captain’s order and deployed radiators. Each 5-minute window carries about a 1-in-700 flashpoint risk and wears pillar tips 25 times faster. 
 
 ## IV. Radiators
-Stowed radiators carry everything up to Full; Redline and the Brink require deploying them. Heat is a vanishing fraction of a Cascade Engine’s output, but at stellar scale that fraction still demands radiators beyond any real material.
+Stowed radiators carry everything up to Full, but Redline and the Brink require deploying them. Heat is a vanishing fraction of a Cascade Engine’s output, but at stellar scale that fraction still demands radiators beyond any real material.
 
 |  | **Stowed** | **Deployed** |
 | --- | --- | --- |
@@ -107,7 +107,7 @@ Stowed radiators carry everything up to Full; Redline and the Brink require depl
 
 - **Shutters closed.** With shutters closed, stowed radiators shed nothing. The thermal spine can bank about 20 seconds of Full-level hearth heat before damage.
 
-- **Armor load.** The thermal spine feeds everything the Whipple System absorbs into the singularities as mass: about 47 t per Tt, a trace against the 426 million t a second each one passes, which the SI trims like any other feed imbalance. A singularity’s output grows with the square of its mass, so heavy fire lifts output instead of cooking the ship. A Michael under a [[mourners|Blight]]’s fire gains about 4% a minute; under an Abaddon’s, about 60% a minute, reaching Redline in about 20 seconds and the Brink in about 45 unless the SI trims the feed. Running above Full still needs deployed radiators.
+- **Armor load.** The thermal spine feeds everything the Whipple System absorbs into the singularities as mass: about 47 t per Tt, a trace against the 426 million t a second each one passes, which the SI trims like any other feed imbalance. A singularity’s output grows with the square of its mass, so heavy fire lifts output instead of cooking the ship. A Michael under a [[mourners|Blight]]’s fire gains about 4% a minute, and under an Abaddon’s about 60% a minute, reaching Redline in about 20 seconds and the Brink in about 45 unless the SI trims the feed. Running above Full still needs deployed radiators.
 
 The governing rule: a ship can only run as many Sigs and at the power levels its surviving radiators can carry. A ship whose radiators are shot away must throttle back, and its Whipple System and guns weaken with it (Humanity and the Whipple System, VII).
 
@@ -132,7 +132,7 @@ A combat ramp back to Full takes ten seconds and overruns the spine by about hal
 - Pillar tips wear 100 times faster on the Brink.
 
 ## VI. Regulation and Crew
-Regulation load scales linearly: each singularity is one unit of work, and every Cascade Engine is at least partly run by the ship’s SI. Holding balance to parts per million takes about ten million trim corrections per second per singularity, far beyond human speed. The crew set postures, authorize ramps and Brink runs, and watch the SI; the SI does the trimming.
+Regulation load scales linearly. Each singularity is one unit of work, and every Cascade Engine is at least partly run by the ship’s SI. Holding balance to parts per million takes about ten million trim corrections per second per singularity, far beyond human speed. The crew set postures, authorize ramps and Brink runs, and watch the SI, which does the trimming.
 
 | **Engine** | **Load** | **SI regulation threads** | **Engineers per watch** |
 | --- | --- | --- | --- |
@@ -168,7 +168,7 @@ A 10 Sig hearth is a chamber about 120 m tall built around an Ember about from 1
 
 - **Pillar tips:** 10–20 cm apart.
 
-- **Ember:** about 1m across when banked; about 6 m at Full in a 1 Sig engine and about 18 m in a 10 Sig.
+- **Ember:** about 1 m across when banked, about 6 m at Full in a 1 Sig engine and about 18 m in a 10 Sig.
 
 - **Cradles:** a horizontal ring around the Ember, about 40 m across in a 10 Sig.
 
@@ -223,10 +223,10 @@ Engine fits run from a single 1 Sig on a Crusader to two 10 Sig engines on the l
 
 The Warden’s oversized engine in a small hull is why the class is so volatile.
 
-Astrea’s star, at about 1.2 million Suns, outshines her engines about a hundred times over; the engines thread and steer the Stellar Round, and the star fuels it. Filling the Eye of God’s threading reserve takes about 200–900 million Sig-seconds, which is why recharge takes weeks to months.
+Astrea’s star, at about 1.2 million Suns, outshines her engines about a hundred times over. The engines thread and steer the Stellar Round, and the star fuels it. Filling the Eye of God’s threading reserve takes about 200–900 million Sig-seconds, which is why recharge takes weeks to months.
 
 ## XI. Michael Class Power Budget and Costs
-In combat, a 20 Sig Michael puts 12 Sig into its armor, the Whipple System’s standard operating power. Whipple strength below is a percentage of that figure; a rupture requires 67% or less (Whipple System, IX).
+In combat, a 20 Sig Michael puts 12 Sig into its armor, the Whipple System’s standard operating power. Whipple strength below is a percentage of that figure, and a rupture requires 67% or less (Whipple System, IX).
 
 | Posture | Engine state | Output (Sig) | Drives | Heavy guns | Whipple (strength) | Banks | PD & services | Radiators |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -238,7 +238,7 @@ In combat, a 20 Sig Michael puts 12 Sig into its armor, the Whipple System’s s
 | Redline | 110% | 24.2 | 5.5 | 5.5 | 12 (100%) | 0.5 | 0.7 | Deployed |
 | On the Brink | 120% | 28.8 | 8 | 7.5 | 12 (100%) | 0.5 | 0.8 | Deployed |
 
-**Racked Jericho shells.** An equipped Michael carries four Jerichoes, racked two to a hearth, and each puts out about 2 Sig (Heavy Warship Weaponry, Jericho). Out of combat their 8 Sig let a cruising Michael run on banked engines. In combat they add to the engines, about 28 Sig in all, close to the Brink’s output; the extra goes to drives and heavy guns, as at Redline. Each Jericho fired takes its 2 Sig with it.
+**Racked Jericho shells.** An equipped Michael carries four Jerichoes, racked two to a hearth, and each puts out about 2 Sig (Heavy Warship Weaponry, Jericho). Out of combat their 8 Sig let a cruising Michael run on banked engines. In combat they add to the engines, about 28 Sig in all, close to the Brink’s output, and the extra goes to drives and heavy guns, as at Redline. Each Jericho fired takes its 2 Sig with it.
 
 **Firing a lens.** For the length of the burn on a 20 Sig Michael, one 10 Sig engine feeds the lens and the other carries the ship: Whipple 9 Sig (75%), banks 0.5, PD and services 0.5, drives and heavy guns nothing. With four Jerichoes racked, their 8 Sig join the other engine: Whipple 12 Sig (100%), banks 0.5, PD and services 0.5, drives and heavy guns about 5.
 
@@ -246,9 +246,9 @@ Banks are the pulse capacitors for weapons and Whipple tiles, plus the rupture b
 
 What things cost
 
-- Golgotha: 25 Sig-seconds per second of causal debt, which follows the presented speed, so each extra multiple of c multiplies the cost about 3.2 times. A standard shot (2c, billed for 1 second) costs about 152 Sig-seconds, one shot every 43 seconds on combat posture’s 3.5 Sig; a 1-second 5c shot costs about 5,570, and a 10.1c shot about 2 million. The cost is the BS-7’s anchor, not accelerating the slug.
+- Golgotha: 25 Sig-seconds per second of causal debt, which follows the presented speed, so each extra multiple of c multiplies the cost about 3.2 times. A standard shot (2c, billed for 1 second) costs about 152 Sig-seconds, or one shot every 43 seconds on combat posture’s 3.5 Sig. A 1-second 5c shot costs about 5,570, and a 10.1c shot about 2 million. The cost is the BS-7’s anchor, not accelerating the slug.
 
-- Nails: negligible; their limit is loading time, not power. Select waived Nails pay the BS-7’s anchor like any waived round.
+- Nails: negligible, since their limit is loading time, not power. Select waived Nails pay the BS-7’s anchor like any waived round.
 
 - Jericho: arming and launch draw about 200 Sig-seconds. The singularity itself is made off-ship and is never drawn from a Cascade Engine.
 
@@ -280,4 +280,4 @@ Guide Anchor. The anchor costs 100 TJ per minute of planned transit, identical f
 
 Paraspace distance grows exponentially with time while anchor cost grows only linearly, so long legs are by far the cheapest way to cover distance. The three-hour ceiling is a safety limit, not an energy one.
 
-Planet moves. An Earth-mass rupture threshold is about 3 × 10³⁴ J, roughly six minutes of a 2,400 Sig tug array’s full output; the anchor is trivial.
+Planet moves. An Earth-mass rupture threshold is about 3 × 10³⁴ J, roughly six minutes of a 2,400 Sig tug array’s full output, and the anchor is trivial.

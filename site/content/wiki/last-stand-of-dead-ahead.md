@@ -13,4 +13,4 @@ source: "The Final Crusade worldbuilding document"
 
 - As the last transports jump, [[nephilim|Nephilim]] fire cores the ship as it ruptures into Paraspace, causing a DSE.
 
-- Salvage later recovers the captain’s final line: “Hold the course; we are already home,” spoken as the Paraspace walls crush in; it becomes the standard line at Kingdom navy funerals.
+- Salvage later recovers the captain’s final line: “Hold the course; we are already home,” spoken as the Paraspace walls crush in. It becomes the standard line at Kingdom navy funerals.

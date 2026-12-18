@@ -21,7 +21,7 @@ source: "The Final Crusade worldbuilding document"
 
 - **Secondary weapons**: Limited side turrets or fixed mounts for anti-fighter/anti-munitions fire, but these are secondary to the main gun.
 
-- **Defenses**: Thick armor, redundant vital systems, and fast clotting/sealing around breaches; it can take punishment that would instantly kill a lighter fighter.
+- **Defenses**: Thick armor, redundant vital systems, and fast clotting/sealing around breaches, so it can take punishment that would instantly kill a lighter fighter.
 
 - **Mobility**: Moderate thrust, poor agility—built to charge in, take hits, and deliver killing blows, not to out-dance agile opponents.
 
@@ -44,9 +44,9 @@ source: "The Final Crusade worldbuilding document"
 
 - Small hardpoints for specialized cannons and rounds (e.g., cockpit-buster, engine-disabler) tailored to Kingdom craft.
 
-- **Mobility**: High thrust, excellent vectoring; the living structure flexes with muscles and tendons to aid rapid rolls, skids, and high-g turns.
+- **Mobility**: High thrust, excellent vectoring, and the living structure flexes with muscles and tendons to aid rapid rolls, skids, and high-g turns.
 
-- **Survivability**: Light to medium armor, but superior handling and self-sealing around minor hits; it survives by out-flying, not tanking.
+- **Survivability**: Light to medium armor, but superior handling and self-sealing around minor hits, surviving by out-flying, not tanking.
 
 #### Doctrine
 - Deployed as the [[nephilim|Nephilim]]’s primary air/space superiority platform to counter Valors, Rapiers, and bombers.
@@ -59,12 +59,12 @@ source: "The Final Crusade worldbuilding document"
 **Role**: Fast interceptor optimized to chase down fleeing ships, bombers, and damaged fighters.
 
 #### Nature
-- Slim, dart-like Mourner offshoot; the pilot’s capsule sits deep inside a long, reinforced “spine.”
+- Slim, dart-like Mourner offshoot, with the pilot’s capsule sits deep inside a long, reinforced “spine.”
 
 - The living tissue is minimal but focused on reaction and sensory enhancement, giving pilots preternaturally quick responses to threat cues.
 
 #### Capabilities
-- High thrust-to-mass ratio; prioritizes straight-line speed and climb over raw turning.
+- High thrust-to-mass ratio that prioritizes straight-line speed and climb over raw turning.
 
 - Nose-mounted rapid-fire guns designed to kill cockpits and engines rather than dismember hulls for salvage.
 
@@ -79,9 +79,9 @@ source: "The Final Crusade worldbuilding document"
 **Role**: Small boarding and insertion vessel used to deliver Nephilim assault teams or compact [[monstrosities|monstrosities]] to enemy hulls.
 
 #### Nature
-- Stubby, heavily armored pod-like craft; the “meat” is mostly around impact structures and seals.
+- Stubby, heavily armored pod-like craft, with the “meat” mostly around impact structures and seals.
 
-- Internally, the Mourner tissue regulates pressure, temperature, and shock to keep boarding squads alive through brutal impacts. Never built separately. Boxers launch from Butchers or Carrions, but far more often from Butchers.
+- Internally, the Mourner tissue regulates pressure, temperature, and shock to keep boarding squads alive through brutal impacts. Boxers are never built separately, and they launch from Butchers or Carrions, but far more often from Butchers.
 
 #### Capabilities
 - Shaped breaching spike fused to the nose—mechanical drill edged with living tissue that secretes acids and bonding agents to weld into the target’s hull.
@@ -91,9 +91,9 @@ source: "The Final Crusade worldbuilding document"
 - Can carry either Nephilim marines, corrupted human servitors, or a compact monstrosity designed to rampage inside a ship or station.
 
 #### Doctrine
-- Launched from Butcher and Carrion decks in dense waves once enemy PD is degraded; the goal is to turn a disabled hull into a slaughterhouse or future Nephilim asset.
+- Launched from Butcher and Carrion decks in dense waves once enemy PD is degraded, with the goal of turning a disabled hull into a slaughterhouse or future Nephilim asset.
 
-- High casualty missions; pilots and passengers are considered expected to die either on approach or post-insertion
+- High-casualty missions, where pilots and passengers are expected to die either on approach or post-insertion
 
 ## Uncrewed Bio-Drones
 ## 5. Scour — Cannon-Fodder Swarm Drones
@@ -102,14 +102,14 @@ source: "The Final Crusade worldbuilding document"
 #### Nature
 - Small, semi-organic darts grown in vats inside Carrion and Butcher Mourners, then fitted with simple propulsion and either warheads or simple guns.
 
-- No true pilot; guided by rudimentary bio-logic and simple targeting routines slaved to the parent ship’s fire control.
+- No true pilot. They are guided by rudimentary bio-logic and simple targeting routines slaved to the parent ship’s fire control.
 
 #### Capabilities
 - Carry small but vicious warheads: shrapnel, corrosive payloads, or micro-penetrators meant to chew up PD turrets, exposed radiators, and sensor masts. Or guns used to pester enemy fighter/bomber units and clutter airspace with more projectiles.
 
-- Extremely cheap and quick to grow; the living component is basically a nervous cluster that handles stabilization and minimal aim.
+- Extremely cheap and quick to grow, since the living component is basically a nervous cluster that handles stabilization and minimal aim.
 
-- Poor situational awareness and easily disrupted; without a parent ship feeding them priorities, they revert to simple, predictable attack patterns.
+- Poor situational awareness and easily disrupted. Without a parent ship feeding them priorities, they revert to simple, predictable attack patterns.
 
 #### Doctrine
 - Launched in vast clouds ahead of main attacks to exhaust Kingdom PD ammo, reveal PD positions, and open micro-gaps for more dangerous craft.
@@ -117,7 +117,7 @@ source: "The Final Crusade worldbuilding document"
 - Also used as “mine swarms,” left loitering in high-traffic volumes after battles to cause attritional losses.
 
 ## 6. Gallows — Semi-Autonomous Fighters
-**Role**: More capable uncrewed fighters that sit between true fighters and Scours; still inferior to piloted craft but dangerous in numbers.
+**Role**: More capable uncrewed fighters that sit between true fighters and Scours. They are still inferior to piloted craft but dangerous in numbers.
 
 #### Nature
 - Larger than Scours, approaching light fighter size.
@@ -141,12 +141,12 @@ source: "The Final Crusade worldbuilding document"
 
 - Nature
 
-- Long, spear-like hull; essentially a guided sarcophagus for a small to mid-scale horror.
+- Long, spear-like hull, essentially a guided sarcophagus for a small to mid-scale horror.
 
-- The organic brain handles weaving, dodging, and last-second trajectory corrections; everything else is fuel, armor, and clamps around the creature.
+- The organic brain handles weaving, dodging, and last-second trajectory corrections, and everything else is fuel, armor, and clamps around the creature.
 
 #### Capabilities
-- Minimal forward guns; the payload *is* the weapon.
+- Minimal forward guns, because the payload *is* the weapon.
 
 - On reaching a ship or station, the Tomb either latches and cuts into the hull or detonates specialized release charges to fling the bound monstrosity or bio-weapon into open hangars or breaches.
 
@@ -155,17 +155,17 @@ source: "The Final Crusade worldbuilding document"
 #### Doctrine
 - Used against larger targets ([[choir-class|Choir]] ships, [[space-stations|Bastions]]/Citadels, Michael class as counter-monstrosity attacks).
 
-- Bio-drones handle the approach; Nephilim pilots are kept for missions where judgment and improvisation matter.
+- Bio-drones handle the approach, and Nephilim pilots are kept for missions where judgment and improvisation matter.
 
 ## Relative Effectiveness and Feel
 - **Crewed craft** (Reaver, Talon, Wyrm, Boxer)
 
-- Dangerous, cunning, and able to exploit openings in Kingdom doctrine; they’re the “aces and professionals” of the Nephilim skies.
+- Dangerous, cunning, and able to exploit openings in Kingdom doctrine, they’re the “aces and professionals” of the Nephilim skies.
 
 - The organic components augment pilot survivability and maneuver limits but do not replace technology—perfectly lethal, not random or mystical.
 
 - **Bio-drones** (Scour, Gallows, Tomb)
 
-- Numerous and cheap but tactically blunt instruments; Kingdom pilots and PD can tear them apart in clean conditions.
+- Numerous and cheap but tactically blunt instruments that Kingdom pilots and PD can tear them apart in clean conditions.
 
-- Their threat comes from *mass* and from the horror of what they carry—parasites, infection, or compact monstrosities—more than from individual dogfighting prowess.
+- Their threat comes from *mass* and from the horror of what they carry (parasites, infection or compact monstrosities) more than from individual dogfighting prowess.

@@ -19,7 +19,7 @@ Stationary counterparts to capital-ship guns but tuned for sustained defense and
 
 - Because the station does not accelerate, the mounts can be absurdly massive, with recoil bled into anchoring trusses and station-wide inertial dampers.
 
-- Firing arcs are covered by overlapping banks; the station cannot slew like a ship, so you design *zones* of pre-sighted killing fire instead of turrets that track freely. Limited movement.
+- Firing arcs are covered by overlapping banks. The station cannot slew like a ship, so it relies on *zones* of pre-sighted killing fire instead of turrets that track freely.
 
 - Role
 
@@ -72,7 +72,7 @@ A static, pre-laid defensive volume that exploits the station’s permanence and
 
 - Role
 
-- Provides an outer shell of passive, low-signature defense; attackers trying to weave through must either go slow (making them easier targets) or risk triggering multiple tethered shots.
+- Provides an outer shell of passive, low-signature defense, so attackers trying to weave through must either go slow (making them easier targets) or risk triggering multiple tethered shots.
 
 - Gives the station a way to kill or cripple ships at standoff distances without exposing its main batteries to counterfire.
 
@@ -81,7 +81,7 @@ The defensive complement to the Kingdom’s ballistic doctrine: instead of magic
 
 - Concept
 
-- External hull is built from enormous, replaceable armor facets and shutters; weapon ports are deeply recessed behind sliding slabs of dense material.
+- External hull is built from enormous, replaceable armor facets and shutters, and weapon ports are deeply recessed behind sliding slabs of dense material.
 
 - When a sector takes heavy damage, entire plates can be explosively jettisoned, dropping burning wreckage and debris outward and exposing fresh, intact armor underneath.
 
@@ -106,7 +106,7 @@ A defensive counterpart to [[warden-class|Warden-class]] denial, built into majo
 
 - Role
 
-- Prevents [[nephilim|Nephilim]] from simply appearing point-blank in the station’s vulnerable arcs; all attackers must slow down and approach in realspace under the guns.
+- Prevents [[nephilim|Nephilim]] from simply appearing point-blank in the station’s vulnerable arcs, so all attackers must slow down and approach in realspace under the guns.
 
 - Creates a safe assembly zone behind the station where friendly fleets can regroup without fear of Paraspace ambush.
 
@@ -150,12 +150,12 @@ These are immobile, quasi-planetary strongholds meant to *own* a system’s batt
 #### Super Lances (Multi-Ring Super-Lances)
 - Several equatorial and polar Super Lances, each covering overlapping sectors so no approach vector is “safe.”
 
-- Some configured as hybrid lances (beam plus slug spine) for ship-killing; others as sweeping anti-siege systems to strip armor from entire formations.
+- Some configured as hybrid lances (beam plus slug spine) for ship-killing, and others as sweeping anti-siege systems to strip armor from entire formations.
 
 #### Anchor Minefield (System-Scale Web)
 - Massive, layered mine webs extending through key orbital bands, Lagrange points, and common transfer orbits.
 
-- Mines are tethered to sensor buoys and micro-stations; Bastion fire-control can “wake” entire shells at once to deny avenues of approach or pulverize a stalled assault.
+- Mines are tethered to sensor buoys and micro-stations, and Bastion fire-control can “wake” entire shells at once to deny avenues of approach or pulverize a stalled assault.
 
 #### Star Dome (Max Paraspace Interdiction)
 - Extremely powerful Paraspace-denial cores extending out to encompass the immediate planetary system hub (e.g., inner AU-scale around a main world).
@@ -163,7 +163,7 @@ These are immobile, quasi-planetary strongholds meant to *own* a system’s batt
 - Edge tuned to induce DSE or prevent any Nephilim attempt at clever jump insertion near the Bastion or its protected worlds.
 
 #### Choir Loft Fire-Control Nexus
-- Houses high-tier SI cores comparable to or exceeding Choir-class ships; acts as the regional “brain” for all friendly guns and sensors.
+- Houses high-tier SI cores comparable to or exceeding Choir-class ships and acts as the regional “brain” for all friendly guns and sensors.
 
 - Provides predictive firing solutions and targeting data to attached fleets, making every human ship deadlier while inside Bastion influence.
 
@@ -174,7 +174,7 @@ These are immobile, quasi-planetary strongholds meant to *own* a system’s batt
 
 - Functions as the central rally and repair point for entire armadas during long crusades.
 
-- Can successfully dock, repair, and outfit any Kingdom ship classification. Often has foundries.
+- Can successfully dock, repair, and outfit any Kingdom ship classification, and often has foundries.
 
 **Bastions get** ***everything***: Ramparts, max Wall, multiple Super Lances, full Anchor Minefield, top-tier Star Dome, and the most powerful Choir Lofts built. They are, practically, immobile super-capitals welded to a star system.
 
@@ -202,7 +202,7 @@ Citadels are strategic naval bases: they must repair, rearm, and refuel anything
 #### Anchor Minefield (Localized Defensive Shell)
 - Mine networks concentrated around standard orbits, refueling zones, and the Citadel’s immediate tactical envelope.
 
-- Less system-spanning than Bastion minefields; attackers can theoretically bypass them by long, inefficient routes, but not without ceding initiative.
+- Less system-spanning than Bastion minefields, and attackers can theoretically bypass them by long, inefficient routes, but not without ceding initiative.
 
 #### Star Dome (Station-Centered Bubble)
 - Strong denial bubble around the station and its immediate logistical sphere, forcing any Paraspace entry to occur at predictable, standoff positions.
@@ -212,19 +212,19 @@ Citadels are strategic naval bases: they must repair, rearm, and refuel anything
 #### Choir Loft (Regional, Not Systemic)
 - Houses substantial SI cores sufficient to coordinate local fleets and station guns with serious precision. Always 9+ cores but not as powerful as a full Bastion setup.
 
-- When a Bastion is present in-system, the Citadel’s Choir Loft syncs to it; when alone, the Citadel becomes the local command “maestro.”
+- When a Bastion is present in-system, the Citadel’s Choir Loft syncs to it, and when alone, the Citadel becomes the local command “maestro.”
 
 - Fighter and fleet integration
 
-- Significant fighter wings—especially Valors, Arbiters, and Kestrels—plus some Rapier/Halberd squadrons for high-threat engagements.
+- Significant fighter wings, especially Valors, Arbiters and Kestrels, plus some Rapier/Halberd squadrons for high-threat engagements.
 
-- Full-capacity docks for Michael, [[radiance-class|Radiance]], Cathedral, and [[seraph-class|Seraph]] carriers; the place where capital ships go to be restored and turned back to war.
+- Full-capacity docks for Michael, [[radiance-class|Radiance]], Cathedral, and [[seraph-class|Seraph]] carriers, and the place where capital ships go to be restored and turned back to war.
 
 **Citadels get**: strong Ramparts, full Rope Wall, 1–2 Super Lances, localized Anchor Minefields, medium-to-strong Star Dome fields, and a major but not ultimate Choir Loft. In a serious assault, they need fleet support.
 
 ## Banner-Class: Outposts and Line Extenders (1–50-mile radius)
 
-Banners are semi-mobile, tow-capable outposts—tough enough to matter, small enough to move, and meant to harden supply lines or frontier positions rather than win decisive sieges on their own. A starship can tow any station up to three times its own mass (mass, not length); anything heavier needs a larger starship or, more likely, a [[winch-class|Winch-class]] tug. Most Banners are tethered to a Michael or a Radiance and pulled through Paraspace.
+Banners are semi-mobile, tow-capable outposts, tough enough to matter and small enough to move. They are meant to harden supply lines or frontier positions rather than win decisive sieges on their own. A starship can tow any station up to three times its own mass (mass, not length), and anything heavier needs a larger starship or, more likely, a [[winch-class|Winch-class]] tug. Most Banners are tethered to a Michael or a Radiance and pulled through Paraspace.
 
 - Core armament and systems
 
@@ -314,7 +314,7 @@ Banners are semi-mobile, tow-capable outposts—tough enough to matter, small en
 Each station class is distinct: Bastions redefine a system, Citadels anchor campaigns, Banners knit the front together.
 
 ## Station Gun Specifications
-Station guns follow the same rules as ship turrets (Ballistics in Space, Kingdom Turret GWEs); they are simply larger, since a station that never moves can carry guns no ship could. Ramparts run 1/125 throats for the extreme accuracy their corridor fire demands. Super-Lance slugs run 1/50, trading a little accuracy for the heaviest rounds a station fires, so every Super-Lance shot outhits its station’s Rampart round. To balance those heavier rounds, station guns cycle far slower than ship turrets: Ramparts fire every 20 to 60 seconds, and every Super-Lance recharges in two minutes. They are sized against [[mourners|Mourner]] carapace (The Nephilim and Regrowth, VIII): a Bastion’s Rampart kills a Butcher in one round, and its Super-Lance kills a Blight that is not braced. Rampart reach assumes the Choir Loft’s 10-second pre-fire.
+Station guns follow the same rules as ship turrets (Ballistics in Space, Kingdom Turret GWEs), only larger, since a station that never moves can carry guns no ship could. Ramparts run 1/125 throats for the extreme accuracy their corridor fire demands. Super-Lance slugs run 1/50, trading a little accuracy for the heaviest rounds a station fires, so every Super-Lance shot outhits its station’s Rampart round. To balance those heavier rounds, station guns cycle far slower than ship turrets: Ramparts fire every 20 to 60 seconds, and every Super-Lance recharges in two minutes. They are sized against [[mourners|Mourner]] carapace (The Nephilim and Regrowth, VIII): a Bastion’s Rampart kills a Butcher in one round, and its Super-Lance kills a Blight that is not braced. Rampart reach assumes the Choir Loft’s 10-second pre-fire.
 
 | **Weapon** | **Bastion** | **Citadel** | **Banner** |
 | --- | --- | --- | --- |

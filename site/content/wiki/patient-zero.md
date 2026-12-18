@@ -15,7 +15,7 @@ source: "The Final Crusade worldbuilding document"
 
 - She had not yet been refit for a reduced crew, so the Kingdom lost a full complement, which hurried its automation push ([[skeleton-fleet|Crewing and the Skeleton Fleet]]).
 
-- The ship is briefly presumed lost; later, its rediscovery prompts the dispatch of a [[lamplighter-class|Lamplighter-class]] recovery vessel.
+- The ship is briefly presumed lost until its rediscovery prompts the dispatch of a [[lamplighter-class|Lamplighter-class]] recovery vessel.
 
 - Boarding teams fight residual abominations in *Patient Zero’s* interior, secure the hull, and tow it back to be purged and re-crewed.
 

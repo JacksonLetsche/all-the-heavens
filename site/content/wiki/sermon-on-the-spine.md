@@ -13,8 +13,8 @@ source: "The Final Crusade worldbuilding document"
 
 - Without visible amplification, he preaches on [[king-beyond-the-stars|The King Beyond the Stars]]’ holiness, justice, goodness, and sovereign will, citing the holy text and insisting that The King Beyond the Stars’ preserving hand has carried them thus far and will carry them through.
 
-- All present hear him clearly; most call it a miracle, others credit his projection.
+- All present hear him clearly. Most call it a miracle, while others credit his projection.
 
-- The spire is demolished after; the sermon recording becomes one of the most influential homilies of the post-war age.
+- The spire is demolished afterward, and the sermon recording becomes one of the most influential homilies of the post-war age.
 
-- The Final Battle; with the throneworld’s defenses broken and the AA slain, all Nephilim are exterminated.
+- The Final Battle. With the throneworld’s defenses broken and the AA slain, all Nephilim are exterminated.

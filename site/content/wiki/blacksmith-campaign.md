@@ -14,6 +14,6 @@ source: "The Final Crusade worldbuilding document"
 #### Forces
 - Reconstruction fleets, ground forces, and ecclesiastical teams.
 
-- **Tone:** Purification and preparation; the galaxy is being purged of evil and made re-inhabitable. 
+- **Tone:** Purification and preparation, as the galaxy is being purged of evil and made re-inhabitable. 
 
 - Industry: the campaign opens with the relighting of [[forges-and-arsenals|Wayland]], the star forge nearest the front, and rebuilds the industry of retaken systems from the Oven’s foundry seeds (Forges, Foundries, Yards and Arsenals).

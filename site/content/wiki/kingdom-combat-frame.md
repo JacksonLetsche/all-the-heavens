@@ -5,6 +5,9 @@ summary: "In order for ships to be able to communicate effectively in three-dime
 order: 11
 visibility: "public"
 aliases: ["Combat Frame"]
+embed: "embeds/combat-frame.html"
+embedTitle: "Kingdom Combat Frame visualiser"
+embedNote: "The Combat Frame visualiser: drag to orbit, move the sliders to place a contact and hear how it is called."
 source: "The Final Crusade worldbuilding document"
 ---
 In order for ships to be able to communicate effectively in three-dimensional space with no immediately apparent cardinal directions, in addition to the newly introduced scale of space combat, a new system had to be devised: the KCF or Kingdom Combat Frame.
@@ -58,7 +61,7 @@ It is less precise than an inertial Zenith reference, but it establishes a usabl
 ### Frame Resets
 There are occasions where an established frame has become tactically counterproductive or the controlling authority changes. When this occurs, the commanding authority MUST broadcast a new frame to all ships. Every subordinate system retains the old frame until it receives and acknowledges the new declaration.
 
-This is particularly important for [[paraspace|Paraspace]] actions. A ship’s heading at rupture fixes its linear Guide Anchor vector, and ships cannot turn inside Paraspace; the force must therefore establish its desired realspace geometry before it makes another jump.
+This is particularly important for [[paraspace|Paraspace]] actions. A ship’s heading at rupture fixes its linear Guide Anchor vector, and ships cannot turn inside Paraspace, so the force must establish its desired realspace geometry before it makes another jump.
 
 **Example of a frame reset**: “All stations, frame reset. Datum shifts to *Back Burner*. Line is now one-eight-zero. Zenith unchanged. Mark and confirm.”
 
@@ -98,7 +101,7 @@ The Kingdom retains the Imperial mile as the foundational close-range unit. It a
 
 - Fire control data: “Track 461: range twelve-point-four-nine-eight-one myria. Solution follows.”
 
-The human voice net gives only the precision required to decide; the Choir or a ship’s tactical system carries the full precision through encrypted data. That suits a civilization whose Gull vessels supply long-range detection and whose Choir systems provide exceptional tactical computation and fire-control coordination.
+The human voice net gives only the precision required to decide, while the Choir or a ship’s tactical system carries the full precision through encrypted data. That suits a civilization whose Gull vessels supply long-range detection and whose Choir systems provide exceptional tactical computation and fire-control coordination.
 
 #### Operational range bands
 - **Hand Range:** 0-10 miles
@@ -340,7 +343,7 @@ The same simple grammatical rules apply everywhere:
 
 - State the range unit once per position report unless components use different units.
 
-**Distance Standard:** The standard mile remains the close-combat measure. A cent equals 100 miles. A Myr equals 10,000 miles; the plural is myria. A meg equals 1,000,000 miles; the plural is megs. Crews use the largest unit that keeps reported range clear and tactically useful.
+**Distance Standard:** The standard mile remains the close-combat measure. A cent equals 100 miles. A Myr equals 10,000 miles, with the plural myria, and a meg equals 1,000,000 miles, with the plural megs. Crews use the largest unit that keeps reported range clear and tactically useful.
 
 **Contact Order:** Identity, number, range, bearing, elevation, vector, status, confidence. Example: “Two devils, six Cents, zero-eight-five, Zen two-one, Wake-Lee, hot, visual.”
 

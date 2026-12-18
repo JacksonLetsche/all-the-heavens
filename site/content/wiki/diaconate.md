@@ -46,7 +46,7 @@ source: "The Final Crusade worldbuilding document"
 
 - Led by a High Elder
 
-- **Regiment:** 1,500 Deacons, 100 squads. Used for order’s sake. A whole regiment may be deployed across an offensive but rarely in a single battle.
+- **Regiment:** 1,500 Deacons, 100 squads, used for order’s sake. A whole regiment may be deployed across an offensive but rarely in a single battle.
 
 - Led by a Field Elder
 
@@ -82,7 +82,7 @@ They are:
 
 - Servants by name: *deacon* means servant.
 
-- A civil order under the Core of War. Its titles (Deacon, Elder) are borrowed from the language of service; they are military ranks, not church offices, and carry no ordination.
+- A civil order under the Core of War. Its titles (Deacon, Elder) are borrowed from the language of service, but they are military ranks, not church offices, and carry no ordination.
 
 They are deployed when failure is unacceptable and when conventional forces would suffer catastrophic loss, especially against [[armorbearers|Armorbearers]].
 
@@ -158,7 +158,7 @@ C. Liturgical Conditioning
 #### A. Basic Characteristics
 Diaconate armor is best described as **heavy powered armor**, engineered for survivability and dominance in combat.
 
-**Appearance (in progress):** built for power and presence. A broad-shouldered, oversized frame of interlocking tech-armor plates conformed to the anatomy beneath, with no large backpack; the armor’s systems show on the plates themselves. A crusader-style helm crowned with bright steel spikes, a crown of thorns. Black and gold, for now.
+**Appearance (in progress):** built for power and presence. A broad-shouldered, oversized frame of interlocking tech-armor plates conformed to the anatomy beneath, with no large backpack, and the armor’s systems show on the plates themselves. A crusader-style helm crowned with bright steel spikes, a crown of thorns. Black and gold, for now.
 
 Capabilities include:
 
@@ -233,14 +233,14 @@ Capabilities include:
 ### The Watchman Frame (Recon and ELR)
 - Notable Squad: Yeomen
 
-- Thinner and smaller profile, lighter armor, sound damping, heightened sensor arrays and increased stabilization. Highest movement speed.
+- Thinner and smaller profile, lighter armor, sound damping, heightened sensor arrays and increased stabilization give it the highest movement speed.
 
 - Grav Lock abilities limited to 0.5 seconds per-use, but highest Shear Blip ability of any frame.
 
 ### The Chariot Frame (Exo-integration)
 - Notable Squad: Exokriegers
 
-- Hard-docking ports, dramatically increased power supply for powering broken vehicles. No Grav Lock ability. High Shear Blip range but heavily limited frequency.
+- Hard-docking ports, dramatically increased power supply for powering broken vehicles. It has no Grav Lock ability, and its Shear Blips have high range but heavily limited frequency.
 
 - Mid-sized frame with slightly heavier armor and overhauled life-support.
 
@@ -356,7 +356,7 @@ Upon completion, a Deacon may:
 
 - Continue service indefinitely, often until death
 
-Many choose the latter. Some choose life beyond war. Both paths are respected. Some struggle to readjust to a life they didn’t have, but many find a way to move on.
+Many choose the latter. Some choose life beyond war, and both paths are respected. Some struggle to readjust to a life they didn’t have, but many find a way to move on.
 
 #### B. Vow Enforcement
 Discipline within the Diaconate is absolute.
@@ -416,7 +416,7 @@ Within the Diaconate, it is understood:
 
 - The Wizard Hunters
 
-- Armorbearer hunters. A single squad of 15 men. Upon joining the squad, you swear to fight until death. There is no retiring. You are only considered if you have been a Deacon for 7 or more [[dates-and-the-annum|Annums]].
+- Armorbearer hunters. A single squad of 15 men. Upon joining the squad, you swear to fight until death, with no retiring. You are only considered if you have been a Deacon for 7 or more [[dates-and-the-annum|Annums]].
 
 - The goal of the Wizard Hunters is to find and eliminate as many Armorbearers as possible. Attacks can take a long time to plan and Armorbearers can be difficult to find.
 

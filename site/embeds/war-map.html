@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Final Crusade War Map</title>
+<link rel="stylesheet" href="../vendor/fonts/fonts.css">
+<style>
+/* Layout: the galaxy fills the left as a star chart, a ledger panel sits right; one dark war-room world. */
+:root{
+  --void:#17181c; --panel:#0e1322; --line:#26304a; --ink:#e7e3d6; --muted:#98a0b5;
+  --gold:#c5a14e; --blood:#e2574c; --sulfur:#d8c34a; --steel:#9fb7d9;
+  --display:"Cinzel",Georgia,serif;
+  --body:"Alegreya Sans","Segoe UI",system-ui,sans-serif;
+  --mono:"Alegreya Sans",system-ui,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--void);color:var(--ink);font:14px/1.5 var(--body);display:flex;flex-direction:column}
+header{display:flex;align-items:center;gap:16px;padding:10px 16px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+header h1{font:400 20px/1.2 var(--display);letter-spacing:.06em;margin:0;color:var(--gold);text-wrap:balance}
+header .sub{color:var(--muted);font-size:12px}
+.spacer{flex:1}
+.status{font:500 11px/1 var(--mono);padding:5px 8px;border:1px solid var(--line);border-radius:999px;color:var(--muted);white-space:nowrap}
+.status.live{color:#9fd3a8;border-color:#2f5a3a}
+.status.warn{color:var(--sulfur);border-color:#5a5222}
+button{font:500 12px/1 var(--body);color:var(--ink);background:#161d31;border:1px solid var(--line);border-radius:6px;padding:7px 10px;cursor:pointer}
+button:hover{border-color:#3d4a70}
+button:focus-visible,.pin:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+button[aria-pressed="true"]{background:#2a2412;border-color:var(--gold);color:var(--gold)}
+button.danger{border-color:#6a2a26;color:#ffb0a8}
+main{flex:1;display:grid;grid-template-columns:1fr 380px;min-height:0}
+#mapwrap{position:relative;min-height:0;overflow:hidden;border-right:1px solid var(--line)}
+svg#map{width:100%;height:100%;display:block;touch-action:none;cursor:grab;user-select:none}
+svg#map.panning{cursor:grabbing}
+svg#map.editing .pin,.handle{cursor:move}
+.zoom{position:absolute;right:12px;top:12px;display:flex;flex-direction:column;gap:6px}
+.zoom button{width:34px;height:34px;padding:0;font-size:16px}
+.hint{position:absolute;left:12px;bottom:10px;color:var(--muted);font-size:11px;background:rgba(8,11,20,.75);padding:4px 8px;border-radius:4px}
+.busy{position:absolute;left:12px;top:12px;color:var(--muted);font:500 11px var(--mono);background:rgba(8,11,20,.75);padding:4px 8px;border-radius:4px;display:none}
+aside{overflow-y:auto;background:var(--panel);padding:14px 16px 24px;display:flex;flex-direction:column;gap:16px;min-height:0}
+aside h2{font:400 13px/1.2 var(--display);letter-spacing:.12em;color:var(--gold);margin:0 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{padding:6px 9px;font-family:var(--mono)}
+.card{border:1px solid var(--line);border-radius:8px;padding:12px;background:#0b1020}
+.card h3{font:500 15px/1.3 var(--body);margin:0}
+.card .when{font:500 12px/1.4 var(--mono);color:var(--muted)}
+.card p{margin:6px 0 0}
+.card ul{margin:6px 0 0;padding-left:18px}
+.tag{display:inline-block;font:500 10px/1 var(--mono);text-transform:uppercase;letter-spacing:.08em;padding:4px 6px;border-radius:4px;border:1px solid var(--line);color:var(--muted);margin:6px 6px 0 0}
+.tag.proposed{color:var(--sulfur);border-color:#5a5222}
+.ev{border-top:1px solid var(--line);margin-top:10px;padding-top:8px}
+.ev .t{font-weight:600}
+.list{display:flex;flex-direction:column;gap:2px}
+.list button{display:flex;gap:10px;align-items:baseline;text-align:left;background:none;border:1px solid transparent;padding:6px 8px;line-height:1.35}
+.list button:hover,.list button.sel{background:#141b2e;border-color:var(--line)}
+.list .yr{font:500 11px/1.35 var(--mono);color:var(--muted);min-width:64px;font-variant-numeric:tabular-nums}
+.dot{width:9px;height:9px;border-radius:50%;flex:none;transform:translateY(1px)}
+.legend{display:grid;grid-template-columns:auto 1fr;gap:6px 10px;align-items:center;font-size:12px;color:var(--muted)}
+.toggles{display:flex;flex-wrap:wrap;gap:6px}
+label.f{display:block;font-size:11px;color:var(--muted);margin:8px 0 3px;text-transform:uppercase;letter-spacing:.06em}
+input,select,textarea{width:100%;font:13px/1.4 var(--body);color:var(--ink);background:#0a0e1a;border:1px solid var(--line);border-radius:5px;padding:6px 8px}
+textarea{min-height:90px;resize:vertical;font-family:var(--mono);font-size:12px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.seg{display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:6px;align-items:center;margin-top:6px}
+.btnrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.muted{color:var(--muted)}
+.toast{position:absolute;left:50%;top:12px;transform:translateX(-50%);background:#2a1414;border:1px solid #6a2a26;color:#ffd0ca;padding:8px 12px;border-radius:6px;font-size:12px;display:none;max-width:80%}
+.reach-label{font:italic 500 10px var(--body);fill:#f0d488;letter-spacing:.1em;paint-order:stroke;stroke:#0b0f1a;stroke-width:3px;pointer-events:none}
+.terr-label{font-family:var(--body);font-weight:600;fill:#f4f0e4;letter-spacing:.12em;text-transform:uppercase;paint-order:stroke;stroke:rgba(8,11,20,.85);stroke-linejoin:round;pointer-events:none}
+.court-label{font-family:var(--display);fill:#e4b8d6;letter-spacing:.14em;paint-order:stroke;stroke:rgba(20,6,18,.9);stroke-linejoin:round;pointer-events:none}
+.rzone-label{font:italic 10px var(--body);fill:#d79bc4;letter-spacing:.1em;paint-order:stroke;stroke:#14060f;stroke-width:3px;pointer-events:none}
+.pin-label{font-family:var(--body);fill:var(--ink);paint-order:stroke;stroke:var(--void);stroke-linejoin:round;pointer-events:none}
+.big-label{font-family:var(--display);letter-spacing:.3em;pointer-events:none}
+.front-label{font:italic 600 11px var(--body);pointer-events:none;paint-order:stroke;stroke:var(--void);stroke-width:3.5px}
+.pin{cursor:pointer}
+@media (max-width:860px){
+  main{grid-template-columns:1fr;grid-template-rows:60vh auto}
+  #mapwrap{border-right:none;border-bottom:1px solid var(--line)}
+  aside{overflow:visible}
+  body{height:auto;min-height:100%}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+/* Embedded in All the Heavens: no header, no editing. */
+header{display:none}
+</style>
+</head>
+<body>
+<header>
+  <h1>The Final Crusade War Map</h1>
+  <span class="sub">The Kingdom of the Crown and the Renowned, with the war's key systems</span>
+  <span class="spacer"></span>
+  <span id="status" class="status">Built-in copy</span>
+  <button id="editBtn" aria-pressed="false" hidden>Edit map</button>
+</header>
+<main>
+  <div id="mapwrap">
+    <svg id="map" role="img" aria-label="Map of the galaxy split between the Kingdom of the Crown and the Renowned">
+      <defs>
+        <radialGradient id="gcGlow" cx=".5" cy=".5" r=".5">
+          <stop offset="0" stop-color="#fff4d0" stop-opacity=".95"/>
+          <stop offset=".25" stop-color="#ffd88a" stop-opacity=".45"/>
+          <stop offset="1" stop-color="#ffb86a" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="diskGlow" cx=".5" cy=".5" r=".5">
+          <stop offset="0" stop-color="#2a3355" stop-opacity=".9"/>
+          <stop offset="1" stop-color="#0b0f1a" stop-opacity=".2"/>
+        </radialGradient>
+      </defs>
+      <g id="g-stars"></g>
+      <circle id="disk" fill="url(#diskGlow)"/>
+      <image id="img-terr" preserveAspectRatio="none" style="image-rendering:auto"/>
+      <image id="img-front" preserveAspectRatio="none"/>
+      <g id="g-overlay"></g>
+      <g id="g-labels"></g>
+      <g id="g-routes"></g>
+      <g id="g-pins"></g>
+      <g id="g-handles"></g>
+    </svg>
+    <div class="zoom">
+      <button id="zin" aria-label="Zoom in">+</button>
+      <button id="zout" aria-label="Zoom out">−</button>
+      <button id="zreset" aria-label="Reset view">⟲</button>
+    </div>
+    <div class="busy" id="busy">Drawing territories…</div>
+    <div class="hint" id="hint">Drag to pan · scroll to zoom · select a system or territory</div>
+    <div class="toast" id="toast" role="status"></div>
+  </div>
+  <aside id="panel">
+    <section>
+      <h2>Era</h2>
+      <div class="chips" id="eraChips"></div>
+      <div id="eraCard"></div>
+    </section>
+    <section>
+      <h2>Selected</h2>
+      <div id="detail"></div>
+    </section>
+    <section>
+      <h2>Systems</h2>
+      <div class="list" id="list"></div>
+      <div class="btnrow" id="addRow" hidden><button id="addBtn">Add a system at the map center</button></div>
+    </section>
+    <section>
+      <h2>Layers and key</h2>
+      <div class="toggles" id="toggles"></div>
+      <div class="legend" style="margin-top:12px">
+        <svg width="14" height="14" viewBox="-7 -7 14 14"><path d="M0-5L5 0 0 5-5 0Z" fill="#d9b45a"/></svg><span>Kingdom capital or stronghold</span>
+        <svg width="14" height="14" viewBox="-7 -7 14 14"><circle r="4.5" fill="#e2574c"/></svg><span>Battle or legend</span>
+        <svg width="14" height="14" viewBox="-7 -7 14 14"><path d="M0-5.5L4.8 2.8-4.8 2.8Z" fill="#d8c34a"/></svg><span>Nephilim site</span>
+        <svg width="14" height="14" viewBox="-7 -7 14 14"><circle r="4.5" fill="none" stroke="#9fb7d9" stroke-width="1.6" stroke-dasharray="2 2"/></svg><span>Mobile asset</span>
+        <svg width="14" height="14" viewBox="-7 -7 14 14"><rect x="-4.2" y="-4.2" width="8.4" height="8.4" fill="#e8913a"/></svg><span>Forge, foundry, yard or arsenal</span>
+        <svg width="14" height="14" viewBox="0 0 14 14"><line x1="0" y1="7" x2="14" y2="7" stroke="#f0d488" stroke-width="2" stroke-dasharray="2 2"/></svg><span>Reach boundary</span>
+        <svg width="14" height="14" viewBox="0 0 14 14"><line x1="0" y1="7" x2="14" y2="7" stroke="#ff8a7a" stroke-width="2.5"/></svg><span>The frontier with the Renowned</span>
+        <svg width="14" height="14" viewBox="0 0 14 14"><path d="M0 14L14 0M-4 10L10-4M4 18L18 4" stroke="#e2574c" stroke-width="2"/></svg><span>Lost or contested in the chosen era</span>
+        <svg width="14" height="14" viewBox="0 0 14 14"><path d="M0 14L14 0M-4 10L10-4M4 18L18 4" stroke="#d9b45a" stroke-width="2"/></svg><span>Taken by the Kingdom in the chosen era</span>
+      </div>
+      <p class="muted" style="font-size:12px;margin:10px 0 0">The frontier, Earth, Astrea Vulcanus and the galactic center follow your sketch. Positions tagged "proposed" are first guesses. Fronts are approximate.</p>
+    </section>
+  </aside>
+</main>
+<script>
+const DEFAULT = {"territories": [{"id": "reichlands", "name": "The Reichlands", "color": "#c9a24a", "rank": 1, "lang": "German common; English utility; Latin theological", "blurb": "The largest territory in space and population. Holds Earth and Astrea Vulcanus, most of the Core, parts of the Outer Core and a handful of Middling systems.", "side": "kingdom", "seeds": [[-0.585, -0.338, 1], [-0.45, -0.3, 1], [-0.75, -0.55, 1], [-0.88, -0.22, 1], [-0.56, -0.62, 1], [-0.36, -0.86, 0.7]]}, {"id": "motherlands", "name": "The Motherlands", "color": "#b5654a", "rank": 2, "lang": "Russian common (Latin alphabet); English utility; Latin theological", "blurb": "Second in size and population, with some of the largest planets in the Kingdom. Significant control of the Outer Core and spotted control in the Core.", "side": "kingdom", "seeds": [[-0.837, -0.124, 1], [-0.62, 0.06, 1], [-0.92, 0.18, 1], [-0.7, -0.2, 0.45]]}, {"id": "cordial", "name": "County Cordial", "color": "#e6d48a", "rank": 11, "lang": "English common; German utility; Latin theological", "blurb": "A small Core territory, barely larger than a single sector.", "side": "kingdom", "seeds": [[-0.5, -0.47, 0.42]]}, {"id": "nordia", "name": "Nordia", "color": "#6f9fb8", "rank": 3, "lang": "Russian and German common; English utility; Latin theological", "blurb": "Holds the most extreme planets in the Kingdom, which breed robust people. Spans the Outer Core and the Middling.", "side": "kingdom", "seeds": [[-0.26, -0.4, 1], [-0.12, -0.28, 1], [-0.17, -0.12, 0.9]]}, {"id": "superterrainia", "name": "Superterrainia", "color": "#8fae6b", "rank": 4, "lang": "Latin common and theological; English utility", "blurb": "The Kingdom’s cultural center. Holds planets in all five Reaches, grouped in the Outer Core and Middling, mostly moderate climates.", "side": "kingdom", "seeds": [[-0.15, -0.635, 1], [-0.08, -0.78, 1], [-0.04, -0.52, 0.9], [-0.24, -0.47, 0.8], [-0.74, -0.42, 0.38], [0.36, -0.46, 0.42], [0.8, -0.3, 0.45], [-0.6, 0.52, 0.4]]}, {"id": "grape", "name": "The Grape Cluster", "color": "#dfe0f0", "rank": 16, "lang": "French common; English utility; Latin theological", "blurb": "One cluster of systems in a cloud of white stars on the Middling–Outer Core border, surrounded entirely by Superterrainia. Desirable but thinly peopled: every world is a Spoke or Nub.", "side": "kingdom", "seeds": [[-0.17, -0.62, 0.42]]}, {"id": "eagle", "name": "The Eagle Sector", "color": "#d0884a", "rank": 5, "lang": "English common; German utility; Latin theological", "blurb": "A small, dense footprint in the Middling. Known for weapons and ammunition production.", "side": "kingdom", "seeds": [[-0.325, -0.017, 0.8]]}, {"id": "espania", "name": "Great Espania", "color": "#c46f86", "rank": 6, "lang": "Latin common and theological; English utility", "blurb": "Holds space in the Middling and a few systems in the Spokelands.", "side": "kingdom", "seeds": [[-0.456, 0.312, 1], [-0.48, 0.33, 0.9], [-0.5, 0.5, 0.55]]}, {"id": "victoria", "name": "The Victoria Sector", "color": "#8f97e0", "rank": 10, "lang": "English common; German utility; Latin theological", "blurb": "Controls space in the Spokelands with a small holding in the Middling.", "side": "kingdom", "seeds": [[-0.13, 0.2, 0.9], [-0.24, 0.27, 0.8], [-0.38, 0.12, 0.55]]}, {"id": "galilee", "name": "New Galilee", "color": "#5aa6a6", "rank": 13, "lang": "Arabic common (Latin script); English utility; Latin theological", "blurb": "Only a few systems in the Middling and Spokelands.", "side": "kingdom", "seeds": [[-0.4, 0.4, 0.45], [-0.34, 0.52, 0.4]]}, {"id": "rajin", "name": "Rajin", "color": "#d98a7a", "rank": 7, "lang": "Japanese common (Latin script); English utility; Latin theological", "blurb": "Significant territory in the Spokelands, less dense than New Asia.", "side": "kingdom", "seeds": [[0.305, -0.676, 1], [0.3, -0.62, 1], [0.06, -0.44, 0.9], [0.45, -0.8, 0.9]]}, {"id": "newasia", "name": "New Asia", "color": "#e0a7c4", "rank": 8, "lang": "Japanese common (Latin script); English utility; Latin theological", "blurb": "Moderate territory in the Spokelands.", "side": "kingdom", "seeds": [[-0.28, 0.58, 0.9], [-0.16, 0.44, 0.8]]}, {"id": "novasterras", "name": "Novas Terras", "color": "#5fb59a", "rank": 9, "lang": "Latin common and theological; English utility", "blurb": "Territory in the Spokelands.", "side": "kingdom", "seeds": [[-0.78, 0.56, 1], [-0.68, 0.66, 0.9]]}, {"id": "bebawi", "name": "The Bebawi Territories", "color": "#c9a27a", "rank": 14, "lang": "Arabic and English common; Latin theological", "blurb": "Space in the Stretch and a few systems in the Spokelands.", "side": "kingdom", "seeds": [[-0.55, 0.8, 1], [-0.42, 0.8, 0.9], [-0.593, 0.62, 0.45]]}, {"id": "indistan", "name": "Indistan", "color": "#b9905e", "rank": 15, "lang": "Arabic and English common; Latin theological", "blurb": "Systems across the Stretch.", "side": "kingdom", "seeds": [[-0.156, 0.687, 1], [-0.1, 0.5, 1], [0.05, 0.3, 0.9]]}, {"id": "frontier", "name": "The Frontier Lands", "color": "#9a9f72", "rank": 12, "lang": "English common; German utility; Latin theological", "blurb": "Sweeping control of the Stretch, mostly thinly settled colony worlds. Not known for desirable systems.", "side": "kingdom", "seeds": [[0.52, -0.55, 1], [0.76, -0.42, 1], [0.3, -0.3, 1], [0.02, -0.06, 0.9], [0.62, -0.7, 0.9]]}, {"id": "og", "name": "Court of the Og", "color": "#7a3a6a", "rank": 1, "lang": "Presence and Terror", "blurb": "The Og always leads the Armorbearers. His Court holds Bashan and the crowded core worlds around it.", "side": "renowned", "seeds": [[0.62, 0.45, 1.1]]}, {"id": "court-goliath", "name": "Court of the Goliath", "color": "#8a4a2a", "rank": 2, "lang": "Movement and Physicality", "blurb": "Goliaths are the proudest of the Armorbearers and the most eager for single combat.", "side": "renowned", "seeds": [[0.45, 0.05, 1], [0.75, 0.0, 1]]}, {"id": "anak", "name": "Court of the Anak", "color": "#4f6a3a", "rank": 3, "lang": "Flesh and Corruption", "blurb": "Anaks stand closest to the Bio-smiths and care most for lineage.", "side": "renowned", "seeds": [[0.88, 0.3, 1], [0.8, 0.55, 0.9]]}, {"id": "ahiman", "name": "Court of the Ahiman", "color": "#3e4f86", "rank": 4, "lang": "Illusions and Conjuration", "blurb": "Ahimans are the most deceitful, even among their own.", "side": "renowned", "seeds": [[0.55, 0.8, 1], [0.3, 0.85, 0.9]]}, {"id": "ishbi", "name": "Court of the Ishbi-benob", "color": "#4a6f7a", "rank": 5, "lang": "Gravity", "blurb": "Ishbi-benobs are almost always the most strategic and calm thinkers among the Armorbearers.", "side": "renowned", "seeds": [[0.15, 0.62, 1], [0.05, 0.8, 0.9]]}, {"id": "lahmi", "name": "Court of the Lahmi", "color": "#8a2f35", "rank": 6, "lang": "Direct Offense", "blurb": "Lahmis are the most hotheaded and the most interested in destruction.", "side": "renowned", "seeds": [[0.28, 0.3, 1], [0.2, 0.12, 0.9]]}], "pins": [{"id": "earth", "name": "Earth", "sub": "Ausrameistis", "cat": "capital", "eras": ["I", "II", "III", "IV", "V", "VI", "VII", "VIII"], "year": 0, "placed": "doc", "note": "Placed from your sketch.", "events": [{"when": "", "title": "Humanity’s capital", "text": "Ausrameistis, the largest and most beautiful city on Earth, is the capital in name and ceremony. The empty throne stands in its Great Hall."}], "x": -0.585, "y": -0.338}, {"id": "astrea", "name": "Astrea Vulcanus", "sub": "The Unassailable System", "cat": "capital", "eras": ["I", "II", "III", "IV", "V", "VI", "VII", "VIII"], "year": 6798, "placed": "doc", "note": "Placed from your sketch.", "events": [{"when": "", "title": "Star forge and seat of government", "text": "The largest structure ever built, a forge wrapped around a Wolf-Rayet star. The High Council sits in its Inner Galleries, five Bastions guard it, and the Eye of God is its weapon."}, {"when": "6798", "title": "Assault on Astrea Vulcanus", "text": "Five Abaddons and their Armorbearers strike the Kingdom’s heart. White Raven, Devil May Cry and Headstone Engine pin them, and the Eye of God destroys all five."}], "x": -0.403, "y": -0.296}, {"id": "goliath", "name": "The Goliath System", "sub": "Mons Mortis, Goliath Secundus", "cat": "industry", "eras": ["I", "II", "III", "IV", "V", "VI", "VII"], "year": 1, "placed": "proposed", "note": "Position proposed.", "events": [{"when": "", "title": "The Goliath Complex", "text": "The Diaconate’s armory and surgery, built into Mons Mortis and run by the Warsmith."}], "x": -0.66, "y": -0.52}, {"id": "adagio", "name": "Wreck of the Starship Adagio", "sub": "Unnamed system, deep space", "cat": "battle", "eras": ["I"], "year": 4126, "placed": "proposed", "note": "Position proposed.", "events": [{"when": "c. 4126–4251", "title": "The Starship Adagio incident", "text": "Clara drives Adagio into a planetoid and kills nearly 60 million people. Frederic Lauften ends her in 4251."}], "x": -0.569, "y": -0.041}, {"id": "contact", "name": "First Contact", "sub": "Beyond the Stretch", "cat": "battle", "eras": ["II"], "year": 5702, "placed": "proposed", "note": "Position proposed.", "events": [{"when": "5702", "title": "First Nephilim contact", "text": "The Long Search finds the Nephilim, and they refuse the Word with hatred."}], "x": 0.4, "y": 0.1}, {"id": "andronicus", "name": "Andronicus Corridor", "sub": "The Stretch", "cat": "battle", "eras": ["II", "V"], "year": 5716, "placed": "reach", "note": "The Reach is from the doc; the exact position is proposed.", "events": [{"when": "c. 5716–5718", "title": "The Last Stand of Dead Ahead", "text": "Radiance-class Dead Ahead covers a refugee evacuation and dies in a DSE as the last transports jump: “Hold the course; we are already home.”"}, {"when": "c. 9600", "title": "The Return to Dead Ahead", "text": "The Kingdom retakes the corridor and spells the funeral line out in plates outside the DSE graveyard. The high point of the Pendulum."}], "x": 0.3, "y": -0.4, "route": [[0.48, -0.27], [0.3, -0.4], [0.12, -0.5]]}, {"id": "fraiser", "name": "Fraiser’s Watch", "sub": "Fraiser Station, the Spokelands", "cat": "battle", "eras": ["II"], "year": 5718, "placed": "reach", "note": "The Reach is from the doc; the exact position is proposed.", "events": [{"when": "c. 5718–5722", "title": "The Last Light of Fraiser Station", "text": "A denial outpost drags a Nephilim strike out of Paraspace with an inverted interdiction. The DSE destroys station and attackers alike."}], "x": -0.2, "y": 0.05}, {"id": "kingsman", "name": "Kingsman Bay", "sub": "The Spokelands, Upriver", "cat": "battle", "eras": ["III"], "year": 5750, "placed": "reach", "note": "The Reach is from the doc; the exact position is proposed.", "events": [{"when": "c. 5750", "title": "The Patient Zero catastrophe", "text": "Plague strikes kill Lead Chariot’s full crew before her automation refit. She is recovered, purged, re-crewed and renamed Patient Zero."}], "x": -0.4, "y": 0.3}, {"id": "kronos", "name": "Kronos Anchorage", "sub": "Forward yard, the Eagle Sector", "cat": "industry", "eras": ["II", "III", "IV", "V", "VI", "VII"], "year": 5760, "placed": "proposed", "note": "Position proposed.", "events": [{"when": "Eras II–III", "title": "The great forward yard", "text": "Re-plates the fleets covering the retreat from the outer planets."}, {"when": "Era III", "title": "Fall of the Kronos Anchorage", "text": "After it falls, Devil May Cry dismantles three enemy carriers in a one-ship counteroffensive."}, {"when": "c. 6800–7400", "title": "Rebuilt", "text": "Rebuilt as a Citadel in the Piston Campaign."}], "x": -0.32, "y": -0.02}, {"id": "approaches", "name": "The Core Approaches", "sub": "The Middling–Outer Core line", "cat": "battle", "eras": ["III", "IV"], "year": 6700, "placed": "reach", "note": "The Reach is from the doc; the exact position is proposed.", "events": [{"when": "c. 6700", "title": "The Stand at the Core Approaches", "text": "With the Kingdom fully mobilized, the front finally holds on the line between the Middling and the Outer Core."}], "x": -0.335, "y": -0.205}, {"id": "nursery", "name": "The First Nursery World", "sub": "Nephilim-held space", "cat": "nephilim", "eras": ["IV"], "year": 8600, "placed": "proposed", "note": "Position proposed.", "events": [{"when": "c. 8600", "title": "The First Nursery Falls", "text": "The Kingdom’s first successful assault on a nursery world proves nurseries are the Nephilim’s weak point."}], "x": 0.3, "y": 0.25}, {"id": "pair", "name": "The Devouring Pair", "sub": "Nephilim staging system", "cat": "battle", "eras": ["V"], "year": 9354, "placed": "proposed", "note": "A red giant bleeding into a white companion above a glass world. Position proposed.", "events": [{"when": "9354", "title": "The Bones", "text": "The Bones fight alongside Credence Strike Fleet 7.8 and deal the Nephilim a blow they never recover from."}], "x": -0.013, "y": -0.232}, {"id": "granq", "name": "Granq System", "sub": "", "cat": "battle", "eras": ["V"], "year": 10000, "placed": "proposed", "note": "Position proposed.", "events": [{"when": "c. 10000–10017", "title": "The Silent Choir of Hannah’s Cry", "text": "A Woe weapon takes the crew’s voices. They fight a full campaign in silence, by lights and hand signals."}], "x": 0.35, "y": -0.7}, {"id": "grenwald", "name": "Grenwald", "sub": "Agrarian world", "cat": "battle", "eras": ["V"], "year": 10100, "placed": "proposed", "note": "Position proposed.", "events": [{"when": "c. 10100–10200", "title": "Attack of the Dead Men", "text": "A rot pathogen decays the defenders’ bodies while their minds stay clear. They hold the siege lines until relief arrives."}], "x": -0.42, "y": 0.2}, {"id": "mizra", "name": "Mizra System", "sub": "", "cat": "battle", "eras": ["V"], "year": 10350, "placed": "proposed", "note": "Position proposed.", "events": [{"when": "c. 10350–10370", "title": "The Pyre of Souls", "text": "Deacons storm a Nephilim biomass refinery built around a former Kingdom station, free the prisoners and burn the core."}], "x": -0.18, "y": 0.5}, {"id": "redoculus", "name": "Red Oculus System", "sub": "Remote listening station", "cat": "capital", "eras": ["V", "VI"], "year": 10600, "placed": "proposed", "note": "Position proposed.", "events": [{"when": "c. 10600–10700", "title": "Gulls of the Red Oculus", "text": "The station, its Gull pickets and a Duet Choir decode Nephilim transmissions and DSE flashes, the work that leads to Bashan."}], "x": 0.62, "y": -0.72}, {"id": "wheel", "name": "The Wheel System", "sub": "", "cat": "battle", "eras": ["VI"], "year": 11129, "placed": "proposed", "note": "Position proposed.", "events": [{"when": "c. 11129", "title": "The Nine Day Siege of The Wheel", "text": "A captured Citadel, turned Nephilim anchorage, is retaken after nine days and becomes a forward bastion for Starblight."}], "x": 0.55, "y": -0.32}, {"id": "forked", "name": "Forked Harbor System", "sub": "Triton 4b", "cat": "battle", "eras": ["VI"], "year": 11452, "placed": "proposed", "note": "Position proposed.", "events": [{"when": "c. 11452", "title": "The Drowned Fleet", "text": "Hullmilk drags an ambush fleet into Triton 4b. The survivors dive through the gas giant and come out the far side, stained for good."}], "x": 0.55, "y": 0.05}, {"id": "bashan", "name": "Bashan", "sub": "The Nephilim throneworld", "cat": "nephilim", "eras": ["VI", "VII"], "year": 10987, "placed": "proposed", "note": "Position proposed.", "events": [{"when": "10987", "title": "Bashan found", "text": "The Red Oculus work locates the throneworld, and the war turns to encirclement."}, {"when": "to 11998", "title": "Operation Choking Serpent", "text": "Every Nephilim ship in the system, every Abaddon included, is destroyed."}, {"when": "Choking Serpent", "title": "The Angels of the Third Burn", "text": "Three cruisers mis-compute a jump and arrive exactly where the line needs them."}, {"when": "Late Choking Serpent", "title": "The Last Sortie of the Bones", "text": "The Bones destroy the cult leaders’ escape shuttle, the last offworld escape attempt."}, {"when": "Rip and Tear", "title": "The Black Glass March", "text": "Infantry cross fields of black glass to take a vital ridge behind a preaching chaplain."}, {"when": "Rip and Tear", "title": "The Sermon on the Spine", "text": "A minister preaches from the captured Bone Spire, and all present hear him."}], "x": 0.68, "y": 0.52}, {"id": "cogitatio", "name": "The Cogitatio", "sub": "Mobile research capital", "cat": "mobile", "eras": ["II", "III", "IV", "V", "VI", "VII"], "year": 2, "placed": "proposed", "note": "Mobile: shown at a representative point.", "events": [{"when": "", "title": "Roaming R&D capital", "text": "A 100-mile research ship that never lingers, roaming the Core and Middling Reaches."}], "x": -0.55, "y": 0.1}, {"id": "uplink", "name": "The Bellum Uplink", "sub": "Position secret", "cat": "mobile", "eras": ["II", "III", "IV", "V", "VI", "VII"], "year": 3, "placed": "proposed", "note": "Mobile and secret: shown at a representative point.", "events": [{"when": "", "title": "The Kingdom’s strategic intellect", "text": "Fourteen Choir Lofts in perpetual random transit through the Core and Middling. Only the Warmind knows where it is."}], "x": -0.48, "y": -0.12}, {"id": "oven", "name": "The Oven", "sub": "First large-scale foundry, Sol system", "cat": "industry", "eras": ["I", "II", "III", "IV", "V", "VI", "VII"], "year": 3950, "placed": "proposed", "note": "Position proposed.", "events": [{"when": "c. 3950", "title": "The first large-scale foundry", "text": "Large-scale automated foundry technology is invented here, and the Oven is the first to forge with a Cascade Engine’s own output. It fed on Mercury until Mercury was gone."}, {"when": "", "title": "Engine works and artificers", "text": "One of three places built to make Cascade Engines. It trains master artificers and builds the foundry seeds the Blacksmith Campaign rebuilt industry from."}], "x": -0.585, "y": -0.385}, {"id": "castor", "name": "Castor and Pollux", "sub": "Twin star forge, the Motherlands", "cat": "industry", "eras": ["I", "II", "III", "IV", "V", "VI", "VII"], "year": 4400, "placed": "proposed", "note": "Position proposed.", "events": [{"when": "", "title": "The spare heart", "text": "Twin forges around a pair of blue giants, each able to draw on the other’s star. Radiances and Cathedrals in bulk, and a Michael in about three weeks."}, {"when": "c. 6800–7400", "title": "Ringed with Bastions", "text": "After the Assault on Astrea, the Piston Campaign rings the system with three Bastions."}], "x": -0.84, "y": -0.1}, {"id": "wayland", "name": "Wayland", "sub": "Star forge, the Victoria Sector", "cat": "industry", "eras": ["I", "II", "III", "IV", "V", "VI", "VII"], "year": 5790, "placed": "proposed", "note": "Position proposed.", "events": [{"when": "c. 5790", "title": "Wayland falls", "text": "Lost as the front collapses through the Spokelands. The Nephilim gut its decks into a bio-refinery."}, {"when": "Era V", "title": "The Pendulum", "text": "It changes hands several times, each side wrecking what the other rebuilt."}, {"when": "c. 11700", "title": "Relit", "text": "Retaken in Starblight and relit as the Blacksmith Campaign opens. It builds a Michael in about six weeks."}], "x": -0.25, "y": 0.16}, {"id": "telchines", "name": "The Telchines", "sub": "Nine small star forges, the Motherlands", "cat": "industry", "eras": ["I", "II", "III", "IV", "V", "VI", "VII"], "year": 6700, "placed": "proposed", "note": "Position proposed.", "events": [{"when": "", "title": "The small forges", "text": "Nine automated forges around hot stars of a few thousand Suns: Cathedrals, Steeples, Heralds, Wardens and Choirs."}, {"when": "c. 6700", "title": "One forge burned", "text": "A raid takes one forge during the Stand at the Core Approaches. The Kingdom turns its Star-Lift on its own decks rather than leave a bio-refinery behind the line. Eight still burn."}], "x": -0.76, "y": 0.12}, {"id": "dante", "name": "Dante Prime", "sub": "Geothermal foundry-yard, Nordia", "cat": "industry", "eras": ["III", "IV", "V", "VI", "VII"], "year": 5770, "placed": "proposed", "note": "Position proposed.", "events": [{"when": "c. 5770", "title": "Dante Prime is built", "text": "With every Cascade Engine needed elsewhere, the Kingdom strips a continent of crust, covers the scar with a glass funnel and taps the firestorm inside. Lit in about sixty Annums."}, {"when": "", "title": "Hull stock and support hulls", "text": "Frames, plate and girders for the yards, and Bread, Stretcher and Lamplighter hulls by the billion."}], "x": -0.3, "y": -0.36}, {"id": "vesta", "name": "Vesta", "sub": "Main engine yard, Nordia", "cat": "industry", "eras": ["I", "II", "III", "IV", "V", "VI", "VII"], "year": 10, "placed": "proposed", "note": "Position proposed.", "events": [{"when": "", "title": "The main engine yard", "text": "Builds most of the fleet’s Cascade Engines, pillar tips and cages beside a magnetar. One of only three engine works in the Kingdom, and never assaulted."}], "x": -0.32, "y": -0.4}, {"id": "varda", "name": "Varda", "sub": "Capital tile works, Superterrainia", "cat": "industry", "eras": ["I", "II", "III", "IV", "V", "VI", "VII"], "year": 6200, "placed": "proposed", "note": "Position proposed.", "events": [{"when": "c. 6200", "title": "Tensing", "text": "Developed here after the Glass Rain and rolled out to the whole fleet."}, {"when": "", "title": "Capital tiles", "text": "Every capital ship re-plates with Varda’s tiles. After Astrea, the industrial target the Nephilim want most."}], "x": -0.32, "y": -0.66}, {"id": "nehemiah", "name": "Nehemiah Station", "sub": "Escort tile works, Great Espania", "cat": "industry", "eras": ["I", "II", "III", "IV", "V", "VI", "VII"], "year": 11, "placed": "proposed", "note": "Position proposed.", "events": [{"when": "", "title": "Escort tiles", "text": "The highest-volume works in the Kingdom, plating the escort fleet beside the Navalia yards."}], "x": -0.55, "y": 0.25}, {"id": "navalia", "name": "Navalia", "sub": "Escort shipyard, Great Espania", "cat": "industry", "eras": ["I", "II", "III", "IV", "V", "VI", "VII"], "year": 12, "placed": "proposed", "note": "Position proposed.", "events": [{"when": "", "title": "Escort shipyard", "text": "Crusaders, Steeples and Seraphs in bulk on automated lines."}], "x": -0.55, "y": 0.32}, {"id": "lorica", "name": "Lorica", "sub": "Forward tile works, Novas Terras", "cat": "industry", "eras": ["IV", "V", "VI", "VII"], "year": 7300, "placed": "proposed", "note": "Position proposed.", "events": [{"when": "Late Piston Campaign", "title": "Forward tile works", "text": "Built at the same time as Kurogane, so re-plating at the front no longer waits on tiles from the Core."}], "x": -0.72, "y": 0.59}, {"id": "kurogane", "name": "Kurogane", "sub": "Forward yard, Rajin", "cat": "industry", "eras": ["IV", "V", "VI", "VII"], "year": 7301, "placed": "proposed", "note": "Position proposed.", "events": [{"when": "Late Piston Campaign", "title": "Kurogane is built", "text": "Brings re-plating forward again after the Kronos Anchorage falls."}, {"when": "Era V", "title": "Never taken", "text": "Besieged often in the Pendulum but never taken. The Pendulum fleets turn around here."}], "x": 0.2, "y": -0.6}, {"id": "bronts", "name": "Bronts", "sub": "Heavy munitions world, the Eagle Sector", "cat": "industry", "eras": ["I", "II", "III", "IV", "V", "VI", "VII"], "year": 5800, "placed": "proposed", "note": "Position proposed.", "events": [{"when": "Era III", "title": "The coughing world", "text": "The Nephilim seed it with the Soot. Its workers keep the sealed foundries running through the plague."}, {"when": "", "title": "Heavy rounds", "text": "Main-battery, turret and spinal rounds, Nails and Golgotha bodies."}], "x": -0.37, "y": 0.03}, {"id": "steropes", "name": "Steropes", "sub": "Fighter munitions world, the Eagle Sector", "cat": "industry", "eras": ["I", "II", "III", "IV", "V", "VI", "VII"], "year": 13, "placed": "proposed", "note": "Position proposed.", "events": [{"when": "", "title": "Fighter munitions", "text": "Fighter munitions and bomber ordnance."}], "x": -0.33, "y": -0.09}, {"id": "arges", "name": "Arges", "sub": "Defensive munitions world, the Eagle Sector", "cat": "industry", "eras": ["I", "II", "III", "IV", "V", "VI", "VII"], "year": 14, "placed": "proposed", "note": "Position proposed.", "events": [{"when": "", "title": "Point defense", "text": "Point-defense rounds and PIP flares."}], "x": -0.27, "y": 0.0}, {"id": "uhrwerk", "name": "Uhrwerk", "sub": "Precision works, the Reichlands", "cat": "industry", "eras": ["I", "II", "III", "IV", "V", "VI", "VII"], "year": 15, "placed": "proposed", "note": "Position proposed.", "events": [{"when": "", "title": "Waiver Rings and Walls", "text": "The BS-7 Waiver Ring for every Golgotha and the Walls for every Jericho. It caps how many relativistic shots the Kingdom can fire."}], "x": -0.69, "y": -0.29}, {"id": "cage", "name": "The Cage", "sub": "Jericho works, the Reichlands rim", "cat": "industry", "eras": ["I", "II", "III", "IV", "V", "VI", "VII"], "year": 16, "placed": "proposed", "note": "Position proposed.", "events": [{"when": "", "title": "Jericho works", "text": "Jericho singularities made away from any ship and caged, alone in an empty system in case a cage fails."}], "x": -0.54, "y": -0.62}]};
+const GEO = {"frontier": [[0.9547, -0.2977], [0.8741, -0.2726], [0.8607, -0.2557], [0.861, -0.2413], [0.859, -0.2265], [0.8599, -0.2122], [0.8624, -0.1983], [0.8644, -0.1842], [0.8641, -0.1698], [0.86, -0.155], [0.8521, -0.142], [0.841, -0.1322], [0.8265, -0.1251], [0.8105, -0.1221], [0.7949, -0.1235], [0.7799, -0.1269], [0.765, -0.1304], [0.7501, -0.1343], [0.7355, -0.1387], [0.7214, -0.1433], [0.7081, -0.1484], [0.695, -0.1546], [0.6829, -0.162], [0.6715, -0.1699], [0.6601, -0.1778], [0.6487, -0.1858], [0.638, -0.1943], [0.6273, -0.2029], [0.6159, -0.2108], [0.6045, -0.2188], [0.5925, -0.2266], [0.5806, -0.2344], [0.5686, -0.2423], [0.5564, -0.2496], [0.5434, -0.2558], [0.5296, -0.2594], [0.5141, -0.258], [0.4968, -0.2523], [0.4788, -0.2426], [0.4608, -0.2296], [0.4427, -0.2166], [0.4254, -0.2075], [0.41, -0.2027], [0.3962, -0.203], [0.3834, -0.2082], [0.3721, -0.2167], [0.3616, -0.2258], [0.3511, -0.2348], [0.3404, -0.2434], [0.3297, -0.252], [0.3189, -0.26], [0.3081, -0.2681], [0.2963, -0.275], [0.2836, -0.2802], [0.2696, -0.2834], [0.2547, -0.2854], [0.2391, -0.2867], [0.2236, -0.2886], [0.2083, -0.291], [0.1933, -0.2944], [0.1785, -0.2984], [0.1637, -0.3023], [0.1489, -0.3062], [0.1341, -0.3102], [0.1186, -0.3121], [0.1034, -0.3097], [0.0885, -0.303], [0.0738, -0.292], [0.0591, -0.2777], [0.0449, -0.2616], [0.0297, -0.2457], [0.0145, -0.2299], [-0.0001, -0.2142], [-0.0094, -0.1999], [-0.0143, -0.186], [-0.0143, -0.1725], [-0.0103, -0.1598], [-0.0046, -0.1474], [0.0004, -0.1344], [0.0075, -0.1247], [0.0284, -0.1162], [0.0435, -0.1166], [0.0606, -0.1199], [0.0775, -0.1226], [0.0941, -0.1243], [0.1105, -0.1254], [0.1271, -0.1271], [0.1434, -0.1278], [0.1595, -0.128], [0.1738, -0.1259], [0.1863, -0.1215], [0.1962, -0.1137], [0.2031, -0.1035], [0.2077, -0.0909], [0.2104, -0.0775], [0.2107, -0.0631], [0.2076, -0.0481], [0.2027, -0.0328], [0.1967, -0.0172], [0.1908, -0.0017], [0.1848, 0.0139], [0.1811, 0.029], [0.1774, 0.0441], [0.1719, 0.0596], [0.1633, 0.0752], [0.1521, 0.0902], [0.1372, 0.1051], [0.1202, 0.1184], [0.1015, 0.1301], [0.0827, 0.1404], [0.0636, 0.1502], [0.0446, 0.1596], [0.0255, 0.169], [0.0065, 0.1783], [-0.0123, 0.1872], [-0.0307, 0.1945], [-0.0486, 0.2003], [-0.0658, 0.204], [-0.0827, 0.2067], [-0.0987, 0.2117], [-0.1106, 0.2187], [-0.1201, 0.2388], [-0.1186, 0.2524], [-0.1141, 0.2655], [-0.1135, 0.2789], [-0.1183, 0.2923], [-0.128, 0.3061], [-0.14, 0.3204], [-0.1526, 0.3348], [-0.1614, 0.349], [-0.1642, 0.363], [-0.1613, 0.3759], [-0.1547, 0.3871], [-0.1455, 0.3969], [-0.135, 0.406], [-0.1244, 0.4151], [-0.1139, 0.4241], [-0.1036, 0.4337], [-0.0932, 0.4433], [-0.0829, 0.4529], [-0.0725, 0.4625], [-0.0622, 0.4721], [-0.0518, 0.4816], [-0.0429, 0.4925], [-0.0359, 0.5041], [-0.0313, 0.5167], [-0.0275, 0.5299], [-0.0242, 0.5432], [-0.0202, 0.5559], [-0.0156, 0.5685], [-0.0104, 0.581], [-0.0064, 0.5937], [-0.0037, 0.6072], [-0.0061, 0.6215], [-0.013, 0.6349], [-0.0235, 0.6479], [-0.0378, 0.6593], [-0.0554, 0.6674], [-0.0724, 0.672], [-0.0889, 0.6752], [-0.1053, 0.6763], [-0.1214, 0.6799], [-0.1348, 0.6867], [-0.1472, 0.6972], [-0.1598, 0.7083], [-0.1721, 0.7183], [-0.1842, 0.7244], [-0.1991, 0.7277], [-0.2155, 0.7289], [-0.2321, 0.732], [-0.2492, 0.7372], [-0.2667, 0.7434], [-0.2841, 0.7496], [-0.3015, 0.7552], [-0.3192, 0.7605], [-0.3353, 0.7674], [-0.3483, 0.7766], [-0.3586, 0.7886], [-0.3623, 0.8004], [-0.3492, 0.8114], [-0.3506, 0.8261], [-0.3633, 0.8357], [-0.3762, 0.8477], [-0.3783, 0.8597], [-0.3671, 0.8547], [-0.3694, 0.8349], [-0.4046, 0.9145]], "angS": 342.67901158586216, "angE": 113.86905538972125};
+const ERAS = [
+ {id:'I',name:'Paraspace, Unification, and the Kingdom',when:'3318–5702',text:'Paraspace opens the galaxy, the Great Unification Wars end in the Kingdom, and the Long Search goes looking for the people who have not heard.',ops:['Great Unification Wars (4540–5647)','The Long Search (c. 5670–5702)']},
+ {id:'II',name:'First Contact & The Stretch Burns',when:'5702–c. 5720',text:'The Nephilim refuse the Word, strike in 5714, and blitz through the Stretch.',ops:['The Crusade declared (5714)','The Stretch Rim blitz (5716–5718)']},
+ {id:'III',name:'Learning to Bleed',when:'c. 5720–6798',text:'The outer planets fall in 5725, and the front collapses inward until it holds at the Core Approaches around 6700.',ops:['Operation Upriver','The Desperation Wars (c. 5760–6400)','The Glass Rain (c. 6200)','The Stand at the Core Approaches (c. 6700)']},
+ {id:'IV',name:'Astrea Vulcanus & The Piston Campaign',when:'6798–9354',text:'Five Abaddons die at Astrea, and the Piston drives outward from the Core until the Six return around 7400.',ops:['Assault on Astrea Vulcanus (6798)','The Piston Campaign (c. 6800–7400)','The Return of the Six (c. 7400)','The First Hollow Ship (c. 8000)','The First Nursery Falls (c. 8600)','Taking the Fight Vertical (c. 9200–9354)']},
+ {id:'V',name:'Pendulum',when:'9354–11000',text:'The front swings back and forth. The Kingdom retakes outer systems but cannot yet reach the Nephilim heart.',ops:['Operation Pendulum','Theaters: the Stretch and Spokelands, the Middling, Edge-Intel']},
+ {id:'VI',name:'Encirclement',when:'11000–c. 11892',text:'Bashan is found in 10987. Starblight cuts its staging systems, and the Blacksmith Campaign reforges retaken worlds.',ops:['Operation Starblight (c. 11000–11700)','The Blacksmith Campaign (c. 11700–11900)']},
+ {id:'VII',name:'The Final Crusade',when:'11900s',text:'The throneworld stands isolated. Choking Serpent destroys every Nephilim ship in the system, and Rip and Tear ends the Armorbearers on the ground.',ops:['Operation Choking Serpent (to 11998)','Operation Rip and Tear']},
+ {id:'VIII',name:'Eschaton',when:'12000',text:'The Crown Prince returns on the Day of the Crown.',ops:[]}
+];
+/* Fronts are tests on the precomputed fields: k = Kingdom side, t = Reach depth (0 at Earth, 1 at the frontier), dF = distance to the frontier, dB = distance to Bashan. */
+const FRONTS = {
+ II:{style:'lost',label:'The Stretch burns, 5716–5718',test:(k,t,dF)=>k&&t>0.85&&dF<0.2},
+ III:{style:'lost',label:'Lost or contested by c. 6700',test:(k,t,dF)=>k&&t>0.46&&dF<0.5},
+ IV:{style:'lost',label:'Piston gains, then the Six return',test:(k,t,dF)=>k&&t>0.62&&dF<0.38},
+ V:{style:'lost',label:'The Pendulum swings here',test:(k,t,dF)=>k&&t>0.76&&dF<0.25},
+ VI:{style:'won',label:'Starblight: staging systems blighted',test:(k,t,dF)=>!k&&dF<0.2},
+ VII:{style:'won',label:'Encirclement complete',test:(k,t,dF,dB)=>!k&&dB>0.13}
+};
+const REACHES=['The Core','The Outer Core','The Middling','The Spokelands','The Stretch'];
+const BANDS=[0.30,0.46,0.68,0.85];
+const RZONES=['Staging systems','Nurseries and biomass farms','Core worlds'];
+const EARTH=[-0.585,-0.338], GC=[0.074,0.006], BASHAN=[0.68,0.52];
+const CATS={capital:{label:'Kingdom capital or stronghold',color:'#d9b45a'},battle:{label:'Battle or legend',color:'#e2574c'},nephilim:{label:'Nephilim site',color:'#d8c34a'},mobile:{label:'Mobile asset',color:'#9fb7d9'},industry:{label:'Forge, foundry, yard or arsenal',color:'#e8913a'}};
+const NS='http://www.w3.org/2000/svg', S=420, EXT=1.03, NFULL=900, NPREV=260;
+const HOME={x:-470,y:-460,w:940,h:920};
+const SAVED={"pins":[{"cat":"battle","eras":["I"],"events":[{"text":"Clara drives Adagio into a planetoid and kills nearly 60 million people. Frederic Lauften ends her in 4251.","title":"The Starship Adagio incident","when":"c. 4126–4251"}],"name":"Wreck of the Starship Adagio","note":"Position proposed.","placed":"proposed","sub":"Unnamed system, deep space","x":-0.569,"y":-0.041,"year":4126,"id":"adagio"},{"cat":"battle","eras":["II","V"],"events":[{"text":"Radiance-class Dead Ahead covers a refugee evacuation and dies in a DSE as the last transports jump: “Hold the course; we are already home.”","title":"The Last Stand of Dead Ahead","when":"c. 5716–5718"},{"text":"The Kingdom retakes the corridor and spells the funeral line out in plates outside the DSE graveyard. The high point of the Pendulum.","title":"The Return to Dead Ahead","when":"c. 9600"}],"name":"Andronicus Corridor","note":"The Reach is from the doc; the exact position is proposed.","placed":"reach","route":[[0.48,-0.27],[0.3,-0.4],[0.12,-0.5]],"sub":"The Stretch","x":0.3,"y":-0.4,"year":5716,"id":"andronicus"},{"cat":"battle","eras":["III","IV"],"events":[{"text":"With the Kingdom fully mobilized, the front finally holds on the line between the Middling and the Outer Core.","title":"The Stand at the Core Approaches","when":"c. 6700"}],"name":"The Core Approaches","note":"The Reach is from the doc; the exact position is proposed.","placed":"reach","sub":"The Middling–Outer Core line","x":-0.335,"y":-0.205,"year":6700,"id":"approaches"},{"cat":"industry","eras":["I","II","III","IV","V","VI","VII"],"events":[{"text":"Point-defense rounds and PIP flares.","title":"Point defense","when":""}],"name":"Arges","note":"Position proposed.","placed":"proposed","sub":"Defensive munitions world, the Eagle Sector","x":-0.27,"y":0,"year":14,"id":"arges"},{"cat":"capital","eras":["I","II","III","IV","V","VI","VII","VIII"],"events":[{"text":"The largest structure ever built, a forge wrapped around a Wolf-Rayet star. The High Council sits in its Inner Galleries, five Bastions guard it, and the Eye of God is its weapon.","title":"Star forge and seat of government","when":""},{"text":"Five Abaddons and their Armorbearers strike the Kingdom’s heart. White Raven, Devil May Cry and Headstone Engine pin them, and the Eye of God destroys all five.","title":"Assault on Astrea Vulcanus","when":"6798"}],"name":"Astrea Vulcanus","note":"Placed from your sketch.","placed":"doc","sub":"The Unassailable System","x":-0.403,"y":-0.296,"year":6798,"id":"astrea"},{"cat":"nephilim","eras":["VI","VII"],"events":[{"text":"The Red Oculus work locates the throneworld, and the war turns to encirclement.","title":"Bashan found","when":"10987"},{"text":"Every Nephilim ship in the system, every Abaddon included, is destroyed.","title":"Operation Choking Serpent","when":"to 11998"},{"text":"Three cruisers mis-compute a jump and arrive exactly where the line needs them.","title":"The Angels of the Third Burn","when":"Choking Serpent"},{"text":"The Bones destroy the cult leaders’ escape shuttle, the last offworld escape attempt.","title":"The Last Sortie of the Bones","when":"Late Choking Serpent"},{"text":"Infantry cross fields of black glass to take a vital ridge behind a preaching chaplain.","title":"The Black Glass March","when":"Rip and Tear"},{"text":"A minister preaches from the captured Bone Spire, and all present hear him.","title":"The Sermon on the Spine","when":"Rip and Tear"}],"name":"Bashan","note":"Position proposed.","placed":"proposed","sub":"The Nephilim throneworld","x":0.68,"y":0.52,"year":10987,"id":"bashan"},{"cat":"industry","eras":["I","II","III","IV","V","VI","VII"],"events":[{"text":"The Nephilim seed it with the Soot. Its workers keep the sealed foundries running through the plague.","title":"The coughing world","when":"Era III"},{"text":"Main-battery, turret and spinal rounds, Nails and Golgotha bodies.","title":"Heavy rounds","when":""}],"name":"Bronts","note":"Position proposed.","placed":"proposed","sub":"Heavy munitions world, the Eagle Sector","x":-0.37,"y":0.03,"year":5800,"id":"bronts"},{"cat":"industry","eras":["I","II","III","IV","V","VI","VII"],"events":[{"text":"Jericho singularities made away from any ship and caged, alone in an empty system in case a cage fails.","title":"Jericho works","when":""}],"name":"The Cage","note":"Position proposed.","placed":"proposed","sub":"Jericho works, the Reichlands rim","x":-0.54,"y":-0.62,"year":16,"id":"cage"},{"cat":"industry","eras":["I","II","III","IV","V","VI","VII"],"events":[{"text":"Twin forges around a pair of blue giants, each able to draw on the other’s star. Radiances and Cathedrals in bulk, and a Michael in about three weeks.","title":"The spare heart","when":""},{"text":"After the Assault on Astrea, the Piston Campaign rings the system with three Bastions.","title":"Ringed with Bastions","when":"c. 6800–7400"}],"name":"Castor and Pollux","note":"Position proposed.","placed":"proposed","sub":"Twin star forge, the Motherlands","x":-0.84,"y":-0.1,"year":4400,"id":"castor"},{"cat":"mobile","eras":["II","III","IV","V","VI","VII"],"events":[{"text":"A 100-mile research ship that never lingers, roaming the Core and Middling Reaches.","title":"Roaming R&D capital","when":""}],"name":"The Cogitatio","note":"Mobile: shown at a representative point.","placed":"proposed","sub":"Mobile research capital","x":-0.55,"y":0.1,"year":2,"id":"cogitatio"},{"cat":"battle","eras":["II"],"events":[{"text":"The Long Search finds the Nephilim, and they refuse the Word with hatred.","title":"First Nephilim contact","when":"5702"}],"name":"First Contact","note":"Position proposed.","placed":"proposed","sub":"Beyond the Stretch","x":0.4,"y":0.1,"year":5702,"id":"contact"},{"cat":"industry","eras":["III","IV","V","VI","VII"],"events":[{"text":"With every Cascade Engine needed elsewhere, the Kingdom strips a continent of crust, covers the scar with a glass funnel and taps the firestorm inside. Lit in about sixty Annums.","title":"Dante Prime is built","when":"c. 5770"},{"text":"Frames, plate and girders for the yards, and Bread, Stretcher and Lamplighter hulls by the billion.","title":"Hull stock and support hulls","when":""}],"name":"Dante Prime","note":"Position proposed.","placed":"proposed","sub":"Geothermal foundry-yard, Nordia","x":-0.3,"y":-0.36,"year":5770,"id":"dante"},{"cat":"capital","eras":["I","II","III","IV","V","VI","VII","VIII"],"events":[{"text":"Ausrameistis, the largest and most beautiful city on Earth, is the capital in name and ceremony. The empty throne stands in its Great Hall.","title":"Humanity’s capital","when":""}],"name":"Earth","note":"Placed from your sketch.","placed":"doc","sub":"Ausrameistis","x":-0.585,"y":-0.338,"year":0,"id":"earth"},{"cat":"battle","eras":["VI"],"events":[{"text":"Hullmilk drags an ambush fleet into Triton 4b. The survivors dive through the gas giant and come out the far side, stained for good.","title":"The Drowned Fleet","when":"c. 11452"}],"name":"Forked Harbor System","note":"Position proposed.","placed":"proposed","sub":"Triton 4b","x":0.55,"y":0.05,"year":11452,"id":"forked"},{"cat":"battle","eras":["II"],"events":[{"text":"A denial outpost drags a Nephilim strike out of Paraspace with an inverted interdiction. The DSE destroys station and attackers alike.","title":"The Last Light of Fraiser Station","when":"c. 5718–5722"}],"name":"Fraiser’s Watch","note":"The Reach is from the doc; the exact position is proposed.","placed":"reach","sub":"Fraiser Station, the Spokelands","x":-0.2,"y":0.05,"year":5718,"id":"fraiser"},{"cat":"industry","eras":["I","II","III","IV","V","VI","VII"],"events":[{"text":"The Diaconate’s armory and surgery, built into Mons Mortis and run by the Warsmith.","title":"The Goliath Complex","when":""}],"name":"The Goliath System","note":"Position proposed.","placed":"proposed","sub":"Mons Mortis, Goliath Secundus","x":-0.66,"y":-0.52,"year":1,"id":"goliath"},{"cat":"battle","eras":["V"],"events":[{"text":"A Woe weapon takes the crew’s voices. They fight a full campaign in silence, by lights and hand signals.","title":"The Silent Choir of Hannah’s Cry","when":"c. 10000–10017"}],"name":"Granq System","note":"Position proposed.","placed":"proposed","sub":"","x":0.35,"y":-0.7,"year":10000,"id":"granq"},{"cat":"battle","eras":["V"],"events":[{"text":"A rot pathogen decays the defenders’ bodies while their minds stay clear. They hold the siege lines until relief arrives.","title":"Attack of the Dead Men","when":"c. 10100–10200"}],"name":"Grenwald","note":"Position proposed.","placed":"proposed","sub":"Agrarian world","x":-0.42,"y":0.2,"year":10100,"id":"grenwald"},{"cat":"battle","eras":["III"],"events":[{"text":"Plague strikes kill Lead Chariot’s full crew before her automation refit. She is recovered, purged, re-crewed and renamed Patient Zero.","title":"The Patient Zero catastrophe","when":"c. 5750"}],"name":"Kingsman Bay","note":"The Reach is from the doc; the exact position is proposed.","placed":"reach","sub":"The Spokelands, Upriver","x":-0.4,"y":0.3,"year":5750,"id":"kingsman"},{"cat":"industry","eras":["II","III","IV","V","VI","VII"],"events":[{"text":"Re-plates the fleets covering the retreat from the outer planets.","title":"The great forward yard","when":"Eras II–III"},{"text":"After it falls, Devil May Cry dismantles three enemy carriers in a one-ship counteroffensive.","title":"Fall of the Kronos Anchorage","when":"Era III"},{"text":"Rebuilt as a Citadel in the Piston Campaign.","title":"Rebuilt","when":"c. 6800–7400"}],"name":"Kronos Anchorage","note":"Position proposed.","placed":"proposed","sub":"Forward yard, the Eagle Sector","x":-0.32,"y":-0.02,"year":5760,"id":"kronos"},{"cat":"industry","eras":["IV","V","VI","VII"],"events":[{"text":"Brings re-plating forward again after the Kronos Anchorage falls.","title":"Kurogane is built","when":"Late Piston Campaign"},{"text":"Besieged often in the Pendulum but never taken. The Pendulum fleets turn around here.","title":"Never taken","when":"Era V"}],"name":"Kurogane","note":"Position proposed.","placed":"proposed","sub":"Forward yard, Rajin","x":0.2,"y":-0.6,"year":7301,"id":"kurogane"},{"cat":"industry","eras":["IV","V","VI","VII"],"events":[{"text":"Built at the same time as Kurogane, so re-plating at the front no longer waits on tiles from the Core.","title":"Forward tile works","when":"Late Piston Campaign"}],"name":"Lorica","note":"Position proposed.","placed":"proposed","sub":"Forward tile works, Novas Terras","x":-0.72,"y":0.59,"year":7300,"id":"lorica"},{"cat":"battle","eras":["V"],"events":[{"text":"Deacons storm a Nephilim biomass refinery built around a former Kingdom station, free the prisoners and burn the core.","title":"The Pyre of Souls","when":"c. 10350–10370"}],"name":"Mizra System","note":"Position proposed.","placed":"proposed","sub":"","x":-0.18,"y":0.5,"year":10350,"id":"mizra"},{"cat":"industry","eras":["I","II","III","IV","V","VI","VII"],"events":[{"text":"Crusaders, Steeples and Seraphs in bulk on automated lines.","title":"Escort shipyard","when":""}],"name":"Navalia","note":"Position proposed.","placed":"proposed","sub":"Escort shipyard, Great Espania","x":-0.55,"y":0.32,"year":12,"id":"navalia"},{"cat":"industry","eras":["I","II","III","IV","V","VI","VII"],"events":[{"text":"The highest-volume works in the Kingdom, plating the escort fleet beside the Navalia yards.","title":"Escort tiles","when":""}],"name":"Nehemiah Station","note":"Position proposed.","placed":"proposed","sub":"Escort tile works, Great Espania","x":-0.55,"y":0.25,"year":11,"id":"nehemiah"},{"cat":"nephilim","eras":["IV"],"events":[{"text":"The Kingdom’s first successful assault on a nursery world proves nurseries are the Nephilim’s weak point.","title":"The First Nursery Falls","when":"c. 8600"}],"name":"The First Nursery World","note":"Position proposed.","placed":"proposed","sub":"Nephilim-held space","x":0.3,"y":0.25,"year":8600,"id":"nursery"},{"cat":"industry","eras":["I","II","III","IV","V","VI","VII"],"events":[{"text":"Large-scale automated foundry technology is invented here, and the Oven is the first to forge with a Cascade Engine’s own output. It fed on Mercury until Mercury was gone.","title":"The first large-scale foundry","when":"c. 3950"},{"text":"One of three places built to make Cascade Engines. It trains master artificers and builds the foundry seeds the Blacksmith Campaign rebuilt industry from.","title":"Engine works and artificers","when":""}],"name":"The Oven","note":"Position proposed.","placed":"proposed","sub":"First large-scale foundry, Sol system","x":-0.585,"y":-0.385,"year":3950,"id":"oven"},{"cat":"battle","eras":["V"],"events":[{"text":"The Bones fight alongside Credence Strike Fleet 7.8 and deal the Nephilim a blow they never recover from.","title":"The Bones","when":"9354"}],"name":"The Devouring Pair","note":"A red giant bleeding into a white companion above a glass world. Position proposed.","placed":"proposed","sub":"Nephilim staging system","x":-0.013,"y":-0.232,"year":9354,"id":"pair"},{"cat":"capital","eras":["V","VI"],"events":[{"text":"The station, its Gull pickets and a Duet Choir decode Nephilim transmissions and DSE flashes, the work that leads to Bashan.","title":"Gulls of the Red Oculus","when":"c. 10600–10700"}],"name":"Red Oculus System","note":"Position proposed.","placed":"proposed","sub":"Remote listening station","x":0.62,"y":-0.72,"year":10600,"id":"redoculus"},{"cat":"industry","eras":["I","II","III","IV","V","VI","VII"],"events":[{"text":"Fighter munitions and bomber ordnance.","title":"Fighter munitions","when":""}],"name":"Steropes","note":"Position proposed.","placed":"proposed","sub":"Fighter munitions world, the Eagle Sector","x":-0.33,"y":-0.09,"year":13,"id":"steropes"},{"cat":"industry","eras":["I","II","III","IV","V","VI","VII"],"events":[{"text":"Nine automated forges around hot stars of a few thousand Suns: Cathedrals, Steeples, Heralds, Wardens and Choirs.","title":"The small forges","when":""},{"text":"A raid takes one forge during the Stand at the Core Approaches. The Kingdom turns its Star-Lift on its own decks rather than leave a bio-refinery behind the line. Eight still burn.","title":"One forge burned","when":"c. 6700"}],"name":"The Telchines","note":"Position proposed.","placed":"proposed","sub":"Nine small star forges, the Motherlands","x":-0.76,"y":0.12,"year":6700,"id":"telchines"},{"cat":"industry","eras":["I","II","III","IV","V","VI","VII"],"events":[{"text":"The BS-7 Waiver Ring for every Golgotha and the Walls for every Jericho. It caps how many relativistic shots the Kingdom can fire.","title":"Waiver Rings and Walls","when":""}],"name":"Uhrwerk","note":"Position proposed.","placed":"proposed","sub":"Precision works, the Reichlands","x":-0.69,"y":-0.29,"year":15,"id":"uhrwerk"},{"cat":"mobile","eras":["II","III","IV","V","VI","VII"],"events":[{"text":"Fourteen Choir Lofts in perpetual random transit through the Core and Middling. Only the Warmind knows where it is.","title":"The Kingdom’s strategic intellect","when":""}],"name":"The Bellum Uplink","note":"Mobile and secret: shown at a representative point.","placed":"proposed","sub":"Position secret","x":-0.48,"y":-0.12,"year":3,"id":"uplink"},{"cat":"industry","eras":["I","II","III","IV","V","VI","VII"],"events":[{"text":"Developed here after the Glass Rain and rolled out to the whole fleet.","title":"Tensing","when":"c. 6200"},{"text":"Every capital ship re-plates with Varda’s tiles. After Astrea, the industrial target the Nephilim want most.","title":"Capital tiles","when":""}],"name":"Varda","note":"Position proposed.","placed":"proposed","sub":"Capital tile works, Superterrainia","x":-0.32,"y":-0.66,"year":6200,"id":"varda"},{"cat":"industry","eras":["I","II","III","IV","V","VI","VII"],"events":[{"text":"Builds most of the fleet’s Cascade Engines, pillar tips and cages beside a magnetar. One of only three engine works in the Kingdom, and never assaulted.","title":"The main engine yard","when":""}],"name":"Vesta","note":"Position proposed.","placed":"proposed","sub":"Main engine yard, Nordia","x":-0.32,"y":-0.4,"year":10,"id":"vesta"},{"cat":"industry","eras":["I","II","III","IV","V","VI","VII"],"events":[{"text":"Lost as the front collapses through the Spokelands. The Nephilim gut its decks into a bio-refinery.","title":"Wayland falls","when":"c. 5790"},{"text":"It changes hands several times, each side wrecking what the other rebuilt.","title":"The Pendulum","when":"Era V"},{"text":"Retaken in Starblight and relit as the Blacksmith Campaign opens. It builds a Michael in about six weeks.","title":"Relit","when":"c. 11700"}],"name":"Wayland","note":"Position proposed.","placed":"proposed","sub":"Star forge, the Victoria Sector","x":-0.25,"y":0.16,"year":5790,"id":"wayland"},{"cat":"battle","eras":["VI"],"events":[{"text":"A captured Citadel, turned Nephilim anchorage, is retaken after nine days and becomes a forward bastion for Starblight.","title":"The Nine Day Siege of The Wheel","when":"c. 11129"}],"name":"The Wheel System","note":"Position proposed.","placed":"proposed","sub":"","x":0.55,"y":-0.32,"year":11129,"id":"wheel"}],"territories":[{"blurb":"Ahimans are the most deceitful, even among their own.","color":"#3e4f86","lang":"Illusions and Conjuration","name":"Court of the Ahiman","rank":4,"seeds":[[0.55,0.8,1],[0.3,0.85,0.9]],"side":"renowned","id":"ahiman"},{"blurb":"Anaks stand closest to the Bio-smiths and care most for lineage.","color":"#4f6a3a","lang":"Flesh and Corruption","name":"Court of the Anak","rank":3,"seeds":[[0.88,0.3,1],[0.8,0.55,0.9]],"side":"renowned","id":"anak"},{"blurb":"Space in the Stretch and a few systems in the Spokelands.","color":"#c9a27a","lang":"Arabic and English common; Latin theological","name":"The Bebawi Territories","rank":14,"seeds":[[-0.55,0.8,1],[-0.42,0.8,0.9],[-0.593,0.62,0.45]],"side":"kingdom","id":"bebawi"},{"blurb":"A small Core territory, barely larger than a single sector.","color":"#e6d48a","lang":"English common; German utility; Latin theological","name":"County Cordial","rank":11,"seeds":[[-0.5,-0.47,0.42]],"side":"kingdom","id":"cordial"},{"blurb":"Goliaths are the proudest of the Armorbearers and the most eager for single combat.","color":"#8a4a2a","lang":"Movement and Physicality","name":"Court of the Goliath","rank":2,"seeds":[[0.45,0.05,1],[0.75,0,1]],"side":"renowned","id":"court-goliath"},{"blurb":"A small, dense footprint in the Middling. Known for weapons and ammunition production.","color":"#d0884a","lang":"English common; German utility; Latin theological","name":"The Eagle Sector","rank":5,"seeds":[[-0.325,-0.017,0.8]],"side":"kingdom","id":"eagle"},{"blurb":"Holds space in the Middling and a few systems in the Spokelands.","color":"#c46f86","lang":"Latin common and theological; English utility","name":"Great Espania","rank":6,"seeds":[[-0.456,0.312,1],[-0.48,0.33,0.9],[-0.5,0.5,0.55]],"side":"kingdom","id":"espania"},{"blurb":"Sweeping control of the Stretch, mostly thinly settled colony worlds. Not known for desirable systems.","color":"#9a9f72","lang":"English common; German utility; Latin theological","name":"The Frontier Lands","rank":12,"seeds":[[0.52,-0.55,1],[0.76,-0.42,1],[0.3,-0.3,1],[0.02,-0.06,0.9],[0.62,-0.7,0.9]],"side":"kingdom","id":"frontier"},{"blurb":"Only a few systems in the Middling and Spokelands.","color":"#5aa6a6","lang":"Arabic common (Latin script); English utility; Latin theological","name":"New Galilee","rank":13,"seeds":[[-0.4,0.4,0.45],[-0.34,0.52,0.4]],"side":"kingdom","id":"galilee"},{"blurb":"One cluster of systems in a cloud of white stars on the Middling–Outer Core border, surrounded entirely by Superterrainia. Desirable but thinly peopled: every world is a Spoke or Nub.","color":"#dfe0f0","lang":"French common; English utility; Latin theological","name":"The Grape Cluster","rank":16,"seeds":[[-0.17,-0.62,0.42]],"side":"kingdom","id":"grape"},{"blurb":"Systems across the Stretch.","color":"#b9905e","lang":"Arabic and English common; Latin theological","name":"Indistan","rank":15,"seeds":[[-0.156,0.687,1],[-0.1,0.5,1],[0.05,0.3,0.9]],"side":"kingdom","id":"indistan"},{"blurb":"Ishbi-benobs are almost always the most strategic and calm thinkers among the Armorbearers.","color":"#4a6f7a","lang":"Gravity","name":"Court of the Ishbi-benob","rank":5,"seeds":[[0.15,0.62,1],[0.05,0.8,0.9]],"side":"renowned","id":"ishbi"},{"blurb":"Lahmis are the most hotheaded and the most interested in destruction.","color":"#8a2f35","lang":"Direct Offense","name":"Court of the Lahmi","rank":6,"seeds":[[0.28,0.3,1],[0.2,0.12,0.9]],"side":"renowned","id":"lahmi"},{"blurb":"Second in size and population, with some of the largest planets in the Kingdom. Significant control of the Outer Core and spotted control in the Core.","color":"#b5654a","lang":"Russian common (Latin alphabet); English utility; Latin theological","name":"The Motherlands","rank":2,"seeds":[[-0.837,-0.124,1],[-0.62,0.06,1],[-0.92,0.18,1],[-0.7,-0.2,0.45]],"side":"kingdom","id":"motherlands"},{"blurb":"Moderate territory in the Spokelands.","color":"#e0a7c4","lang":"Japanese common (Latin script); English utility; Latin theological","name":"New Asia","rank":8,"seeds":[[-0.28,0.58,0.9],[-0.16,0.44,0.8]],"side":"kingdom","id":"newasia"},{"blurb":"Holds the most extreme planets in the Kingdom, which breed robust people. Spans the Outer Core and the Middling.","color":"#6f9fb8","lang":"Russian and German common; English utility; Latin theological","name":"Nordia","rank":3,"seeds":[[-0.26,-0.4,1],[-0.12,-0.28,1],[-0.17,-0.12,0.9]],"side":"kingdom","id":"nordia"},{"blurb":"Territory in the Spokelands.","color":"#5fb59a","lang":"Latin common and theological; English utility","name":"Novas Terras","rank":9,"seeds":[[-0.78,0.56,1],[-0.68,0.66,0.9]],"side":"kingdom","id":"novasterras"},{"blurb":"The Og always leads the Armorbearers. His Court holds Bashan and the crowded core worlds around it.","color":"#7a3a6a","lang":"Presence and Terror","name":"Court of the Og","rank":1,"seeds":[[0.62,0.45,1.1]],"side":"renowned","id":"og"},{"blurb":"Significant territory in the Spokelands, less dense than New Asia.","color":"#d98a7a","lang":"Japanese common (Latin script); English utility; Latin theological","name":"Rajin","rank":7,"seeds":[[0.305,-0.676,1],[0.3,-0.62,1],[0.06,-0.44,0.9],[0.45,-0.8,0.9]],"side":"kingdom","id":"rajin"},{"blurb":"The largest territory in space and population. Holds Earth and Astrea Vulcanus, most of the Core, parts of the Outer Core and a handful of Middling systems.","color":"#c9a24a","lang":"German common; English utility; Latin theological","name":"The Reichlands","rank":1,"seeds":[[-0.585,-0.338,1],[-0.45,-0.3,1],[-0.75,-0.55,1],[-0.88,-0.22,1],[-0.56,-0.62,1],[-0.36,-0.86,0.7]],"side":"kingdom","id":"reichlands"},{"blurb":"The Kingdom’s cultural center. Holds planets in all five Reaches, grouped in the Outer Core and Middling, mostly moderate climates.","color":"#8fae6b","lang":"Latin common and theological; English utility","name":"Superterrainia","rank":4,"seeds":[[-0.15,-0.635,1],[-0.08,-0.78,1],[-0.04,-0.52,0.9],[-0.24,-0.47,0.8],[-0.74,-0.42,0.38],[0.36,-0.46,0.42],[0.8,-0.3,0.45],[-0.6,0.52,0.4]],"side":"kingdom","id":"superterrainia"},{"blurb":"Controls space in the Spokelands with a small holding in the Middling.","color":"#8f97e0","lang":"English common; German utility; Latin theological","name":"The Victoria Sector","rank":10,"seeds":[[-0.13,0.2,0.9],[-0.24,0.27,0.8],[-0.38,0.12,0.55]],"side":"kingdom","id":"victoria"}]};
+const st={pins:(SAVED.pins.length?SAVED.pins:DEFAULT.pins).filter(p=>Number.isFinite(Number(p.x))&&Number.isFinite(Number(p.y))).slice(),terrs:(SAVED.territories.length?SAVED.territories:DEFAULT.territories).filter(t=>Array.isArray(t.seeds)).slice(),era:'all',sel:null,edit:false,canEdit:false,live:false,view:{...HOME},layers:{terr:true,reach:true,front:true,labels:true,industry:true}};
+let db=null, FULL=null, ASSIGN=null;
+const terrOrder=(a,b)=>(a.side==='renowned')-(b.side==='renowned')||num(a.rank,99)-num(b.rank,99);
+
+/* ---------- helpers ---------- */
+const $=id=>document.getElementById(id);
+function el(tag,attrs,parent){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(parent)parent.appendChild(e);return e}
+function h(tag,props,kids){const e=document.createElement(tag);if(props)for(const k in props){if(k==='text')e.textContent=props[k];else if(k==='cls')e.className=props[k];else if(k.startsWith('on'))e.addEventListener(k.slice(2),props[k]);else e.setAttribute(k,props[k])}(kids||[]).forEach(c=>c&&e.appendChild(c));return e}
+function safeColor(c){return /^#[0-9a-fA-F]{6}$/.test(c||'')?c:'#888888'}
+function hex(c){c=safeColor(c);return [parseInt(c.slice(1,3),16),parseInt(c.slice(3,5),16),parseInt(c.slice(5,7),16)]}
+function num(v,d){const n=Number(v);return Number.isFinite(n)?n:d}
+function rng(seed){return()=>{seed=(seed*16807)%2147483647;return (seed-1)/2147483646}}
+function toast(msg){const t=$('toast');t.textContent=msg;t.style.display='block';clearTimeout(toast._t);toast._t=setTimeout(()=>t.style.display='none',5000)}
+function k(){const svg=$('map');return st.view.w/Math.max(svg.clientWidth,1)}
+function makeNoise(cells,seed){const r=rng(seed),n=cells+1,g=new Float32Array(n*n);for(let i=0;i<g.length;i++)g[i]=r();
+  return (u,v)=>{const fx=Math.min(Math.max(u,0),0.9999)*cells,fy=Math.min(Math.max(v,0),0.9999)*cells,ix=fx|0,iy=fy|0,tx=fx-ix,ty=fy-iy,sx=tx*tx*(3-2*tx),sy=ty*ty*(3-2*ty);
+    const a=g[iy*n+ix],b=g[iy*n+ix+1],c=g[(iy+1)*n+ix],d=g[(iy+1)*n+ix+1];return a+(b-a)*sx+(c-a)*sy+(a-b-c+d)*sx*sy}}
+const N1=makeNoise(9,5),N2=makeNoise(22,6),N3=makeNoise(6,1),N4=makeNoise(14,2);
+
+/* ---------- fields: the galaxy, the frontier, Reach depth ---------- */
+function segDist(px,py,F){let best=1e9;for(let i=0;i<F.length-1;i++){const ax=F[i][0],ay=F[i][1],bx=F[i+1][0],by=F[i+1][1];const dx=bx-ax,dy=by-ay;let t=((px-ax)*dx+(py-ay)*dy)/(dx*dx+dy*dy);t=t<0?0:t>1?1:t;const ex=ax+dx*t-px,ey=ay+dy*t-py;const d=ex*ex+ey*ey;if(d<best)best=d}return Math.sqrt(best)}
+function kingdomPolygon(){const F=GEO.frontier,pts=F.slice();let a=GEO.angE,end=GEO.angS>GEO.angE?GEO.angS:GEO.angS+360;for(let i=0;i<=120;i++){const ang=(a+(end-a)*i/120)*Math.PI/180;pts.push([Math.cos(ang),Math.sin(ang)])}return pts}
+function buildFields(N){
+  const step=2*EXT/N,gx=i=>-EXT+(i+0.5)*step;
+  const cv=document.createElement('canvas');cv.width=N;cv.height=N;const cx=cv.getContext('2d');
+  cx.fillStyle='#fff';cx.beginPath();kingdomPolygon().forEach((p,i)=>{const x=(p[0]+EXT)/step,y=(p[1]+EXT)/step;i?cx.lineTo(x,y):cx.moveTo(x,y)});cx.closePath();cx.fill();
+  const kd=cx.getImageData(0,0,N,N).data;
+  const M=Math.min(N,180),ms=2*EXT/M,low=new Float32Array((M+1)*(M+1));
+  for(let j=0;j<=M;j++)for(let i=0;i<=M;i++)low[j*(M+1)+i]=segDist(-EXT+i*ms,-EXT+j*ms,GEO.frontier);
+  const inG=new Uint8Array(N*N),km=new Uint8Array(N*N),t=new Float32Array(N*N),dF=new Float32Array(N*N),dB=new Float32Array(N*N),nz=new Float32Array(N*N);
+  for(let j=0;j<N;j++){const y=gx(j);for(let i=0;i<N;i++){const x=gx(i),p=j*N+i;
+    if(x*x+y*y>1){continue}inG[p]=1;km[p]=kd[p*4+3]>127?1:0;
+    const fx=(x+EXT)/ms,fy=(y+EXT)/ms,ix=Math.min(fx|0,M-1),iy=Math.min(fy|0,M-1),tx=fx-ix,ty=fy-iy;
+    const a=low[iy*(M+1)+ix],b=low[iy*(M+1)+ix+1],c=low[(iy+1)*(M+1)+ix],d=low[(iy+1)*(M+1)+ix+1];
+    const df=a*(1-tx)*(1-ty)+b*tx*(1-ty)+c*(1-tx)*ty+d*tx*ty;dF[p]=df;
+    const u=(x+EXT)/(2*EXT),v=(y+EXT)/(2*EXT);
+    const dE=Math.hypot(x-EARTH[0],y-EARTH[1]);
+    let tv=Math.max(dE/(dE+df+1e-6),dE/1.35)+((N3(u,v)-.5)*.6+(N4(u,v)-.5)*.4)*0.07;
+    t[p]=tv<0?0:tv>1?1:tv;dB[p]=Math.hypot(x-BASHAN[0],y-BASHAN[1]);
+    nz[p]=(N1(u,v)-.5)*.7+(N2(u,v)-.5)*.3;}}
+  const zone=new Uint8Array(N*N);
+  for(let p=0;p<N*N;p++){if(!inG[p])continue;if(km[p]){let z=0;while(z<4&&t[p]>BANDS[z])z++;zone[p]=z}else{const rz=dF[p]/(dF[p]+dB[p]+1e-6);zone[p]=10+(rz<0.22?0:rz<0.55?1:2)}}
+  return {N,step,inG,km,t,dF,dB,nz,zone};
+}
+/* ---------- territories: anchors grow amorphous regions on their own side ---------- */
+function assign(Fd){
+  const N=Fd.N,step=Fd.step,ks=[],rs=[];
+  st.terrs.forEach((t,ti)=>(Array.isArray(t.seeds)?t.seeds:[]).forEach(s=>{if(!Array.isArray(s))return;const o={x:num(s[0],0),y:num(s[1],0),w:Math.max(0.15,num(s[2],1)),ti};(t.side==='renowned'?rs:ks).push(o)}));
+  const idx=new Int16Array(N*N).fill(-1);
+  for(let j=0;j<N;j++){const y=-EXT+(j+.5)*step;for(let i=0;i<N;i++){const p=j*N+i;if(!Fd.inG[p])continue;const x=-EXT+(i+.5)*step,list=Fd.km[p]?ks:rs,n=Fd.nz[p]*0.12;let best=1e9,bi=-1;
+    for(let q=0;q<list.length;q++){const s=list[q];const d=(Math.hypot(x-s.x,y-s.y)+n)/s.w;if(d<best){best=d;bi=s.ti}}idx[p]=bi}}
+  return idx;
+}
+function paintTerr(Fd,idx){
+  const N=Fd.N,img=new ImageData(N,N),D=img.data,cols=st.terrs.map(t=>hex(t.color));
+  const selTi=st.sel&&st.sel.type==='terr'?st.terrs.findIndex(t=>t.id===st.sel.id):-1;
+  const K0=[13,18,34],R0=[30,9,28];
+  for(let j=0;j<N;j++)for(let i=0;i<N;i++){const p=j*N+i;if(!Fd.inG[p])continue;const o=p*4,ti=idx[p],kd=Fd.km[p];
+    const base=kd?K0:R0;let c=base,a=kd?0.5:0.4;if(ti===selTi)a=kd?0.78:0.7;
+    let r=base[0],g=base[1],b=base[2];
+    if(st.layers.terr&&ti>=0){c=cols[ti];r=base[0]+(c[0]-base[0])*a;g=base[1]+(c[1]-base[1])*a;b=base[2]+(c[2]-base[2])*a}
+    let al=kd?235:240;
+    const ri=i<N-1?p+1:p,di=j<N-1?p+N:p;
+    if(st.layers.terr&&(idx[ri]!==ti&&Fd.inG[ri]&&Fd.km[ri]===kd||idx[di]!==ti&&Fd.inG[di]&&Fd.km[di]===kd)){const sel=ti===selTi||idx[ri]===selTi||idx[di]===selTi;if(sel){r=245;g=240;b=225}else{r*=.45;g*=.45;b*=.45}}
+    if(st.layers.reach&&(Fd.zone[ri]!==Fd.zone[p]&&Fd.km[ri]===kd||Fd.zone[di]!==Fd.zone[p]&&Fd.km[di]===kd)&&((i+j)%6<3)){if(kd){r=240;g=212;b=136}else{r=215;g=150;b=195}}
+    D[o]=r;D[o+1]=g;D[o+2]=b;D[o+3]=al}
+  return img;
+}
+function paintFront(Fd){
+  const f=FRONTS[st.era];if(!f||!st.layers.front)return null;
+  const N=Fd.N,img=new ImageData(N,N),D=img.data,col=f.style==='won'?[217,180,90]:[226,87,76];let sx=0,sy=0,n=0;
+  const inR=p=>Fd.inG[p]&&f.test(Fd.km[p],Fd.t[p],Fd.dF[p],Fd.dB[p]);
+  for(let j=1;j<N-1;j++)for(let i=1;i<N-1;i++){const p=j*N+i;if(!inR(p))continue;sx+=i;sy+=j;n++;const o=p*4;
+    const edge=!inR(p+1)||!inR(p-1)||!inR(p+N)||!inR(p-N);
+    if(edge){D[o]=col[0];D[o+1]=col[1];D[o+2]=col[2];D[o+3]=230}else if((i+j)%12<2){D[o]=col[0];D[o+1]=col[1];D[o+2]=col[2];D[o+3]=120}}
+  return {img,cx:n?sx/n:0,cy:n?sy/n:0,n};
+}
+function toURL(img,cb){const cv=document.createElement('canvas');cv.width=img.width;cv.height=img.height;cv.getContext('2d').putImageData(img,0,0);cv.toBlob(b=>{if(b)cb(URL.createObjectURL(b))},'image/png')}
+function setImage(id,img){const e=$(id);if(!img){e.setAttribute('href','');e.dataset.u&&URL.revokeObjectURL(e.dataset.u);e.dataset.u='';return}
+  toURL(img,u=>{const old=e.dataset.u;e.setAttribute('href',u);e.dataset.u=u;if(old)URL.revokeObjectURL(old)})}
+function placeImages(){['img-terr','img-front'].forEach(id=>{const e=$(id);e.setAttribute('x',-EXT*S);e.setAttribute('y',-EXT*S);e.setAttribute('width',2*EXT*S);e.setAttribute('height',2*EXT*S)})}
+/* ---------- labels and fixed features ---------- */
+function centroidLabelPos(Fd,idx,ti){const N=Fd.N;let sx=0,sy=0,n=0;for(let p=0;p<N*N;p++)if(idx[p]===ti){sx+=p%N;sy+=(p/N)|0;n++}if(!n)return null;
+  let cx=sx/n,cy=sy/n,p=(Math.round(cy)*N+Math.round(cx));
+  if(idx[p]!==ti){let best=1e18;for(let q=0;q<N*N;q+=2)if(idx[q]===ti){const dx=q%N-cx,dy=((q/N)|0)-cy,d=dx*dx+dy*dy;if(d<best){best=d;p=q}}}
+  return {x:(-EXT+((p%N)+.5)*Fd.step)*S,y:(-EXT+(((p/N)|0)+.5)*Fd.step)*S,n}}
+function rayLabels(Fd,origin,angle,zones,names,cls,g){
+  const N=Fd.N,seen={};let prev=null,start=0;const dx=Math.cos(angle),dy=Math.sin(angle);
+  for(let s=0;s<=2.2;s+=0.004){const x=origin[0]+dx*s,y=origin[1]+dy*s;if(x*x+y*y>0.995)break;const i=Math.floor((x+EXT)/Fd.step),j=Math.floor((y+EXT)/Fd.step),p=j*N+i;if(!Fd.inG[p])break;const z=Fd.zone[p];
+    if(z!==prev){if(prev!==null&&zones.includes(prev)&&!seen[prev])seen[prev]=[start,s];prev=z;start=s}}
+  if(prev!==null&&zones.includes(prev)&&!seen[prev])seen[prev]=[start,2.2];
+  Object.entries(seen).forEach(([z,[a,b]])=>{const m=(a+Math.min(b,a+0.35))/2;const t=el('text',{x:(origin[0]+dx*m)*S,y:(origin[1]+dy*m)*S,'text-anchor':'middle',class:cls},g);t.textContent=names[zones.indexOf(+z)]});
+}
+function bestRay(Fd){let best=Math.atan2(0.85,-0.08),score=-1;for(let a=-10;a<=140;a+=4){const ang=a*Math.PI/180,dx=Math.cos(ang),dy=Math.sin(ang);const spans={};let prev=null,start=0;
+    for(let s=0;s<=2.2;s+=0.01){const x=EARTH[0]+dx*s,y=EARTH[1]+dy*s;if(x*x+y*y>0.99)break;const i=Math.floor((x+EXT)/Fd.step),j=Math.floor((y+EXT)/Fd.step),p=j*Fd.N+i;if(!Fd.inG[p]||!Fd.km[p])break;const z=Fd.zone[p];if(z!==prev){if(prev!==null&&!(prev in spans))spans[prev]=s-start;prev=z;start=s}}
+    if(prev!==null&&!(prev in spans))spans[prev]=0.05;const ks=Object.keys(spans);if(ks.length<5)continue;const m=Math.min(...Object.values(spans));if(m>score){score=m;best=ang}}return best}
+function drawLabels(){
+  const g=$('g-labels');g.textContent='';if(!FULL||!ASSIGN)return;
+  if(st.layers.labels&&st.layers.terr){const items=[];st.terrs.forEach((t,ti)=>{const pos=centroidLabelPos(FULL,ASSIGN,ti);if(!pos)return;const ren=t.side==='renowned';
+    const area=pos.n/(FULL.N*FULL.N);const fs=Math.max(6.5,Math.min(ren?14:12,Math.sqrt(area)*(ren?52:44)));
+    const name=ren?(t.name||'').replace(/^Court of the /,''):(t.name||'').replace(/^The /,'');items.push({pos,fs,name,ren,n:pos.n})});
+    items.sort((a,b)=>b.n-a.n);const boxes=[];
+    items.forEach(it=>{const w=it.name.length*it.fs*0.78,hgt=it.fs*1.2;let y0=it.pos.y;
+      for(const off of [0,1.25,-1.25,2.5,-2.5,3.75]){const y=it.pos.y+off*it.fs,b=[it.pos.x-w/2,y-hgt/2,it.pos.x+w/2,y+hgt/2];if(!boxes.some(q=>b[0]<q[2]&&b[2]>q[0]&&b[1]<q[3]&&b[3]>q[1])){y0=y;boxes.push(b);break}}
+      const tx=el('text',{x:it.pos.x,y:y0+it.fs*0.35,'text-anchor':'middle',class:it.ren?'court-label':'terr-label','font-size':it.fs.toFixed(1),'stroke-width':(it.fs*0.35).toFixed(1)},g);tx.textContent=it.name})}
+  if(st.layers.reach){rayLabels(FULL,EARTH,bestRay(FULL),[0,1,2,3,4],REACHES,'reach-label',g);
+    rayLabels(FULL,BASHAN,Math.atan2(-0.12,-0.99),[12,11,10],['Core worlds','Nurseries and biomass farms','Staging systems'],'rzone-label',g)}
+  if(st.layers.labels){const t1=el('text',{x:0.7*S,y:0.95*S,'text-anchor':'middle',class:'big-label',fill:'#c58ab0','fill-opacity':.6,'font-size':15},g);t1.textContent='THE RENOWNED';
+    const t2=el('text',{x:-0.62*S,y:-0.82*S,'text-anchor':'middle',class:'big-label',fill:'#d9b45a','fill-opacity':.5,'font-size':13},g);t2.textContent='KINGDOM OF THE CROWN'}
+}
+function drawStatic(){
+  const R=rng(7),gs=$('g-stars');gs.textContent='';
+  for(let i=0;i<700;i++){const x=-900+R()*1800,y=-800+R()*1600;el('circle',{cx:x.toFixed(1),cy:y.toFixed(1),r:(R()*1.1+0.2).toFixed(2),fill:'#cfd6ea','fill-opacity':(R()*0.45+0.08).toFixed(2)},gs)}
+  const disk=$('disk');disk.setAttribute('cx',0);disk.setAttribute('cy',0);disk.setAttribute('r',S*1.02);
+  const o=$('g-overlay');o.textContent='';
+  el('circle',{cx:0,cy:0,r:S,fill:'none',stroke:'#c7cbe0','stroke-opacity':.35,'stroke-width':1.2},o);
+  el('path',{d:'M'+GEO.frontier.map(p=>(p[0]*S).toFixed(1)+','+(p[1]*S).toFixed(1)).join('L'),fill:'none',stroke:'#ff8a7a','stroke-width':2.6,'stroke-opacity':.95,'stroke-linejoin':'round'},o);
+  el('circle',{cx:GC[0]*S,cy:GC[1]*S,r:34,fill:'url(#gcGlow)','pointer-events':'none'},o);
+  const t=el('text',{x:GC[0]*S-6,y:GC[1]*S+22,'text-anchor':'end',class:'reach-label','font-size':9},o);t.textContent='Galactic Center';
+}
+/* ---------- fronts ---------- */
+function drawFronts(){
+  const fl=$('g-routes');[...fl.querySelectorAll('.front-label,.front-ring')].forEach(e=>e.remove());
+  if(!FULL){return}const res=paintFront(FULL);setImage('img-front',res?res.img:null);
+  if(!res||!res.n)return;const f=FRONTS[st.era];const col=f.style==='won'?'#d9b45a':'#e2574c';
+  let lx=(-EXT+(res.cx+.5)*FULL.step)*S,ly=(-EXT+(res.cy+.5)*FULL.step)*S;
+  if(st.era==='VII'){const b=st.pins.find(p=>p.id==='bashan')||{x:BASHAN[0],y:BASHAN[1]};el('circle',{class:'front-ring',cx:num(b.x,0)*S,cy:num(b.y,0)*S,r:0.13*S,fill:'none',stroke:col,'stroke-width':2.2,'stroke-dasharray':'6 4'},fl);lx=num(b.x,0)*S;ly=num(b.y,0)*S-0.13*S-10}
+  const t=el('text',{x:lx,y:ly,'text-anchor':'middle',class:'front-label',fill:col},fl);t.textContent=f.label;
+}
+/* ---------- render pipeline ---------- */
+let renderTimer=null;
+function fullRender(){$('busy').style.display='block';clearTimeout(renderTimer);renderTimer=setTimeout(()=>{if(!FULL)FULL=buildFields(NFULL);ASSIGN=assign(FULL);repaint();$('busy').style.display='none';renderEra();renderList();if(!(st.edit&&st.sel))renderDetail()},20)}
+function repaint(){if(!FULL||!ASSIGN)return;setImage('img-terr',paintTerr(FULL,ASSIGN));drawLabels();drawFronts();drawPins();drawHandles()}
+let PREV=null,prevQueued=false;
+function previewRender(){if(prevQueued)return;prevQueued=true;requestAnimationFrame(()=>{prevQueued=false;if(!PREV)PREV=buildFields(NPREV);const a=assign(PREV);setImage('img-terr',paintTerr(PREV,a))})}
+function lookup(x,y){if(!FULL||!ASSIGN)return null;const i=Math.floor((x+EXT)/FULL.step),j=Math.floor((y+EXT)/FULL.step);if(i<0||j<0||i>=FULL.N||j>=FULL.N)return null;const p=j*FULL.N+i;if(!FULL.inG[p])return null;
+  return {ti:ASSIGN[p],kingdom:!!FULL.km[p],zone:FULL.zone[p]}}
+/* ---------- pins ---------- */
+function visible(p){return st.era==='all'||(p.eras||[]).includes(st.era)}
+function drawPins(){
+  const g=$('g-pins'),gr=$('g-routes');g.textContent='';[...gr.querySelectorAll('.route')].forEach(e=>e.remove());const s=k();
+  const pins=st.pins.slice().sort((a,b)=>(visible(a)-visible(b)));
+  pins.forEach(p=>{
+    if(p.cat==='industry'&&!st.layers.industry&&!(st.sel&&st.sel.type==='pin'&&st.sel.id===p.id))return;
+    const vis=visible(p),cat=CATS[p.cat]?p.cat:'battle',color=CATS[cat].color,sel=st.sel&&st.sel.type==='pin'&&st.sel.id===p.id;
+    const x=num(p.x,0)*S,y=num(p.y,0)*S;
+    if(Array.isArray(p.route)&&p.route.length>1&&vis){el('path',{class:'route',d:'M'+p.route.map(q=>(num(q[0],0)*S)+','+(num(q[1],0)*S)).join('L'),fill:'none',stroke:color,'stroke-width':2*s,'stroke-dasharray':`${5*s} ${4*s}`,'stroke-opacity':.85},gr)}
+    const grp=el('g',{class:'pin',transform:`translate(${x},${y})`,tabindex:vis?0:-1,role:'button','aria-label':p.name||'System',opacity:vis?1:.2},g);
+    const z=(sel?7.5:5.5)*s;
+    el('circle',{r:z*2.4,fill:'transparent'},grp);
+    if(sel)el('circle',{r:z*1.9,fill:'none',stroke:'#fff','stroke-width':1.2*s},grp);
+    if(cat==='capital')el('path',{d:`M0 ${-z*1.25}L${z*1.25} 0 0 ${z*1.25}${-z*1.25} 0Z`,fill:color,stroke:'#080b14','stroke-width':1.2*s},grp);
+    else if(cat==='nephilim')el('path',{d:`M0 ${-z*1.3}L${z*1.15} ${z*.7}${-z*1.15} ${z*.7}Z`,fill:color,stroke:'#080b14','stroke-width':1.2*s},grp);
+    else if(cat==='mobile')el('circle',{r:z,fill:'#080b14',stroke:color,'stroke-width':1.8*s,'stroke-dasharray':`${2.5*s} ${2*s}`},grp);
+    else if(cat==='industry')el('rect',{x:-z*.9,y:-z*.9,width:z*1.8,height:z*1.8,fill:color,stroke:'#080b14','stroke-width':1.2*s},grp);
+    else el('circle',{r:z,fill:color,stroke:'#080b14','stroke-width':1.2*s},grp);
+    if(st.layers.labels&&vis){const t=el('text',{x:z*1.6,y:z*0.45,class:'pin-label','font-size':11*s,'stroke-width':3*s,'font-weight':sel?600:400},grp);t.textContent=p.name||'Unnamed'}
+    grp.addEventListener('pointerdown',e=>startDrag(e,{kind:'pin',p}));
+    grp.addEventListener('click',e=>{e.stopPropagation();if(drag.moved)return;select('pin',p.id)});
+    grp.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();select('pin',p.id)}});
+  });
+}
+function drawHandles(){
+  const g=$('g-handles');g.textContent='';if(!st.edit||!st.sel||st.sel.type!=='terr')return;const t=st.terrs.find(x=>x.id===st.sel.id);if(!t||!Array.isArray(t.seeds))return;const s=k();
+  t.seeds.forEach((sd,i)=>{const c=el('circle',{class:'handle',cx:num(sd[0],0)*S,cy:num(sd[1],0)*S,r:6*s,fill:'#fff',stroke:'#080b14','stroke-width':2*s},g);
+    c.addEventListener('pointerdown',e=>startDrag(e,{kind:'seed',t,i}));c.addEventListener('click',e=>e.stopPropagation())});
+}
+/* ---------- view: pan, zoom, drag ---------- */
+function applyView(){const v=st.view;$('map').setAttribute('viewBox',`${v.x} ${v.y} ${v.w} ${v.h}`);drawPins();drawHandles()}
+function fitAspect(){const svg=$('map'),cw=svg.clientWidth||1,ch=svg.clientHeight||1;const v=st.view,cx=v.x+v.w/2,cy=v.y+v.h/2;const ar=cw/ch;if(v.w/v.h>ar)v.h=v.w/ar;else v.w=v.h*ar;v.x=cx-v.w/2;v.y=cy-v.h/2}
+function zoomAt(f,px,py){const v=st.view;const nw=Math.min(Math.max(v.w*f,120),2400);const ratio=nw/v.w;v.x=px-(px-v.x)*ratio;v.y=py-(py-v.y)*ratio;v.w=nw;v.h=v.h*ratio;applyView()}
+function svgPoint(e){const svg=$('map'),pt=svg.createSVGPoint();pt.x=e.clientX;pt.y=e.clientY;return pt.matrixTransform(svg.getScreenCTM().inverse())}
+const drag={on:false,moved:false,item:null,sx:0,sy:0,vx:0,vy:0,pid:null};
+function startDrag(e,item){if(!st.edit)return;e.stopPropagation();drag.on=true;drag.moved=false;drag.item=item;drag.sx=e.clientX;drag.sy=e.clientY;drag.pid=e.pointerId}
+function initView(){
+  const svg=$('map');
+  svg.addEventListener('pointerdown',e=>{if(drag.on)return;drag.on=true;drag.moved=false;drag.item=null;drag.sx=e.clientX;drag.sy=e.clientY;drag.vx=st.view.x;drag.vy=st.view.y;drag.pid=e.pointerId});
+  svg.addEventListener('pointermove',e=>{if(!drag.on)return;const dx=e.clientX-drag.sx,dy=e.clientY-drag.sy;
+    if(!drag.moved&&Math.abs(dx)+Math.abs(dy)>3){drag.moved=true;try{svg.setPointerCapture(drag.pid)}catch(_){}}if(!drag.moved)return;
+    const it=drag.item;
+    if(it&&it.kind==='pin'){const pt=svgPoint(e);it.p.x=Math.round(pt.x/S*1000)/1000;it.p.y=Math.round(pt.y/S*1000)/1000;drawPins()}
+    else if(it&&it.kind==='seed'){const pt=svgPoint(e);it.t.seeds[it.i]=[Math.round(pt.x/S*1000)/1000,Math.round(pt.y/S*1000)/1000,num(it.t.seeds[it.i][2],1)];drawHandles();previewRender()}
+    else{svg.classList.add('panning');const s=k();st.view.x=drag.vx-dx*s;st.view.y=drag.vy-dy*s;applyView()}});
+  const end=()=>{if(!drag.on)return;svg.classList.remove('panning');const it=drag.item,moved=drag.moved;drag.on=false;drag.item=null;
+    if(it&&moved){if(it.kind==='pin'){select('pin',it.p.id);savePin(it.p)}else{saveTerr(it.t);fullRender();renderPanel()}}
+    setTimeout(()=>{drag.moved=false},0)};
+  svg.addEventListener('pointerup',end);svg.addEventListener('pointercancel',end);
+  svg.addEventListener('click',e=>{if(drag.moved)return;const pt=svgPoint(e);const L=lookup(pt.x/S,pt.y/S);if(L&&L.ti>=0)select('terr',st.terrs[L.ti].id);else select(null)});
+  svg.addEventListener('wheel',e=>{e.preventDefault();const pt=svgPoint(e);zoomAt(e.deltaY>0?1.15:1/1.15,pt.x,pt.y)},{passive:false});
+  $('zin').onclick=()=>{const v=st.view;zoomAt(1/1.3,v.x+v.w/2,v.y+v.h/2)};
+  $('zout').onclick=()=>{const v=st.view;zoomAt(1.3,v.x+v.w/2,v.y+v.h/2)};
+  $('zreset').onclick=()=>{st.view={...HOME};fitAspect();applyView()};
+  new ResizeObserver(()=>{fitAspect();applyView()}).observe(svg);
+}
+/* ---------- panel ---------- */
+function select(type,id){const prevTerr=st.sel&&st.sel.type==='terr'?st.sel.id:null;st.sel=type?{type,id}:null;const nowTerr=st.sel&&st.sel.type==='terr'?st.sel.id:null;
+  if(prevTerr!==nowTerr&&FULL&&ASSIGN)setImage('img-terr',paintTerr(FULL,ASSIGN));drawPins();drawHandles();renderPanel()}
+function renderEra(){
+  const c=$('eraChips');c.textContent='';
+  [{id:'all',label:'All'}].concat(ERAS.map(e=>({id:e.id,label:e.id}))).forEach(e=>{c.appendChild(h('button',{text:e.label,'aria-pressed':String(st.era===e.id),title:e.id==='all'?'Show every era':(ERAS.find(x=>x.id===e.id).name),onclick:()=>{st.era=e.id;drawFronts();drawPins();renderPanel()}}))});
+  const card=$('eraCard');card.textContent='';
+  if(st.era==='all'){card.appendChild(h('p',{cls:'muted',style:'margin:8px 0 0;font-size:12px',text:'Choose an era to see its operations and the approximate front.'}));return}
+  const e=ERAS.find(x=>x.id===st.era);
+  card.appendChild(h('div',{cls:'card',style:'margin-top:10px'},[h('div',{cls:'when',text:'Era '+e.id+' · '+e.when}),h('h3',{text:e.name}),h('p',{text:e.text}),e.ops.length?h('ul',null,e.ops.map(o=>h('li',{text:o}))):null]));
+}
+function whereText(p){const L=lookup(num(p.x,0),num(p.y,0));if(!L)return 'Outside the galaxy';const t=L.ti>=0?st.terrs[L.ti]:null;
+  if(L.kingdom)return [REACHES[L.zone],t?t.name:null].filter(Boolean).join(' · ');return ['Renowned space',RZONES[L.zone-10],t?t.name:null].filter(Boolean).join(' · ')}
+function pinCard(p){
+  const kids=[h('div',{cls:'when',text:whereText(p)}),h('h3',{text:p.name||'Unnamed'}),p.sub?h('div',{cls:'muted',text:p.sub}):null,
+    h('div',null,[h('span',{cls:'tag',text:(CATS[p.cat]||CATS.battle).label}),h('span',{cls:'tag',text:'Era '+((p.eras||[]).join(', ')||'—')}),h('span',{cls:'tag'+(p.placed==='doc'?'':' proposed'),text:p.placed==='doc'?'Position set':'Position proposed'})])];
+  (p.events||[]).forEach(ev=>kids.push(h('div',{cls:'ev'},[ev.when?h('div',{cls:'when',text:ev.when}):null,h('div',{cls:'t',text:ev.title||''}),h('p',{style:'margin:2px 0 0',text:ev.text||''})])));
+  if(p.note)kids.push(h('p',{cls:'muted',style:'font-size:12px;margin-top:10px',text:p.note}));
+  return h('div',{cls:'card'},kids);
+}
+function terrStats(ti){if(!FULL||!ASSIGN)return {reaches:[],share:0};const cnt=[0,0,0,0,0];let n=0,side=0;for(let p=0;p<ASSIGN.length;p++){if(ASSIGN[p]!==ti)continue;n++;if(FULL.km[p])cnt[FULL.zone[p]]++}
+  for(let p=0;p<ASSIGN.length;p++)if(FULL.inG[p]&&FULL.km[p]===(st.terrs[ti].side==='renowned'?0:1))side++;
+  return {reaches:REACHES.filter((_,i)=>cnt[i]>n*0.04),share:side?n/side:0}}
+function terrCard(t){
+  const ti=st.terrs.indexOf(t),ren=t.side==='renowned',s=terrStats(ti);
+  const pins=st.pins.filter(p=>{const L=lookup(num(p.x,0),num(p.y,0));return L&&L.ti===ti});
+  return h('div',{cls:'card'},[h('div',{cls:'when',text:(ren?'Renowned Court':'Population rank '+(t.rank||'—')+' of 16')+' · '+Math.round(s.share*100)+'% of '+(ren?'Renowned':'Kingdom')+' space'}),h('h3',{text:t.name}),h('p',{text:t.blurb||''}),
+    ren?null:h('p',{cls:'muted',style:'font-size:12px',text:'Reaches: '+(s.reaches.join(', ')||'—')}),
+    h('p',{cls:'muted',style:'font-size:12px',text:(ren?'Seat: ':'Languages: ')+(t.lang||'—')}),
+    pins.length?h('p',{style:'font-size:12px',text:'Systems here: '+pins.map(p=>p.name).join(', ')}):null]);
+}
+function renderDetail(){
+  const d=$('detail');d.textContent='';
+  if(!st.sel){d.appendChild(h('p',{cls:'muted',style:'margin:0;font-size:12px',text:'Select a system or territory on the map or in the list.'}));return}
+  if(st.sel.type==='pin'){const p=st.pins.find(x=>x.id===st.sel.id);if(!p)return;d.appendChild(st.edit?pinForm(p):pinCard(p))}
+  else{const t=st.terrs.find(x=>x.id===st.sel.id);if(!t)return;d.appendChild(st.edit?terrForm(t):terrCard(t))}
+}
+function renderList(){
+  const l=$('list');l.textContent='';
+  const pins=st.pins.filter(visible).sort((a,b)=>num(a.year,0)-num(b.year,0));
+  if(!pins.length)l.appendChild(h('p',{cls:'muted',style:'font-size:12px;margin:0',text:'No systems pinned for this era yet.'}));
+  pins.forEach(p=>{const ev=(p.events||[])[0];const yr=(p.events||[]).map(e=>e.when).filter(Boolean)[0]||'';
+    l.appendChild(h('button',{cls:st.sel&&st.sel.id===p.id?'sel':'',onclick:()=>{select('pin',p.id);centerOn(p)}},[h('span',{cls:'dot',style:'background:'+(CATS[p.cat]||CATS.battle).color}),h('span',{cls:'yr',text:yr}),h('span',{text:p.name+(ev&&ev.title&&ev.title!==p.name?' — '+ev.title:'')})]))});
+  $('addRow').hidden=!st.edit;
+}
+function renderToggles(){
+  const t=$('toggles');t.textContent='';
+  [['terr','Territories'],['reach','Reach zones'],['front','Fronts'],['labels','Labels'],['industry','Industry']].forEach(([key,label])=>t.appendChild(h('button',{text:label,'aria-pressed':String(st.layers[key]),onclick:()=>{st.layers[key]=!st.layers[key];repaint();renderToggles()}})));
+}
+function renderPanel(){renderEra();renderDetail();renderList()}
+function centerOn(p){const x=num(p.x,0)*S,y=num(p.y,0)*S;const v=st.view;if(x<v.x+v.w*.1||x>v.x+v.w*.9||y<v.y+v.h*.1||y>v.y+v.h*.9){v.x=x-v.w/2;v.y=y-v.h/2;applyView()}}
+/* ---------- editing ---------- */
+const ROMAN=['I','II','III','IV','V','VI','VII','VIII'];
+function field(id,label,value,type){const i=type==='textarea'?h('textarea',{id}):h('input',{id,type:type||'text'});if(type==='number')i.setAttribute('step','any');i.value=value==null?'':String(value);return [h('label',{cls:'f',for:id,text:label}),i]}
+function pinForm(p){
+  const wrap=h('div',{cls:'card'});
+  wrap.appendChild(h('div',{cls:'when',text:whereText(p)}));
+  const cat=h('select',{id:'f-cat'});Object.entries(CATS).forEach(([k2,v])=>{const o=h('option',{value:k2,text:v.label});if(p.cat===k2)o.selected=true;cat.appendChild(o)});
+  const evText=(p.events||[]).map(e=>[e.when||'',e.title||'',e.text||''].join(' | ')).join('\n');
+  [...field('f-name','Name',p.name),...field('f-sub','Subtitle',p.sub)].forEach(x=>wrap.appendChild(x));
+  wrap.appendChild(h('label',{cls:'f',for:'f-cat',text:'Type'}));wrap.appendChild(cat);
+  wrap.appendChild(h('div',{cls:'row'},[h('div',null,field('f-eras','Eras (e.g. III, V)',(p.eras||[]).join(', '))),h('div',null,field('f-year','Sort year',p.year,'number'))]));
+  field('f-events','Events: when | title | text, one per line',evText,'textarea').forEach(x=>wrap.appendChild(x));
+  field('f-note','Note',p.note).forEach(x=>wrap.appendChild(x));
+  const placed=h('select',{id:'f-placed'});[['proposed','Position proposed'],['reach','Reach from doc, position proposed'],['doc','Position set']].forEach(([v,lab])=>{const o=h('option',{value:v,text:lab});if((p.placed||'proposed')===v)o.selected=true;placed.appendChild(o)});
+  wrap.appendChild(h('label',{cls:'f',for:'f-placed',text:'Placement'}));wrap.appendChild(placed);
+  const del=h('button',{cls:'danger',text:'Delete system',onclick:()=>{if(del.dataset.armed){removePin(p)}else{del.dataset.armed='1';del.textContent='Click again to delete';setTimeout(()=>{delete del.dataset.armed;del.textContent='Delete system'},4000)}}});
+  wrap.appendChild(h('div',{cls:'btnrow'},[h('button',{text:'Save system',onclick:()=>{
+    p.name=$('f-name').value.trim()||'Unnamed';p.sub=$('f-sub').value.trim();p.cat=$('f-cat').value;
+    p.eras=$('f-eras').value.split(/[\s,]+/).map(s=>s.trim().toUpperCase()).filter(s=>ROMAN.includes(s));p.year=num($('f-year').value,p.year||0);
+    p.events=$('f-events').value.split('\n').map(l=>l.trim()).filter(Boolean).map(l=>{const parts=l.split('|').map(s=>s.trim());return parts.length>=3?{when:parts[0],title:parts[1],text:parts.slice(2).join(' | ')}:{when:'',title:parts[0]||'',text:parts[1]||''}});
+    p.note=$('f-note').value.trim();p.placed=$('f-placed').value;savePin(p);drawPins();renderPanel()}}),del]));
+  wrap.appendChild(h('p',{cls:'muted',style:'font-size:12px;margin:10px 0 0',text:'Drag the pin on the map to move it; the move saves when you let go. Its Reach and territory update to wherever you drop it.'}));
+  return wrap;
+}
+function terrForm(t){
+  const wrap=h('div',{cls:'card'});
+  field('t-name','Name',t.name).forEach(x=>wrap.appendChild(x));
+  wrap.appendChild(h('div',{cls:'row'},[h('div',null,field('t-color','Color',safeColor(t.color),'color')),h('div',null,field('t-rank','Population rank',t.rank,'number'))]));
+  field('t-blurb','Description',t.blurb,'textarea').forEach(x=>wrap.appendChild(x));
+  field('t-lang',t.side==='renowned'?'Seat':'Languages',t.lang).forEach(x=>wrap.appendChild(x));
+  wrap.appendChild(h('label',{cls:'f',text:'Anchors: x, y, size (bigger size claims more space)'}));
+  const box=h('div');wrap.appendChild(box);
+  function drawSeeds(){box.textContent='';(t.seeds||[]).forEach((s,i)=>{const mk=(j,lab)=>{const inp=h('input',{id:`t-s${i}-${j}`,type:'number',step:'0.01','aria-label':lab});inp.value=s[j];inp.onchange=()=>{t.seeds[i][j]=num(inp.value,s[j]);drawHandles();previewRender()};return inp};
+    box.appendChild(h('div',{cls:'seg'},[mk(0,'x'),mk(1,'y'),mk(2,'size'),h('button',{text:'✕','aria-label':'Remove anchor',onclick:()=>{t.seeds.splice(i,1);drawSeeds();drawHandles();previewRender()}})]))})}
+  if(!Array.isArray(t.seeds))t.seeds=[];drawSeeds();
+  wrap.appendChild(h('div',{cls:'btnrow'},[h('button',{text:'Add anchor at map center',onclick:()=>{const v=st.view;t.seeds.push([Math.round((v.x+v.w/2)/S*1000)/1000,Math.round((v.y+v.h/2)/S*1000)/1000,0.6]);drawSeeds();drawHandles();previewRender()}}),
+    h('button',{text:'Save territory',onclick:()=>{t.name=$('t-name').value.trim()||t.name;t.color=safeColor($('t-color').value);t.rank=num($('t-rank').value,t.rank);t.blurb=$('t-blurb').value.trim();t.lang=$('t-lang').value.trim();saveTerr(t);fullRender();renderPanel()}})]));
+  wrap.appendChild(h('p',{cls:'muted',style:'font-size:12px;margin:10px 0 0',text:'Drag the white anchors on the map to reshape this territory. Each anchor grows a blob around itself; a small anchor inside another territory makes an enclave, like the Grape Cluster.'}));
+  return wrap;
+}
+const chains={};
+function write(path,data){if(!db){toast('Edits can’t be saved in this view.');return}
+  chains[path]=(chains[path]||Promise.resolve()).then(()=>db.doc(path).set(data)).catch(e=>{
+    if(e&&e.code==='invalid_argument'){st.canEdit=false;setEdit(false);toast('You can view this map but not change it.')}
+    else if(e&&e.code==='quota_exceeded')toast('The map’s storage is full, so that change wasn’t saved.');
+    else toast('That change wasn’t saved. Try again in a moment.')})}
+function clean(o){return JSON.parse(JSON.stringify(o))}
+function savePin(p){const d=clean(p);delete d.id;write('pins/'+p.id,d)}
+function saveTerr(t){const d=clean(t);delete d.id;write('territories/'+t.id,d)}
+function removePin(p){st.pins=st.pins.filter(x=>x!==p);st.sel=null;if(db){chains['pins/'+p.id]=(chains['pins/'+p.id]||Promise.resolve()).then(()=>db.doc('pins/'+p.id).delete()).catch(()=>toast('That delete wasn’t saved.'))}drawPins();renderPanel()}
+function addPin(){const v=st.view;const id='sys-'+Date.now().toString(36);
+  const p={id,name:'New system',sub:'',cat:'battle',x:Math.round((v.x+v.w/2)/S*1000)/1000,y:Math.round((v.y+v.h/2)/S*1000)/1000,eras:st.era==='all'?[]:[st.era],year:0,placed:'proposed',note:'',events:[]};
+  st.pins.push(p);savePin(p);select('pin',id)}
+function setEdit(on){st.edit=on&&st.canEdit;$('editBtn').setAttribute('aria-pressed',String(st.edit));$('editBtn').textContent=st.edit?'Done editing':'Edit map';$('map').classList.toggle('editing',st.edit);
+  $('hint').textContent=st.edit?'Editing: drag pins to move them · select a territory to drag its anchors':'Drag to pan · scroll to zoom · select a system or territory';drawHandles();renderPanel()}
+/* ---------- live data ---------- */
+function setStatus(text,cls){const s=$('status');s.textContent=text;s.className='status'+(cls?' '+cls:'')}
+async function waitClaude(){for(let i=0;i<60;i++){if(window.claude&&typeof window.claude.use==='function')return true;await new Promise(r=>setTimeout(r,100))}return false}
+function sameTerrShape(a,b){return JSON.stringify(a.map(t=>[t.id,t.side,t.seeds]))===JSON.stringify(b.map(t=>[t.id,t.side,t.seeds]))}
+async function connect(){
+  if(!(await waitClaude()))return;
+  let user=null;
+  try{db=await window.claude.use('db');user=await window.claude.use('user')}catch(e){db=null}
+  if(!db){setStatus('Built-in copy');return}
+  try{st.canEdit=!!(user&&await user.canEdit())}catch(e){st.canEdit=false}
+  $('editBtn').hidden=!st.canEdit;
+  setStatus('Loading saved map…');
+  const got={pins:false,terrs:false};
+  const timer=setTimeout(()=>{if(!got.pins||!got.terrs)setStatus('Saved map unreachable; showing built-in copy','warn')},10000);
+  const done=()=>{if(got.pins&&got.terrs){clearTimeout(timer);setStatus(st.live?'Live map':'Built-in copy',st.live?'live':'')}};
+  db.collection('pins').onSnapshot(snap=>{
+    const docs=snap.docs.map(d=>({...clean(d.data()),id:d.id})).filter(p=>Number.isFinite(Number(p.x))&&Number.isFinite(Number(p.y)));
+    if(docs.length){st.pins=docs;st.live=true}
+    if(!snap.metadata.fromCache){got.pins=true;done()}
+    if(!drag.item){drawPins();renderEra();renderList();if(!(st.edit&&st.sel))renderDetail();if(st.era==='VII')drawFronts()}
+  },()=>{clearTimeout(timer);setStatus('Saved map unavailable; showing built-in copy','warn')});
+  db.collection('territories').onSnapshot(snap=>{
+    const docs=snap.docs.map(d=>({...clean(d.data()),id:d.id})).filter(t=>Array.isArray(t.seeds));
+    if(docs.length){docs.sort(terrOrder);const changed=!sameTerrShape(docs,st.terrs);st.terrs=docs;st.live=true;
+      if(drag.item&&drag.item.kind==='seed'){}else if(changed)fullRender();else repaint()}
+    if(!snap.metadata.fromCache){got.terrs=true;done()}
+    renderEra();renderList();if(!(st.edit&&st.sel))renderDetail();
+  },()=>{clearTimeout(timer);setStatus('Saved map unavailable; showing built-in copy','warn')});
+}
+/* ---------- boot ---------- */
+$('editBtn').onclick=()=>setEdit(!st.edit);
+$('addBtn').onclick=addPin;
+st.terrs.sort(terrOrder);placeImages();drawStatic();renderToggles();initView();fitAspect();applyView();renderPanel();fullRender();
+setStatus('Snapshot');
+</script>
+</body>
+</html>

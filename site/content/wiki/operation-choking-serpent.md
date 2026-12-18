@@ -18,7 +18,7 @@ source: "The Final Crusade worldbuilding document"
 
 - All remaining [[mourners|Abaddons]] and Nephilim Mourners, with AA commanding from the surface.
 
-- **Outcome:** Every Nephilim ship, including all Abaddons (even rebuilt ones), is destroyed; no Nephilim vessel escapes the system.
+- **Outcome:** Every Nephilim ship, including all Abaddons (even rebuilt ones), is destroyed, and no Nephilim vessel escapes the system.
 
 ## The Angels of the Third Burn (within Choking Serpent)
 
@@ -26,7 +26,7 @@ source: "The Final Crusade worldbuilding document"
 
 - Instead, a strange anomaly in the data accompanies their safe emergence precisely where they are needed to hold the line.
 
-- Officially an unexplained Paraspace anomaly; unofficially widely believed to be angelic or otherwise divine intervention.
+- Officially an unexplained Paraspace anomaly, though it is widely believed to be angelic or otherwise divine intervention.
 
 ## The Last Sortie of the Bones (late Choking Serpent / early Rip and Tear)
 
@@ -34,9 +34,9 @@ source: "The Final Crusade worldbuilding document"
 
 - A detachment of the **Bones** pursues through AA-tainted upper atmosphere, dogfighting a [[nephilim-fighters|Talon]] screen with distorted sensors.
 
-- The shuttle is destroyed at heavy cost; this is recorded as the **last offworld Nephilim escape attempt**.
+- The shuttle is destroyed at heavy cost and is recorded as the **last offworld Nephilim escape attempt**.
 
-- From that point onward, no Nephilim ever successfully leaves the throneworld; the exit door is closed.
+- From that point onward, no Nephilim ever successfully leaves the throneworld. The exit door is closed.
 
 ## Operation Rip and Tear (ground phase, short and hyper-intense)
 
@@ -62,8 +62,8 @@ source: "The Final Crusade worldbuilding document"
 
 - Without visible amplification, he preaches on [[king-beyond-the-stars|The King Beyond the Stars]]’ holiness, justice, goodness, and sovereign will, citing the holy text and insisting that The King Beyond the Stars’ preserving hand has carried them thus far and will carry them through.
 
-- All present hear him clearly; most call it a miracle, others credit his projection.
+- All present hear him clearly. Most call it a miracle, while others credit his projection.
 
-- The spire is demolished after; the sermon recording becomes one of the most influential homilies of the post-war age.
+- The spire is demolished afterward, and the sermon recording becomes one of the most influential homilies of the post-war age.
 
-- The Final Battle; with the throneworld’s defenses broken and the AA slain, all Nephilim are exterminated.
+- The Final Battle. With the throneworld’s defenses broken and the AA slain, all Nephilim are exterminated.

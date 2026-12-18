@@ -10,7 +10,7 @@ source: "The Final Crusade worldbuilding document"
 ---
 [[nephilim|The Nephilim]] do not have pure mechanical starships, instead creating a bionic blend of monster and machine, resulting in semi-organic starships. All Nephilim starships are called Mourners. Mourners draw their power from [[paraspace|Paraspace]] and need biomass only to grow and heal (see 7. Paraspace Power). They require far less crew and can self-heal without returning to an orbital anchorage. Many are autonomous and can act under orders in order to combat the titanic Kingdom navy.
 
-**SI-driven Mourners.** The Nephilim sometimes corrupt captured Kingdom [[synthetic-intelligences|SIs]] and wire them in as a Mourner’s brain. That spares them the biomass of growing a complex brain, and the time and resources of building an advanced SI of their own. SI-driven Mourners are effective because they know Kingdom strategy and can more easily avoid it. Corrupting and wiring an SI into a Mourner is complicated and takes significant effort; the result is worth it when a core falls into their hands, but not worth hunting for. Kingdom crews call them hollow ships. They have improved over time, but have never proven unnaturally effective.
+**SI-driven Mourners.** The Nephilim sometimes corrupt captured Kingdom [[synthetic-intelligences|SIs]] and wire them in as a Mourner’s brain. That spares them the biomass of growing a complex brain, and the time and resources of building an advanced SI of their own. SI-driven Mourners are effective because they know Kingdom strategy and can more easily avoid it. Corrupting and wiring an SI into a Mourner is complicated and takes significant effort, which is worth it when a core falls into their hands, but not worth hunting for. Kingdom crews call them hollow ships. They have improved over time, but have never proven unnaturally effective.
 
 ## Abaddon Class — Armorbearer Flagships and Monstrosity Forges
 **Role**: Multi-role flying fortress, command ship, monstrosity and plague foundry, and terror centerpiece, directly paralleling the Michael Class in strategic weight.
@@ -23,7 +23,7 @@ source: "The Final Crusade worldbuilding document"
 #### Armament and capabilities
 - **[[ballistics-in-space|Quasar Core Lance]]**: A central radiation weapon that briefly stabilizes a contained micro-quasar, collimating its emission into a cutting beam. Only at very close range can it cleanly bisect a [[michael-class|Michael-class]] dreadnought. Its falloff is significant: it does heavy damage at close range, notable damage at mid range, and little to none at long range, forcing aggressive close-in jumps and high-risk attack runs.
 
-- **Heavy ballistic arrays**: Numerous spinal and broadside cannons firing conventional and specialized shells—some pure kinetic, others carrying engineered plagues or incubating [[monstrosities|monstrosities]] for planetary bombardment.
+- **Heavy ballistic arrays**: Numerous spinal and broadside cannons firing conventional and specialized shells, some pure kinetic and others carrying engineered plagues or incubating [[monstrosities|monstrosities]] for planetary bombardment.
 
 - The sheer size and volume of the ballistic arrays makes Abaddon ships diabolically powerful strategic pieces, able to take on multiple Michael-classes at once.
 
@@ -32,7 +32,7 @@ source: "The Final Crusade worldbuilding document"
 - **Terror and Sorcery**: All Abaddons amplify certain aspects of their AA commander’s powers, creating often more of a strategic impact than an outright destructive one. Abaddons outclass Michael-class hulls in battlefield impact due to their ability to project “terror or madness fields” through sorcery. There is no known technological defense against this. It does have limited range and can be either powered through or rendered ineffective by those firm in their faith or brave souls. It is not a universal effect, but terror and madness can render full detachments useless and mere targets for Abaddon weapons.
 
 #### Doctrine
-- Only six exist, each the personal flagship of an Accuser’s [[armorbearers|Armorbearer]]; their arrival signifies a pressing need in the Nephilim war machine, not a mere raid. Over the course of the war, Abaddons are occasionally destroyed and replaced, and often retrofitted.They are very mobile and frequently deployed to flatten a strike force and then jump to the next system. An Abaddon rupturing in briefly throws off Kingdom fold comms, and the Nephilim capitalize on it when needed (see [[technology-and-warfare|Technology and Warfare]], 7).
+- Only six exist, each the personal flagship of an Accuser’s [[armorbearers|Armorbearer]], and their arrival signifies a pressing need in the Nephilim war machine, not a mere raid. Over the course of the war, Abaddons are occasionally destroyed and replaced, and often retrofitted. They are very mobile and frequently deployed to flatten a strike force and then jump to the next system. An Abaddon rupturing in briefly throws off Kingdom fold comms, and the Nephilim capitalize on it when needed (see [[technology-and-warfare|Technology and Warfare]], 7).
 
 - Used in naval, planetary, and support roles: breaking human armadas with the Quasar Core Lance, glassing or corrupting worlds, and serving as command-and-control hubs for swarms of lesser Mourners and fighter-creatures.
 
@@ -41,15 +41,15 @@ source: "The Final Crusade worldbuilding document"
 
 - Physical and biological nature
 
-- Length 10–40 miles; heavily armored carapace enclosing a Mourner optimized for endurance and metabolic throughput rather than raw power.
+- Length 10–40 miles, with a heavily armored carapace enclosing a Mourner optimized for endurance and metabolic throughput rather than raw power.
 
-- Grafted with vast shell magazines, autoloaders, and support machinery; the living core constantly replenishes structural integrity and internal systems between barrages.
+- Grafted with vast shell magazines, autoloaders, and support machinery, while the living core constantly replenishes structural integrity and internal systems between barrages.
 
 - Armament and capabilities
 
 - **Bio-barrage artillery**: High-volume shell-launchers that deliver tailored plagues into ships and onto worlds, emphasizing “conversion” into monstrous servitors rather than simple madness or instant death, though the latter are possible too.
 
-- **Attrition macrocannons**: Guns tuned for constant, sustained fire rather than peak output—designed to sandblast and erode human armor, PD mounts, and radiators over long engagements.
+- **Attrition macrocannons**: Guns tuned for constant, sustained fire rather than peak output, designed to sandblast and erode human armor, PD mounts, and radiators over long engagements.
 
 - **Limited melt-shells**: Some specialized rounds carry hull-melting agents or shaped thermal charges, but these are secondary to the core doctrine of *continuous pressure* rather than spectacular kills.
 
@@ -67,14 +67,14 @@ source: "The Final Crusade worldbuilding document"
 - The Mourner platform is optimized for robust health and responsiveness, allowing rapid repairs to boarding bays, hangars, and weapon grafts.
 
 #### Armament and capabilities
-- **Heavy ballistic and energy batteries**: Main guns and lances comparable in raw lethality to human capital weapons—meant to kill cleanly when needed, not just to torment.
+- **Heavy ballistic and energy batteries**: Main guns and lances comparable in raw lethality to human capital weapons, meant to kill cleanly when needed, not just to torment.
 
 - **Boarding pod focus**: Extensive launch bays for armored breaching pods carrying many boarding groups, a few of Nephilim soldiers and many more of Beasts (see Fleet Strength and Organization), designed to punch into Kingdom hulls, secure compartments, and either wreak havoc or drag survivors away for corruption.
 
 #### Doctrine
-- Called in whenever overwhelming firepower is required but an Abaddon cannot be spared; they are the main “line of battle” Mourners.
+- Called in whenever overwhelming firepower is required but an Abaddon cannot be spared, as the main “line of battle” Mourners.
 
-- Default behavior is to either crush or disable and corrupt; the Nephilim cannot afford to leave intact, defiant human warships behind them.
+- Default behavior is to either crush or disable and corrupt, because the Nephilim cannot afford to leave intact, defiant human warships behind them.
 
 ## Carrion Class — Utility (Escorts, Carriers, and Salvagers)
 **Role**: Tri-role escorts on the scale of or smaller than [[crusader-class|Crusader-class]] vessels, combining escort firepower, fighter hosting, and battlefield salvage.
@@ -87,7 +87,7 @@ source: "The Final Crusade worldbuilding document"
 #### Armament and capabilities
 - **Escort-grade armament**: Medium ballistic and energy batteries sufficient to screen larger Mourners and protect Nephilim formations from Kingdom fighters and smaller warships.
 
-- **Fighter-wing hosting**: Hangars and launch tissues for semi-organic Nephilim fighter-creatures—hybrid bionic/biological craft that fill the roles of interceptors, bombers, and close-attack wings.
+- **Fighter-wing hosting**: Hangars and launch tissues for semi-organic Nephilim fighter-creatures, hybrid bionic and biological craft that fill the roles of interceptors, bombers, and close-attack wings.
 
 - **Scavenge and refit systems**: Specialized grapnels, digestion bays, and processing organs/machines that break down captured wreckage (fighters, drones, armor chunks, bodies) into usable biomass, alloys, and data.
 
@@ -98,13 +98,13 @@ source: "The Final Crusade worldbuilding document"
 
 - Carrions sent to strip a battlefield travel in loose packs that Kingdom crews call kettles.
 
-- Prioritize recovering valuable wreckage—piloted fighters, advanced Kingdom tech, and living prisoners—over simple battlefield cleanup. An intact SI core is taken when found, but never hunted (see SI-driven Mourners).
+- Prioritize recovering valuable wreckage (piloted fighters, advanced Kingdom tech and living prisoners) over simple battlefield cleanup. An intact SI core is taken when found, but never hunted (see SI-driven Mourners).
 
 ## Woe Class — Plague and Monstrosity Insertion Craft
 **Role**: Insertion vessels for long-range or suicidal short-range delivery of plagues and large incubating monstrosities.
 
 #### Physical and biological nature
-- Usually around 200 meters unless they carry anti-planetary monstrosities in which case they may be larger; still Mourners, but much smaller, with stealthy geometry and minimal external profile. Used only for mid to large scale monstrosities or heavy bio-payloads.
+- Usually around 200 meters unless they carry anti-planetary monstrosities in which case they may be larger. They are still Mourners, but much smaller, with stealthy geometry and minimal external profile. Used only for mid to large scale monstrosities or heavy bio-payloads.
 
 - They are highly specialized for survivability and containment of volatile payloads completely foregoing sustained combat.
 
@@ -115,12 +115,12 @@ source: "The Final Crusade worldbuilding document"
 
 - **Suicidal close insertion (Most Common)**: Extremely close approaches to planets or stations or collisions and forceful insertions to release incubating monstrosities directly into target environments, with the understanding that the Woe Mourner will be lost.
 
-- **Minimal guns**: Only enough weaponry for self-defense and to force a gap at the moment of insertion; they are not line combatants.
+- **Minimal guns**: Only enough weaponry for self-defense and to force a gap at the moment of insertion, as they are not line combatants.
 
 #### Doctrine
 - Used to seed infection or monsters ahead of main forces, especially where overt fleets would trigger early evacuation or resistance.
 
-- Their stealth is limited—true invisibility is impossible—but they rely on timing, cluttered environments, and sacrificial runs rather than perfect concealment.
+- Their stealth is limited, since true invisibility is impossible, so they rely on timing, cluttered environments, and sacrificial runs rather than perfect concealment.
 
 ## Watcher Class — Scout and Early-Warning Mourner
 **Role**: Forward scouts and pickets that find Kingdom forces and feed the fleet’s fire control.
@@ -159,7 +159,7 @@ source: "The Final Crusade worldbuilding document"
 
 - **Shell resupply:** reloads Mourner magazines, since Nephilim shells, whether made conventionally or grown as crystal, cannot be produced in the field.
 
-- **Minimal guns:** self-defense only; Styes depend on escorts.
+- **Minimal guns:** self-defense only, as Styes depend on escorts.
 
 #### Doctrine
 - Follow Blight sieges and Butcher lines. A Blight’s attrition macrocannons can grind only as long as its Styes keep it supplied.
@@ -204,7 +204,7 @@ The Nephilim build a variety of stations, but each is purpose-built rather than 
 - They also take over captured Kingdom stations, as at [[nine-day-siege|The Wheel]] and Mizra.
 
 ## Fleet Strength and Organization
-The Nephilim count ships the way they count soldiers, in sixes and twelves. Hand, Fleet and Court are their own units; Pall and Cortege are Kingdom names, taken from funerals to suit the Mourners. The counts are the navy’s standing strength in Eras IV and V (see By era).
+The Nephilim count ships the way they count soldiers, in sixes and twelves. Hand, Fleet and Court are their own units, while Pall and Cortege are Kingdom names, taken from funerals to suit the Mourners. The counts are the navy’s standing strength in Eras IV and V (see By era).
 
 #### Strength
 | **Class** | **Whole navy** | **Per Court** | **Against the Kingdom** |

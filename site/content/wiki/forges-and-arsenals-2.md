@@ -152,7 +152,7 @@ The Goliath Complex is a massive underground/undermagma complex powered by a man
 
 - **Where.** A works in close orbit of a magnetar in Nordia, in the Outer Core.
 
-- **Makes.** Most of the fleet’s Cascade Engines: hearths, pillars and pillar tips, the emergency cages every cradle holds, and the Censer’s coals. The magnetar’s field powers the pillar work. Vesta is one of only three places in Kingdom space built to make Cascade Engines; the others are the Oven and Astrea Vulcanus.
+- **Makes.** Most of the fleet’s Cascade Engines: hearths, pillars and pillar tips, the emergency cages every cradle holds, and the Censer’s coals. The magnetar’s field powers the pillar work. Vesta is one of only three places in Kingdom space built to make Cascade Engines, along with the Oven and Astrea Vulcanus.
 
 - **History.** Vesta began by building civilian engines and turned wholly to warship hearths in the Desperation Wars. Its own fires have not gone out since it was first lit.
 

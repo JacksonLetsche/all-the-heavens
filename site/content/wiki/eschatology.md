@@ -11,9 +11,9 @@ source: "The Final Crusade worldbuilding document"
 
 - [[king-beyond-the-stars|The Return]] of the Crown Prince, the Day of the Crown, is still expected.
 
-- No prophecy explicitly details the [[nephilim|Nephilim]] war. The Holy Text never names the Nephilim; the Kingdom inferred them from the Proclamation’s “all the heavens.”
+- No prophecy explicitly details the [[nephilim|Nephilim]] war. The Holy Text never names the Nephilim, so the Kingdom inferred them from the Proclamation’s “all the heavens.”
 
-- Humanity does not question The King Beyond the Stars’ timing. To the King a day is like a thousand years; he is not slow but patient (2 Pet 3:8–9).
+- Humanity does not question The King Beyond the Stars’ timing. To the King a day is like a thousand years, and he is not slow but patient (2 Pet 3:8–9).
 
 - The Kingdom never claims to force the Return. The King ordained the means along with the end, so the Crusade is a means he appointed, not a lever on him.
 

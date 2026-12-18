@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kingdom Combat Frame</title>
+<link rel="stylesheet" href="../vendor/fonts/fonts.css">
+<script type="importmap">{"imports":{"three":"../vendor/three/three.module.js"}}</script>
+<style>
+:root{
+  --bg:#E3E7ED; --panel:#F1F3F6; --ink:#1A2333; --muted:#566176; --rule:#C4CBD6; --track:#CDD3DC;
+  --scene:#DCE1E8; --grid:#7F8A9D;
+  --line-c:#8E6A17; --gale-c:#2C66A6; --zen-c:#6C47A6; --contact-c:#BE2C28; --datum-c:#7A8496; --gilt:#8E6A17;
+  --focus:#2C66A6;
+  color-scheme: light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0F1726; --panel:#141E30; --ink:#E9E3D3; --muted:#98A3B6; --rule:#26334A; --track:#28354D;
+    --scene:#0C1420; --grid:#41526F;
+    --line-c:#DDB65C; --gale-c:#6FAAE3; --zen-c:#B99DE3; --contact-c:#F0625B; --datum-c:#4A566D; --gilt:#DDB65C;
+    --focus:#DDB65C;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#17181c; --panel:#212228; --ink:#E9E3D3; --muted:#98A3B6; --rule:#26334A; --track:#28354D;
+  --scene:#101116; --grid:#41526F;
+  --line-c:#C5A14E; --gale-c:#6FAAE3; --zen-c:#B99DE3; --contact-c:#F0625B; --datum-c:#4A566D; --gilt:#C5A14E;
+  --focus:#C5A14E;
+  color-scheme: dark;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{height:100%;background:var(--bg);scroll-padding-top:env(safe-area-inset-top,0px)}
+body{height:100%;margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Alegreya Sans","Arial Narrow","Helvetica Neue",Arial,sans-serif;
+  font-size:16px;line-height:1.4;font-variant-numeric:tabular-nums}
+#app{height:100%;display:grid;grid-template-columns:minmax(0,1fr) 360px}
+
+/* ---------- stage ---------- */
+#stage{position:relative;overflow:hidden;background:var(--scene);min-height:0}
+#c{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+#c:active{cursor:grabbing}
+#labels{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.lbl{position:absolute;left:0;top:0;transform:translate(-50%,-50%);white-space:nowrap;text-align:center;line-height:1.1;
+  font-weight:500;font-size:13px;color:var(--muted);text-shadow:0 0 4px var(--scene),0 0 2px var(--scene)}
+.lbl.axis{font-family:"Cinzel",Georgia,serif;font-weight:700;font-size:17px;letter-spacing:.04em}
+.lbl.axis small{display:block;font-family:"Alegreya Sans",Arial,sans-serif;font-weight:500;font-size:12px;letter-spacing:0;opacity:.8}
+.lbl.ring{font-size:11px;opacity:.85}
+.lbl.arc{font-weight:600;font-size:13px}
+.lbl.contact{font-weight:600;font-size:14px;color:var(--contact-c);transform:translate(12px,-120%)}
+.c-line{color:var(--line-c)} .c-gale{color:var(--gale-c)} .c-zen{color:var(--zen-c)}
+
+.title{position:absolute;left:20px;top:16px;pointer-events:none;max-width:60%}
+.title h1{margin:0;font-family:"Cinzel",Georgia,serif;font-weight:700;font-size:26px;letter-spacing:.06em;color:var(--gilt);line-height:1.1}
+.title p{margin:4px 0 0;color:var(--muted);font-size:14px}
+
+.views{position:absolute;right:16px;top:16px;display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;max-width:50%}
+.views button{font:inherit;font-size:13px;font-weight:500;color:var(--ink);background:color-mix(in srgb,var(--panel) 85%,transparent);
+  border:1px solid var(--rule);border-radius:3px;padding:5px 10px;cursor:pointer}
+.views button:hover{border-color:var(--gilt)}
+.views button[aria-pressed="true"]{border-color:var(--gilt);color:var(--gilt)}
+
+#call{position:absolute;left:0;right:0;bottom:0;margin:0;padding:18px 22px 18px;
+  background:linear-gradient(to top,var(--scene) 55%,transparent);pointer-events:none}
+#call blockquote{margin:0;max-width:62ch;padding-left:14px;border-left:3px solid var(--gilt);
+  font-size:21px;font-weight:500;line-height:1.3;color:var(--ink)}
+#call .sub{margin:8px 0 0 17px;max-width:70ch;color:var(--muted);font-size:14px}
+#call .sub b{font-weight:600;color:var(--ink);margin-right:6px}
+
+/* ---------- panel ---------- */
+#panel{background:var(--panel);border-left:1px solid var(--rule);overflow-y:auto;padding:18px 20px 28px;min-height:0}
+#panel h2{font-family:"Cinzel",Georgia,serif;font-weight:500;font-size:15px;letter-spacing:.04em;margin:22px 0 10px;color:var(--gilt)}
+#panel h2:first-child{margin-top:0}
+.note{margin:0 0 10px;color:var(--muted);font-size:13.5px}
+
+.seg{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--rule);border-radius:3px;overflow:hidden}
+.seg button{font:inherit;font-size:14px;font-weight:500;padding:6px 0;background:transparent;color:var(--ink);border:0;border-left:1px solid var(--rule);cursor:pointer}
+.seg button:first-child{border-left:0}
+.seg button[aria-pressed="true"]{background:var(--gilt);color:var(--panel)}
+
+.ctl{margin:0 0 16px}
+.ctl-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:4px}
+.ctl-head label{font-weight:600;font-size:15px}
+.ctl-head .val{display:flex;align-items:baseline;gap:6px;color:var(--muted);font-size:14px}
+.ctl-head .val span{min-width:3.4em;text-align:right;font-weight:600}
+.ctl-head input[type=number]{width:5.2em;font:inherit;font-size:14px;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:3px;padding:2px 4px;text-align:right}
+.poles{display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted);margin-top:2px}
+.poles span:nth-child(2){opacity:.7}
+
+.rng{position:relative}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:22px;background:transparent;margin:0;cursor:pointer;
+  --a:50%;--b:50%;--fill:var(--gilt)}
+input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:3px;
+  background:linear-gradient(to right,var(--track) var(--a),var(--fill) var(--a),var(--fill) var(--b),var(--track) var(--b))}
+input[type=range]::-moz-range-track{height:6px;border-radius:3px;
+  background:linear-gradient(to right,var(--track) var(--a),var(--fill) var(--a),var(--fill) var(--b),var(--track) var(--b))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:16px;height:16px;border-radius:50%;margin-top:-5px;
+  background:var(--panel);border:3px solid var(--fill)}
+input[type=range]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;background:var(--panel);border:3px solid var(--fill)}
+.centered .rng::after{content:"";position:absolute;left:50%;top:3px;width:1px;height:16px;background:var(--muted);opacity:.6;pointer-events:none}
+.f-line input[type=range]{--fill:var(--line-c)}
+.f-gale input[type=range]{--fill:var(--gale-c)}
+.f-zen input[type=range]{--fill:var(--zen-c)}
+.f-vec input[type=range]{--fill:var(--contact-c)}
+
+select{font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:3px;padding:5px 8px;width:100%}
+
+dl.read{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0;font-size:15px}
+dl.read dt{color:var(--muted)}
+dl.read dd{margin:0;font-weight:600;text-align:right}
+
+.reset{margin-top:20px;font:inherit;font-size:14px;font-weight:500;width:100%;padding:8px;border-radius:3px;border:1px solid var(--rule);background:transparent;color:var(--ink);cursor:pointer}
+.reset:hover{border-color:var(--gilt)}
+
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+
+@media (max-width:820px){
+  #app{grid-template-columns:1fr;grid-template-rows:56% 44%}
+  #panel{border-left:0;border-top:1px solid var(--rule)}
+  .title h1{font-size:18px;white-space:nowrap}
+  .title p{display:none}
+  .views{top:42px;right:10px;left:10px;justify-content:flex-start;max-width:none}
+  .views button{font-size:12px;padding:4px 8px}
+  .title{left:12px;top:12px}
+  #call{padding:12px 14px}
+  #call blockquote{font-size:14.5px}
+  #call .sub{display:none}
+  .lbl.axis{font-size:14px}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="app">
+  <section id="stage" aria-label="Three-dimensional combat frame plot">
+    <canvas id="c"></canvas>
+    <div id="labels"></div>
+    <header class="title">
+      <h1>Kingdom Combat Frame</h1>
+      <p>The Datum is fixed at the origin. Drag to orbit, scroll or pinch to zoom.</p>
+    </header>
+    <div class="views" role="group" aria-label="Camera view">
+      <button type="button" data-view="oblique" aria-pressed="true">Oblique</button>
+      <button type="button" data-view="zenith" aria-pressed="false">From Zenith</button>
+      <button type="button" data-view="wake" aria-pressed="false">From Wake</button>
+      <button type="button" data-view="gale" aria-pressed="false">From Gale</button>
+    </div>
+    <figure id="call" aria-live="polite">
+      <blockquote id="callFull"></blockquote>
+      <p class="sub"><b>Short</b><span id="callShort"></span></p>
+      <p class="sub grid"><b>Grid</b><span id="callGrid"></span></p>
+    </figure>
+  </section>
+
+  <aside id="panel">
+    <h2>Plot scale</h2>
+    <p class="note">Each slider runs 25 units to either side of the Datum.</p>
+    <div class="seg" role="group" aria-label="Distance unit">
+      <button type="button" data-unit="miles" aria-pressed="false">Miles</button>
+      <button type="button" data-unit="cents" aria-pressed="false">Cents</button>
+      <button type="button" data-unit="myria" aria-pressed="true">Myria</button>
+      <button type="button" data-unit="megs" aria-pressed="false">Megs</button>
+    </div>
+
+    <h2>Contact position</h2>
+    <p class="note">Datum grid order: Line, Gale-Lee, Zenith-Nadir.</p>
+
+    <div class="ctl centered f-line">
+      <div class="ctl-head"><label for="sLine">Line / Wake</label>
+        <div class="val"><span id="pLine"></span><input type="number" id="nLine" min="-25" max="25" step="0.1" aria-label="Line / Wake value"></div></div>
+      <div class="rng"><input type="range" id="sLine" min="-25" max="25" step="0.1"></div>
+      <div class="poles"><span>Wake</span><span>Datum</span><span>Line</span></div>
+    </div>
+    <div class="ctl centered f-gale">
+      <div class="ctl-head"><label for="sGale">Gale / Lee</label>
+        <div class="val"><span id="pGale"></span><input type="number" id="nGale" min="-25" max="25" step="0.1" aria-label="Gale / Lee value"></div></div>
+      <div class="rng"><input type="range" id="sGale" min="-25" max="25" step="0.1"></div>
+      <div class="poles"><span>Lee</span><span>Datum</span><span>Gale</span></div>
+    </div>
+    <div class="ctl centered f-zen">
+      <div class="ctl-head"><label for="sZen">Zenith / Nadir</label>
+        <div class="val"><span id="pZen"></span><input type="number" id="nZen" min="-25" max="25" step="0.1" aria-label="Zenith / Nadir value"></div></div>
+      <div class="rng"><input type="range" id="sZen" min="-25" max="25" step="0.1"></div>
+      <div class="poles"><span>Nadir</span><span>Plane</span><span>Zenith</span></div>
+    </div>
+
+    <h2>Contact vector</h2>
+    <p class="note">Direction of travel, measured in the same frame as bearing.</p>
+    <div class="ctl f-vec">
+      <div class="ctl-head"><label for="sVb">Vector bearing</label>
+        <div class="val"><span id="pVb"></span><input type="number" id="nVb" min="0" max="359" step="1" aria-label="Vector bearing in degrees"></div></div>
+      <div class="rng"><input type="range" id="sVb" min="0" max="359" step="1"></div>
+      <div class="poles"><span>000 Line</span><span>090 Gale, 180 Wake</span><span>270 Lee, 359</span></div>
+    </div>
+    <div class="ctl centered f-vec">
+      <div class="ctl-head"><label for="sVe">Vector elevation</label>
+        <div class="val"><span id="pVe"></span><input type="number" id="nVe" min="-90" max="90" step="1" aria-label="Vector elevation in degrees"></div></div>
+      <div class="rng"><input type="range" id="sVe" min="-90" max="90" step="1"></div>
+      <div class="poles"><span>Nad −90°</span><span>Plane</span><span>Zen +90°</span></div>
+    </div>
+
+    <h2>Contact identity</h2>
+    <select id="ident" aria-label="Contact identity">
+      <option>Bandit</option><option>Hostile</option><option>Devil</option><option>Bogey</option>
+      <option>Unknown</option><option>Ghost</option><option>Boil</option><option>Friendly</option><option>Saint</option>
+    </select>
+
+    <h2>Reading from the Datum</h2>
+    <dl class="read">
+      <dt>Range</dt><dd id="rRange"></dd>
+      <dt>Range band</dt><dd id="rBand"></dd>
+      <dt>Bearing</dt><dd id="rBear"></dd>
+      <dt>Elevation</dt><dd id="rElev"></dd>
+      <dt>Vector</dt><dd id="rVec"></dd>
+      <dt>Status</dt><dd id="rStat"></dd>
+    </dl>
+
+    <button type="button" class="reset" id="reset">Reset contact</button>
+  </aside>
+</div>
+
+<script type="module">
+import * as T from 'three';
+import { OrbitControls } from '../vendor/three/addons/controls/OrbitControls.js';
+const THREE = { ...T, OrbitControls };
+(function(){
+"use strict";
+
+/* ===== Frame conventions =====
+   Frame axes:   Line (+) / Wake (−), Gale (+) / Lee (−), Zenith (+) / Nadir (−)
+   World mapping: x = Gale, y = Zenith, z = −Line  (Line points into the scene)
+   Bearing: 000 Line, clockwise seen from Zenith: 090 Gale, 180 Wake, 270 Lee. */
+
+const R = 10;          // world radius of the combat plane
+const MAX = 25;        // slider extent in plot units
+const K = R / MAX;
+const DEG = Math.PI / 180;
+
+const UNITS = {
+  miles: { one: "mile", many: "miles", miles: 1 },
+  cents: { one: "cent", many: "cents", miles: 100 },
+  myria: { one: "myr",  many: "myria", miles: 10000 },
+  megs:  { one: "meg",  many: "megs",  miles: 1000000 }
+};
+const DEFAULTS = { line: 12, gale: 3, zen: 0.8, vb: 225, ve: 0, unit: "myria", id: "Bandit" };
+const state = Object.assign({}, DEFAULTS);
+
+const DIRS8 = ["Line","Line-Gale","Gale","Wake-Gale","Wake","Wake-Lee","Lee","Line-Lee"];
+
+/* ---------- spoken numbers ---------- */
+const ONES = ["zero","one","two","three","four","five","six","seven","eight","nine","ten","eleven","twelve",
+  "thirteen","fourteen","fifteen","sixteen","seventeen","eighteen","nineteen"];
+const TENS = ["","","twenty","thirty","forty","fifty","sixty","seventy","eighty","ninety"];
+function intWords(n){
+  if (n < 20) return ONES[n];
+  if (n < 100){ const t = Math.floor(n/10), o = n%10; return TENS[t] + (o ? "-" + ONES[o] : ""); }
+  if (n < 1000){ const h = Math.floor(n/100), r = n%100; return ONES[h] + " hundred" + (r ? " " + intWords(r) : ""); }
+  return String(n);
+}
+function spokenNum(v){
+  const t = Math.round(v*10);
+  const i = Math.floor(t/10), d = t%10;
+  if (i === 0 && d > 0) return "point-" + ONES[d];
+  return intWords(i) + (d ? "-point-" + ONES[d] : "");
+}
+function digits(n, len){ return String(n).padStart(len,"0").split("").map(c => ONES[+c]).join("-"); }
+function pad(n, len){ return String(n).padStart(len,"0"); }
+function unitWord(v){ const u = UNITS[state.unit]; return Math.round(v*10)/10 <= 1 ? u.one : u.many; }
+function fmt(v){ return (Math.round(v*10)/10).toFixed(1); }
+function cap(s){ return s.charAt(0).toUpperCase() + s.slice(1); }
+
+/* ---------- frame math ---------- */
+function toWorld(l, g, z){ return new THREE.Vector3(g*K, z*K, -l*K); }
+function dirWorld(bDeg, eDeg){
+  const b = bDeg*DEG, e = eDeg*DEG;
+  return new THREE.Vector3(Math.cos(e)*Math.sin(b), Math.sin(e), -Math.cos(e)*Math.cos(b));
+}
+function bearingOf(l, g){
+  let b = Math.round(Math.atan2(g, l)/DEG);
+  return ((b % 360) + 360) % 360;
+}
+function dirWord(b){ return DIRS8[Math.round(b/45) % 8]; }
+function elevPhrase(e, short){
+  if (e === 0) return "plane";
+  return e > 0 ? (short ? "Zen " : "Zen plus ") + digits(e,2) : (short ? "Nad " : "Nad minus ") + digits(-e,2);
+}
+function elevText(e){ return e === 0 ? "Plane 0°" : (e > 0 ? "Zen +" + e + "°" : "Nad −" + (-e) + "°"); }
+function vectorWord(b, e){
+  const ae = Math.abs(e);
+  if (ae >= 70) return e > 0 ? "Zen" : "Nad";
+  const w = dirWord(b);
+  if (ae >= 20) return w + "-" + (e > 0 ? "Zen" : "Nad");
+  return w;
+}
+function rangeBand(miles){
+  if (miles <= 10) return "Hand range";
+  if (miles <= 100) return "Close range";
+  if (miles <= 10000) return "Screen range";
+  if (miles <= 1000000) return "Fleet range";
+  return "System range";
+}
+
+/* ---------- three.js scene ---------- */
+const canvas = document.getElementById("c");
+const stage = document.getElementById("stage");
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(42, 1, 0.1, 600);
+const controls = new THREE.OrbitControls(camera, canvas);
+controls.enableDamping = true;
+controls.dampingFactor = 0.08;
+controls.minDistance = 6;
+controls.maxDistance = 70;
+controls.target.set(0, 0, 0);
+
+scene.add(new THREE.AmbientLight(0xffffff, 0.45*Math.PI));
+const sun = new THREE.DirectionalLight(0xffffff, 0.7*Math.PI);
+sun.position.set(6, 12, 8);
+scene.add(sun);
+const rim = new THREE.DirectionalLight(0xffffff, 0.35*Math.PI);
+rim.position.set(-8, 4, -10);
+scene.add(rim);
+
+const mats = {
+  line: new THREE.MeshBasicMaterial(),
+  lineDim: new THREE.MeshBasicMaterial({ transparent: true, opacity: 0.45 }),
+  gale: new THREE.MeshBasicMaterial(),
+  galeDim: new THREE.MeshBasicMaterial({ transparent: true, opacity: 0.45 }),
+  zen: new THREE.MeshBasicMaterial(),
+  zenDim: new THREE.MeshBasicMaterial({ transparent: true, opacity: 0.45 }),
+  gridLine: new THREE.LineBasicMaterial({ transparent: true, opacity: 0.55 }),
+  gridFaint: new THREE.LineBasicMaterial({ transparent: true, opacity: 0.25 }),
+  plane: new THREE.MeshBasicMaterial({ transparent: true, opacity: 0.07, side: THREE.DoubleSide, depthWrite: false }),
+  datum: new THREE.MeshLambertMaterial(),
+  datumEdge: new THREE.LineBasicMaterial(),
+  gilt: new THREE.MeshLambertMaterial(),
+  contact: new THREE.MeshLambertMaterial(),
+  vector: new THREE.MeshBasicMaterial(),
+  drop: new THREE.LineDashedMaterial({ dashSize: 0.28, gapSize: 0.2 }),
+  range: new THREE.LineDashedMaterial({ dashSize: 0.22, gapSize: 0.22, transparent: true, opacity: 0.8 }),
+  bearRay: new THREE.LineBasicMaterial({ transparent: true, opacity: 0.8 }),
+  bearArc: new THREE.LineBasicMaterial(),
+  elevArc: new THREE.LineBasicMaterial(),
+  foot: new THREE.LineBasicMaterial()
+};
+
+function makeArrow(len, rad, headLen, headRad, mat){
+  const g = new THREE.Group();
+  const shaft = new THREE.Mesh(new THREE.CylinderGeometry(rad, rad, len - headLen, 12), mat);
+  shaft.position.y = (len - headLen) / 2;
+  const head = new THREE.Mesh(new THREE.ConeGeometry(headRad, headLen, 20), mat);
+  head.position.y = len - headLen / 2;
+  g.add(shaft, head);
+  return g;
+}
+const UP = new THREE.Vector3(0, 1, 0);
+function orient(obj, dir){ obj.quaternion.setFromUnitVectors(UP, dir.clone().normalize()); }
+
+/* axes */
+const AX = R * 1.12;
+[
+  [new THREE.Vector3(0,0,-1), mats.line],  [new THREE.Vector3(0,0,1), mats.lineDim],
+  [new THREE.Vector3(1,0,0),  mats.gale],  [new THREE.Vector3(-1,0,0), mats.galeDim],
+  [new THREE.Vector3(0,1,0),  mats.zen],   [new THREE.Vector3(0,-1,0), mats.zenDim]
+].forEach(([d, m]) => {
+  const a = makeArrow(AX, 0.035, 0.55, 0.16, m);
+  orient(a, d);
+  scene.add(a);
+});
+
+/* combat plane */
+const planeDisk = new THREE.Mesh(new THREE.CircleGeometry(R, 96), mats.plane);
+planeDisk.rotation.x = -Math.PI / 2;
+scene.add(planeDisk);
+function circlePts(r, n){
+  const p = [];
+  for (let i = 0; i <= n; i++){ const t = i / n * Math.PI * 2; p.push(new THREE.Vector3(Math.sin(t)*r, 0, -Math.cos(t)*r)); }
+  return p;
+}
+[0.25, 0.5, 0.75, 1].forEach(k => {
+  scene.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(circlePts(R*k, 128)), k === 1 ? mats.gridLine : mats.gridFaint));
+});
+const tickPts = [];
+for (let deg = 0; deg < 360; deg += 5){
+  const major = deg % 45 === 0, mid = deg % 15 === 0;
+  const r1 = R, r2 = R * (major ? 1.06 : mid ? 1.035 : 1.015);
+  const t = deg * DEG;
+  tickPts.push(new THREE.Vector3(Math.sin(t)*r1, 0, -Math.cos(t)*r1), new THREE.Vector3(Math.sin(t)*r2, 0, -Math.cos(t)*r2));
+  if (major && deg % 90 !== 0){
+    tickPts.push(new THREE.Vector3(0,0,0), new THREE.Vector3(Math.sin(t)*R, 0, -Math.cos(t)*R));
+  }
+}
+scene.add(new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(tickPts), mats.gridFaint));
+
+/* Datum: fixed rectangular prism with a Line-facing arrow on its top */
+const DW = 1.0, DH = 0.5, DL = 2.2;
+const datumGeo = new THREE.BoxGeometry(DW, DH, DL);
+const datum = new THREE.Mesh(datumGeo, mats.datum);
+scene.add(datum);
+scene.add(new THREE.LineSegments(new THREE.EdgesGeometry(datumGeo), mats.datumEdge));
+const arrowShape = new THREE.Shape();
+arrowShape.moveTo(-0.13, -0.85);
+arrowShape.lineTo(0.13, -0.85);
+arrowShape.lineTo(0.13, 0.2);
+arrowShape.lineTo(0.36, 0.2);
+arrowShape.lineTo(0, 0.95);
+arrowShape.lineTo(-0.36, 0.2);
+arrowShape.lineTo(-0.13, 0.2);
+arrowShape.closePath();
+const datumArrow = new THREE.Mesh(new THREE.ExtrudeGeometry(arrowShape, { depth: 0.1, bevelEnabled: false }), mats.gilt);
+datumArrow.rotation.x = -Math.PI / 2;   // shape +Y → world −Z (Line); extrusion → world +Y
+datumArrow.position.y = DH / 2 + 0.002;
+scene.add(datumArrow);
+
+/* contact and its geometry */
+const contact = new THREE.Mesh(new THREE.OctahedronGeometry(0.32), mats.contact);
+scene.add(contact);
+const vectorArrow = makeArrow(R * 0.32, 0.05, 0.5, 0.17, mats.vector);
+scene.add(vectorArrow);
+function dynLine(mat){ const l = new THREE.Line(new THREE.BufferGeometry(), mat); scene.add(l); return l; }
+const dropLine = dynLine(mats.drop);
+const rangeLine = dynLine(mats.range);
+const bearRay = dynLine(mats.bearRay);
+const bearArc = dynLine(mats.bearArc);
+const elevArc = dynLine(mats.elevArc);
+const footRing = dynLine(mats.foot);
+function setLine(line, pts, dashed){
+  line.geometry.dispose();
+  line.geometry = new THREE.BufferGeometry().setFromPoints(pts);
+  if (dashed) line.computeLineDistances();
+}
+
+/* ---------- labels ---------- */
+const labelLayer = document.getElementById("labels");
+const labels = [];
+function addLabel(html, pos, cls, avoidCenter){
+  const el = document.createElement("div");
+  el.className = "lbl " + (cls || "");
+  el.innerHTML = html;
+  labelLayer.appendChild(el);
+  const L = { el, pos: pos.clone(), visible: true, avoidCenter: !!avoidCenter };
+  labels.push(L);
+  return L;
+}
+const LR = R * 1.24;
+addLabel("Line<small>000</small>", new THREE.Vector3(0,0,-LR), "axis c-line");
+addLabel("Wake<small>180</small>", new THREE.Vector3(0,0,LR), "axis c-line");
+addLabel("Gale<small>090</small>", new THREE.Vector3(LR,0,0), "axis c-gale");
+addLabel("Lee<small>270</small>", new THREE.Vector3(-LR,0,0), "axis c-gale");
+addLabel("Zenith<small>Zen</small>", new THREE.Vector3(0,AX+0.9,0), "axis c-zen", true);
+addLabel("Nadir<small>Nad</small>", new THREE.Vector3(0,-AX-0.9,0), "axis c-zen", true);
+[45,135,225,315].forEach(d => {
+  const t = d*DEG, r = R*1.15;
+  addLabel(pad(d,3) + " " + DIRS8[d/45], new THREE.Vector3(Math.sin(t)*r, 0, -Math.cos(t)*r), "ring");
+});
+const ringLabels = [0.25,0.5,0.75,1].map(k => {
+  const t = 112.5*DEG;
+  return { k, L: addLabel("", new THREE.Vector3(Math.sin(t)*R*k, 0, -Math.cos(t)*R*k), "ring") };
+});
+const bearLabel = addLabel("", new THREE.Vector3(), "arc c-gale");
+const elevLabel = addLabel("", new THREE.Vector3(), "arc c-zen");
+const contactLabel = addLabel("", new THREE.Vector3(), "contact");
+addLabel("Datum", new THREE.Vector3(0, -DH/2 - 0.45, DL/2 + 0.2), "ring");
+
+const tmp = new THREE.Vector3();
+function updateLabels(){
+  const w = stage.clientWidth, h = stage.clientHeight;
+  tmp.set(0,0,0).project(camera);
+  const ox = (tmp.x + 1) / 2 * w, oy = (1 - tmp.y) / 2 * h;
+  for (const L of labels){
+    if (!L.visible){ L.el.style.display = "none"; continue; }
+    tmp.copy(L.pos).project(camera);
+    if (tmp.z > 1 || tmp.z < -1){ L.el.style.display = "none"; continue; }
+    L.el.style.display = "";
+    const x = (tmp.x + 1) / 2 * w, y = (1 - tmp.y) / 2 * h;
+    if (L.avoidCenter && Math.hypot(x - ox, y - oy) < 70){ L.el.style.display = "none"; continue; }
+    L.el.style.left = x + "px";
+    L.el.style.top = y + "px";
+  }
+}
+
+/* ---------- theme ---------- */
+function cssVar(n){ return getComputedStyle(document.documentElement).getPropertyValue(n).trim(); }
+function applyTheme(){
+  scene.background = new THREE.Color(cssVar("--scene"));
+  const line = cssVar("--line-c"), gale = cssVar("--gale-c"), zen = cssVar("--zen-c"),
+        grid = cssVar("--grid"), con = cssVar("--contact-c"), dat = cssVar("--datum-c"), muted = cssVar("--muted");
+  mats.line.color.set(line); mats.lineDim.color.set(line);
+  mats.gale.color.set(gale); mats.galeDim.color.set(gale);
+  mats.zen.color.set(zen); mats.zenDim.color.set(zen);
+  mats.gridLine.color.set(grid); mats.gridFaint.color.set(grid); mats.plane.color.set(grid);
+  mats.datum.color.set(dat); mats.datumEdge.color.set(line);
+  mats.gilt.color.set(line); mats.gilt.emissive.set(line); mats.gilt.emissiveIntensity = 0.45;
+  mats.contact.color.set(con); mats.contact.emissive.set(con); mats.contact.emissiveIntensity = 0.45;
+  mats.vector.color.set(con);
+  mats.drop.color.set(zen); mats.elevArc.color.set(zen);
+  mats.bearRay.color.set(gale); mats.bearArc.color.set(gale);
+  mats.range.color.set(muted); mats.foot.color.set(zen);
+}
+applyTheme();
+window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", applyTheme);
+new MutationObserver(applyTheme).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+
+/* ---------- controls ---------- */
+const ctl = {};
+["Line","Gale","Zen","Vb","Ve"].forEach(k => {
+  ctl[k] = { s: document.getElementById("s"+k), n: document.getElementById("n"+k), p: document.getElementById("p"+k) };
+});
+const keyMap = { Line: "line", Gale: "gale", Zen: "zen", Vb: "vb", Ve: "ve" };
+
+function paint(input, centered){
+  const min = +input.min, max = +input.max, v = +input.value;
+  const pct = x => (x - min) / (max - min) * 100;
+  let a, b;
+  if (centered){ a = Math.min(pct(0), pct(v)); b = Math.max(pct(0), pct(v)); }
+  else { a = 0; b = pct(v); }
+  input.style.setProperty("--a", a + "%");
+  input.style.setProperty("--b", b + "%");
+}
+function poleText(k, v){
+  const a = Math.abs(v);
+  if (k === "Line") return a < 0.05 ? "On Datum" : (v > 0 ? "Line" : "Wake");
+  if (k === "Gale") return a < 0.05 ? "On Datum" : (v > 0 ? "Gale" : "Lee");
+  if (k === "Zen")  return a < 0.05 ? "Plane" : (v > 0 ? "Zen" : "Nad");
+  if (k === "Vb")   return dirWord(v);
+  if (k === "Ve")   return v === 0 ? "Plane" : (v > 0 ? "Zen" : "Nad");
+}
+function syncControls(){
+  for (const k in ctl){
+    const v = state[keyMap[k]];
+    ctl[k].s.value = v;
+    ctl[k].n.value = (k === "Vb" || k === "Ve") ? v : fmt(v);
+    ctl[k].p.textContent = poleText(k, v);
+    paint(ctl[k].s, k !== "Vb");
+  }
+  document.getElementById("ident").value = state.id;
+  document.querySelectorAll(".seg button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.unit === state.unit)));
+}
+for (const k in ctl){
+  const isAngle = (k === "Vb" || k === "Ve");
+  ctl[k].s.addEventListener("input", () => { state[keyMap[k]] = +ctl[k].s.value; syncControls(); update(); });
+  ctl[k].n.addEventListener("change", () => {
+    let v = parseFloat(ctl[k].n.value);
+    if (!isFinite(v)) v = state[keyMap[k]];
+    if (k === "Vb") v = ((Math.round(v) % 360) + 360) % 360;
+    else v = Math.max(+ctl[k].s.min, Math.min(+ctl[k].s.max, isAngle ? Math.round(v) : Math.round(v*10)/10));
+    state[keyMap[k]] = v; syncControls(); update();
+  });
+}
+document.getElementById("ident").addEventListener("change", e => { state.id = e.target.value; update(); });
+document.querySelectorAll(".seg button").forEach(b => b.addEventListener("click", () => { state.unit = b.dataset.unit; syncControls(); update(); }));
+document.getElementById("reset").addEventListener("click", () => { Object.assign(state, DEFAULTS); syncControls(); update(); });
+
+/* ---------- update ---------- */
+function arcPts(fn, a0, a1, r){
+  const n = Math.max(8, Math.ceil(Math.abs(a1 - a0) / 3));
+  const p = [];
+  for (let i = 0; i <= n; i++) p.push(fn(a0 + (a1 - a0) * i / n, r));
+  return p;
+}
+function update(){
+  const { line: l, gale: g, zen: z, vb, ve } = state;
+  const u = UNITS[state.unit];
+  const pos = toWorld(l, g, z);
+  const horiz = Math.hypot(l, g);
+  const range = Math.hypot(l, g, z);
+  const atDatum = range < 0.05;
+
+  const b = bearingOf(l, g);
+  const e = Math.round(Math.atan2(z, horiz) / DEG);
+  const vdir = dirWorld(vb, ve);
+
+  contact.position.copy(pos);
+  vectorArrow.position.copy(pos);
+  orient(vectorArrow, vdir);
+  contact.visible = vectorArrow.visible = !atDatum;
+
+  const foot = new THREE.Vector3(pos.x, 0, pos.z);
+  setLine(dropLine, [pos, foot], true);
+  setLine(rangeLine, [new THREE.Vector3(), pos], true);
+  setLine(bearRay, [new THREE.Vector3(), foot], false);
+  setLine(footRing, circlePts(0.22, 24).map(p => p.add(foot)), false);
+  dropLine.visible = Math.abs(z) > 0.05;
+  bearRay.visible = footRing.visible = horiz > 0.05;
+  rangeLine.visible = !atDatum;
+
+  const rb = 2.4;
+  const hasBearing = horiz > 0.05;
+  if (hasBearing && b !== 0){
+    setLine(bearArc, arcPts((a, r) => new THREE.Vector3(Math.sin(a*DEG)*r, 0.01, -Math.cos(a*DEG)*r), 0, b, rb), false);
+    bearArc.visible = true;
+  } else bearArc.visible = false;
+  const midB = (hasBearing ? b : 0) / 2 * DEG;
+  bearLabel.pos.set(Math.sin(midB)*(rb+0.6), 0, -Math.cos(midB)*(rb+0.6));
+  bearLabel.el.textContent = pad(b,3);
+  bearLabel.visible = hasBearing;
+
+  const re = 3.4, bR = b*DEG;
+  if (e !== 0 && !atDatum){
+    setLine(elevArc, arcPts((a, r) => new THREE.Vector3(Math.sin(bR)*Math.cos(a*DEG)*r, Math.sin(a*DEG)*r, -Math.cos(bR)*Math.cos(a*DEG)*r), 0, e, re), false);
+    elevArc.visible = true;
+    const m = e/2*DEG;
+    elevLabel.pos.set(Math.sin(bR)*Math.cos(m)*(re+0.55), Math.sin(m)*(re+0.55), -Math.cos(bR)*Math.cos(m)*(re+0.55));
+    elevLabel.el.textContent = (e > 0 ? "Zen +" : "Nad −") + Math.abs(e) + "°";
+    elevLabel.visible = true;
+  } else { elevArc.visible = false; elevLabel.visible = false; }
+
+  contactLabel.pos.copy(pos);
+  contactLabel.el.textContent = state.id;
+  contactLabel.visible = !atDatum;
+
+  ringLabels.forEach(({ k, L }) => { L.el.textContent = fmt(MAX*k).replace(/\.0$/,"") + " " + u.many; });
+
+  /* status from geometry: angle between the vector and the line back to the Datum */
+  let status = "";
+  const friendly = state.id === "Friendly" || state.id === "Saint";
+  if (!atDatum){
+    const toDatum = pos.clone().negate().normalize();
+    const ang = Math.acos(Math.max(-1, Math.min(1, vdir.dot(toDatum)))) / DEG;
+    if (ang < 30) status = friendly ? "closing" : "hot, closing";
+    else if (ang < 75) status = "closing";
+    else if (ang <= 105) status = "crossing";
+    else status = friendly ? "opening" : "cold, opening";
+  }
+
+  const rangeMiles = range * u.miles;
+  const vecW = vectorWord(vb, ve);
+
+  document.getElementById("rRange").textContent = fmt(range) + " " + (Math.round(range*10)/10 <= 1 ? u.one : u.many);
+  document.getElementById("rBand").textContent = atDatum ? "On Datum" : rangeBand(rangeMiles);
+  document.getElementById("rBear").textContent = hasBearing ? pad(b,3) + "  (" + dirWord(b) + ")" : "None, directly " + (z > 0 ? "Zenith" : "Nadir");
+  document.getElementById("rElev").textContent = atDatum ? "None" : elevText(e);
+  document.getElementById("rVec").textContent = pad(vb,3) + ", " + elevText(ve) + "  (" + vecW + ")";
+  document.getElementById("rStat").textContent = atDatum ? "On Datum" : cap(status);
+
+  const callFull = document.getElementById("callFull");
+  const callShort = document.getElementById("callShort");
+  const callGrid = document.getElementById("callGrid");
+  if (atDatum){
+    callFull.textContent = "“Contact on the Datum. No bearing.”";
+    callShort.textContent = "No call.";
+    callGrid.textContent = "Datum grid zero.";
+    return;
+  }
+  const rs = spokenNum(range) + " " + unitWord(range);
+  const bearSpoken = hasBearing ? "bearing " + digits(b,3) : "no bearing";
+  callFull.textContent = "“" + state.id + ", one contact, range " + rs + ", " + bearSpoken + ", " +
+    elevPhrase(e, false) + ", vector " + vecW + ", " + status + ".”";
+  const shortStatus = status.split(", ")[0];
+  callShort.textContent = "“" + state.id + ", " + rs + ", " + (hasBearing ? digits(b,3) : "no bearing") + ", " +
+    elevPhrase(e, true) + ", " + shortStatus + ".”";
+
+  const parts = [];
+  if (Math.abs(l) >= 0.05) parts.push((l > 0 ? "Line " : "Wake ") + spokenNum(Math.abs(l)) + " " + unitWord(Math.abs(l)));
+  if (Math.abs(g) >= 0.05) parts.push((g > 0 ? "Gale " : "Lee ") + spokenNum(Math.abs(g)) + " " + unitWord(Math.abs(g)));
+  if (Math.abs(z) >= 0.05) parts.push((z > 0 ? "Zen " : "Nad ") + spokenNum(Math.abs(z)) + " " + unitWord(Math.abs(z)));
+  callGrid.textContent = "“Target position: " + parts.join(", ") + ".”";
+}
+
+/* ---------- camera views ---------- */
+const VIEWS = {
+  oblique: new THREE.Vector3(R*1.25, R*1.3, R*2.3),
+  zenith:  new THREE.Vector3(0, R*3.3, 0.001),
+  wake:    new THREE.Vector3(0, R*0.4, R*3.0),
+  gale:    new THREE.Vector3(R*3.0, R*0.4, 0)
+};
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+let tween = null;
+function goView(name){
+  document.querySelectorAll(".views button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.view === name)));
+  const to = VIEWS[name].clone();
+  if (reduceMotion){ camera.position.copy(to); controls.target.set(0,0,0); return; }
+  tween = { from: camera.position.clone(), fromT: controls.target.clone(), to, t0: performance.now(), dur: 650 };
+}
+document.querySelectorAll(".views button").forEach(b => b.addEventListener("click", () => goView(b.dataset.view)));
+controls.addEventListener("start", () => {
+  tween = null;
+  document.querySelectorAll(".views button").forEach(b => b.setAttribute("aria-pressed", "false"));
+});
+camera.position.copy(VIEWS.oblique);
+
+/* ---------- sizing and loop ---------- */
+function resize(){
+  const w = stage.clientWidth, h = stage.clientHeight;
+  if (!w || !h) return;
+  renderer.setSize(w, h, false);
+  camera.aspect = w / h;
+  camera.fov = w < h ? 58 : 42;
+  const callH = document.getElementById("call").offsetHeight || 0;
+  camera.setViewOffset(w, h, 0, Math.round(callH * 0.42), w, h);
+  camera.updateProjectionMatrix();
+}
+const ro = new ResizeObserver(resize); ro.observe(stage); ro.observe(document.getElementById("call"));
+resize();
+
+function frame(now){
+  if (tween){
+    let k = Math.min(1, (now - tween.t0) / tween.dur);
+    k = k < 0.5 ? 2*k*k : 1 - Math.pow(-2*k + 2, 2) / 2;
+    camera.position.lerpVectors(tween.from, tween.to, k);
+    controls.target.lerpVectors(tween.fromT, new THREE.Vector3(), k);
+    if (k >= 1) tween = null;
+  }
+  controls.update();
+  renderer.render(scene, camera);
+  updateLabels();
+  requestAnimationFrame(frame);
+}
+
+syncControls();
+update();
+requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>

@@ -22,19 +22,19 @@ source: "The Final Crusade worldbuilding document"
 
 - Larger ships (Michael) get proportionally larger absolute tunnels but are *more* at risk, because any rotation along their length risks hitting the walls.
 
-- Heading at rupture fixes the Guide Anchor on the same vector; weaving is technically possible but tactically pointless.
+- Heading at rupture fixes the Guide Anchor on the same vector. Weaving is technically possible but tactically pointless.
 
 - Any other vessels that come within the 5000/1000-foot boundary may be seen as ghosts or shadows but cannot be interacted with. Visual scanners may detect them, but no other scanner will show a reading. 
 
 ## Travel, Edges, and Legs
-- Time in Paraspace drives exponential speed; all ships share the same curve.
+- Time in Paraspace drives exponential speed, and all ships share the same curve.
 
 - Practical legs: seconds (microjumps) to minutes/hours (cross-galactic burns), with ~3 hours as a “long but sane” ceiling before you start flirting with risk.
 
-- The universal edge is direction-dependent; you can go farther when crossing the center than when sprinting from the center to the rim. Hitting the edge of the universe will cause collision with a Paraspace edge without a valid realspace endpoint resulting in Dimensional Shear, though this is not a practical concern.
+- The universal edge is direction-dependent, so you can go farther when crossing the center than when sprinting from the center to the rim. Hitting the edge of the universe would mean striking a Paraspace edge with no valid realspace endpoint, causing Dimensional Shear, though this is not a practical concern.
 
 ## Navigation and Aborts
-- Drives compute vector and duration from destination; the Guide Anchor is perfectly reliable unless sabotaged (e.g., no second pulse).
+- Drives compute vector and duration from destination, and the Guide Anchor is perfectly reliable unless sabotaged (e.g., no second pulse).
 
 - Early aborts produce mathematically perfect positions for the *new* time, just closer than originally planned. The risk isn’t math but what’s actually *there* in realspace.
 
@@ -49,7 +49,7 @@ source: "The Final Crusade worldbuilding document"
 
 - Inverted fields can pull ships out only along very specific vectors and are reserved for rare, major operations and require immense intelligence to pull off.
 
-- You can’t realistically use them as “safety nets”; alignment requirements make that essentially impossible.
+- You can’t realistically use them as “safety nets,” because alignment requirements make that essentially impossible.
 
 ## Dimensional Shear Events and Debris
 - Colliding with the Paraspace “walls, floor, or ceiling” results in a Dimensional Shear Event in which the ship (or object) is torn apart by dimensional forces and ejected into realspace.
@@ -58,30 +58,30 @@ source: "The Final Crusade worldbuilding document"
 
 - Touching a shimmering piece results in death and “infection.” The subject, human or technological, takes on the same shimmering effect.
 
-- Contact contamination propagates through matter regardless of biology; drones and hardware are not safe.
+- Contact contamination propagates through matter regardless of biology, so drones and hardware are not safe.
 
-- Shimmering fragments have broad sensor anomalies; they’re easy to spot and universally understood as “do not touch.” Rescue is attempted only when there is a plausible chance of uncontaminated sections.
+- Shimmering fragments have broad sensor anomalies, which makes them easy to spot and universally understood as “do not touch.” Rescue is attempted only when there is a plausible chance of uncontaminated sections.
 
 ## Human Perception and Bobbers
-- Only *direct, unshielded* visual exposure to the live Paraspace lights and guide anchor has effect; recorded or transmitted views are safe.
+- Only *direct, unshielded* visual exposure to the live Paraspace lights and guide anchor has any effect, and recorded or transmitted views are safe.
 
 - Each person has a stable response type (pain, euphoria, peace, attraction, madness). Bobbers are those with addictive/positive responses who seek repeat exposure.
 
 - Testing by deliberate exposure is both theologically and practically forbidden. Prevention is via design and strict procedure (tinted/shuttered viewports, cameras on cheaper ships).
 
 ## Ethics, Theology, and Policy
-- The Kingdom sees bobbers as sinners in need of repentance, not irredeemable monsters. Many careers end voluntarily post-exposure to avoid temptation; some redeemed bobbers return after rigorous scrutiny.
+- The Kingdom sees bobbers as sinners in need of repentance, not irredeemable monsters. Many careers end voluntarily post-exposure to avoid temptation, though some redeemed bobbers return after rigorous scrutiny.
 
-- Church rulings focus on *temptation of the lights*; operational jumping limits are naval-regulation domain.
+- Church rulings focus on *temptation of the lights*, while operational jumping limits belong to naval regulation.
 
-- [[nephilim|Nephilim]] weaponize exposure as torture and memory-wiping; this is known but not widely advertised among civilians to avoid terror.
+- [[nephilim|Nephilim]] weaponize exposure as torture and memory-wiping. This is known but not widely advertised among civilians to avoid terror.
 
 - Nephilim are immune to the effects of the lights.
 
 ## PIP Flares and Defense
 - PIPs or Puncture Induced Paraspace Flares are single-use, kinetic-triggered Paraspace ruptures that use high-energy rounds’ energy to open a flash rupture in Paraspace, denying them a Guide Anchor and subjecting them to a DSE.
 
-- They are reliable against any practical projectile; going “big enough” to punch through a PIP flare is energetically and technologically impossible.
+- They are reliable against any practical projectile, because going “big enough” to punch through a PIP flare is energetically and technologically impossible.
 
 - The Nephilim have no clear counter to PIPs, which are simply brilliantly effective. Their one weakness is energy attacks. Against an energy weapon a PIP is prone to misfire, and when it does it simply fails to function, with no DSE or other effect. Even a PIP that fires properly opens only a small rupture for a brief moment, so it may stop just the first segment of a beam while the rest goes through. The cause is the same Paraspace tie that makes Mourner armor vent energy weapons poorly.
 
@@ -94,6 +94,6 @@ source: "The Final Crusade worldbuilding document"
 
 - Captains plan legs so they have the right *post-exit run-up distance* for deceleration or positioning.
 
-- Fleet jumps are tightly synchronized so no element arrives naked; rare timing errors can strand vanguards into stand-up fights.
+- Fleet jumps are tightly synchronized so no element arrives naked, though rare timing errors can strand vanguards into stand-up fights.
 
 - Every ship of both factions carries sensors, of varying sensitivity and range, that can detect an imminent rupture out of Paraspace. Neither side can predict a jump into Paraspace beyond the flare of energy immediately before it, or perhaps a ship turning to align with its rupture vector.

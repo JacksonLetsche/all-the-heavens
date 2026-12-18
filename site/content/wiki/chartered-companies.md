@@ -1,13 +1,13 @@
 ---
 title: "Chartered Companies"
 category: "The World"
-summary: "Companies predate the Kingdom and run much of its economy. They do not own the great Crown works; they hold charters to run lines inside them, supply them, or do the work around them."
+summary: "Companies predate the Kingdom and run much of its economy. They do not own the great Crown works, but hold charters to run lines inside them, supply them, or do the work around them."
 order: 6
 visibility: "public"
 aliases: ["Chartered Companies","Verloren Corporation"]
 source: "The Final Crusade worldbuilding document"
 ---
-Companies predate the Kingdom and run much of its economy. They do not own the great Crown works; they hold charters to run lines inside them, supply them, or do the work around them.
+Companies predate the Kingdom and run much of its economy. They do not own the great Crown works, but hold charters to run lines inside them, supply them, or do the work around them.
 
 - **Crown works, many hands.** Most of the great forges, foundries, yards and munitions worlds answer to the Core of Industry and Production. Companies lease lines inside them, make components for them, or haul, ring and salvage around them.
 
@@ -17,11 +17,11 @@ Companies predate the Kingdom and run much of its economy. They do not own the g
 
 - **The Charter Code.** Company officers answer to a corporate code a shade lighter than the rules for public office. A Core of Commerce review stands in for the full Sword and Shovel pipeline. Unrepentant immorality or proven corruption, corroborated by two witnesses, still removes an officer.
 
-- **Shares inherit; control doesn’t.** Ownership passes in families, but a son runs the house only after earning it, the same rule the Kingdom applies to office.
+- **Shares inherit but control doesn’t.** Ownership passes in families, but a son runs the house only after earning it, the same rule the Kingdom applies to office.
 
-- **Who leads, who works.** Only men hold leadership roles; women work throughout the houses but do not lead them. Men 18 to 62 are expected to serve, so in wartime houses are led by men past 62 and exempt men, and staffed largely by women, older men and SI automation.
+- **Who leads, who works.** Only men hold leadership roles, though women work throughout the houses but do not lead them. Men 18 to 62 are expected to serve, so in wartime houses are led by men past 62 and exempt men, and staffed largely by women, older men and SI automation.
 
-- **Penalties.** There are no prisons. A guilty house pays fines and restitution and loses its Warrant; its officers face flogging, exile or death. Inquisitors handle collusion, and sabotage and cults are the standing industrial threat, as at Vesta.
+- **Penalties.** There are no prisons, so a guilty house pays fines and restitution and loses its Warrant, and its officers face flogging, exile or death. Inquisitors handle collusion, and sabotage and cults are the standing industrial threat, as at Vesta.
 
 - **Precedent.** The Verloren Corporation, which commissioned *Starship [[starship-adagio|Adagio]]* in 4009, survives into the Kingdom era as its great scrap and salvage house.
 
@@ -95,7 +95,7 @@ Limen’s rival, and the house that sells warmth. Teplo is Russian for warmth, a
 
 - **Makes.** Personal SIs and ship companions built to sit as close under the emotional threshold as the law allows, and some Choir Cores.
 
-- **Ties.** Every Teplo core still carries the legal threshold, and the Core of Intelligence holds its reset and silence keys like any other. Crews and civilians love its cores for how human they feel, which is exactly what worries the Core of Intelligence; it audits Teplo more than any other house. Clara is the warning everyone cites against it, and Limen’s sales pitch is mostly the *Adagio*. Teplo cores sit in some Choirs, usually mixed with Limen’s, but a Choir of Teplo cores alone is rare. It takes personal-SI sales from Zankyo too.
+- **Ties.** Every Teplo core still carries the legal threshold, and the Core of Intelligence holds its reset and silence keys like any other. Crews and civilians love its cores for how human they feel, which is exactly what worries the Core of Intelligence, which audits Teplo more than any other house. Clara is the warning everyone cites against it, and Limen’s sales pitch is mostly the *Adagio*. Teplo cores sit in some Choirs, usually mixed with Limen’s, but a Choir of Teplo cores alone is rare. It takes personal-SI sales from Zankyo too.
 
 - **Logo.** A pulse line that rises toward a straight horizontal rule and stops just beneath it.
 
@@ -153,7 +153,7 @@ A County Cordial house whose name is its trade: the keys that open [[paraspace|P
 
 - **Makes.** Paraspace Rupture Drives and Guide Anchor emitters, Star Dome interdiction arrays for stations, and the denial-field cores for [[warden-class|Warden-class]] ships.
 
-- **Ties.** Its drives can extend and abort runs; the drives that can’t are the backwater kind. It fits Star Domes to Banners, Citadels and Bastions, and supplies Warden field cores to the Telchines, which build the hulls. The Warden motto is *Holding the keys to space*, and Key Ring makes the keys. Its courier drive is the smallest rupture drive built, and shrinking it to fighter size is a problem it has chased for centuries.
+- **Ties.** Its drives can extend and abort runs, and the drives that can’t are the backwater kind. It fits Star Domes to Banners, Citadels and Bastions, and supplies Warden field cores to the Telchines, which build the hulls. The Warden motto is *Holding the keys to space*, and Key Ring makes the keys. Its courier drive is the smallest rupture drive built, and shrinking it to fighter size is a problem it has chased for centuries.
 
 - **Logo.** An angel holding out a key. [[angels-and-paraspace|Angels]] can act in Paraspace but rarely do, so the image reads as quiet oversight of every jump.
 
@@ -177,7 +177,7 @@ Key Ring’s rival at the cheap end. A vector is all its drives need: a heading 
 
 ### Große Handelsliga
 
-The Great Trade League: not one company but a league of shipping houses, on the model of the old Hanseatic League. Member houses keep their own names and hulls; the League sets rates, routes and insurance.
+The Great Trade League: not one company but a league of shipping houses, on the model of the old Hanseatic League. Member houses keep their own names and hulls, while the League sets rates, routes and insurance.
 
 - **Seat.** The Reichlands, Core.
 
@@ -191,7 +191,7 @@ The Great Trade League: not one company but a league of shipping houses, on the 
 
 ### The Artel
 
-The independents. An artel was an old Russian cooperative whose workers shared the work and the take; this one is a cooperative of freighter captains who each own their ship.
+The independents. An artel was an old Russian cooperative whose workers shared the work and the take, and this one is a cooperative of freighter captains who each own their ship.
 
 - **Seat.** The Motherlands, Outer Core.
 
@@ -233,13 +233,13 @@ The liner and charter house most civilians use when they don’t own a ship. Ron
 
 ### The Grey Funnel Line
 
-Rondine’s cheap rival. “Grey Funnel Line” was an old sailors’ nickname for a navy; this line took it as its name, painted its ships grey and cut every frill.
+Rondine’s cheap rival. “Grey Funnel Line” was an old sailors’ nickname for a navy, and this line took it as its name, painted its ships grey and cut every frill.
 
 - **Seat.** Great Espania, Middling, where the bulk of humanity’s worlds lie.
 
 - **Does.** Cheap, crowded liners on short hops between Middling worlds.
 
-- **Ties.** It flies secondhand Ostwerft hulls and new Red Crane ones. It keeps the same rules as Rondine: shuttered viewports, charter vectors filed with the Core of Security, and a chaplain aboard every liner. Rondine sells comfort; Grey Funnel sells seats, and far more of them.
+- **Ties.** It flies secondhand Ostwerft hulls and new Red Crane ones. It keeps the same rules as Rondine: shuttered viewports, charter vectors filed with the Core of Security, and a chaplain aboard every liner. Rondine sells comfort, while Grey Funnel sells seats, and far more of them.
 
 - **Logo.** A single plain grey ship’s funnel, short and squat, with one thin black band at the top and a short curl of smoke.
 
@@ -253,7 +253,7 @@ The post. A cormorant dives, takes its catch and surfaces again, the way the hou
 
 - **Does.** Civil fold-comm traffic, and messenger ships for the far worlds where folds can’t get through.
 
-- **Ties.** The Navy’s Heralds carry the bulk of military fold traffic; Cormorant carries the civil rest. The Stretch is spread thin across colony worlds, so its messenger fleet is the Kingdom’s largest civil one. A misfolded beam is lost for good, so it sends anything important twice by different paths. It carries Atlas’s move notices and posts warnings when an [[mourners|Abaddon]] rupture or a black-hole merger scrambles a region. It also quietly reports what it sees to the Core of Intelligence.
+- **Ties.** The Navy’s Heralds carry the bulk of military fold traffic, and Cormorant carries the civil rest. The Stretch is spread thin across colony worlds, so its messenger fleet is the Kingdom’s largest civil one. A misfolded beam is lost for good, so it sends anything important twice by different paths. It carries Atlas’s move notices and posts warnings when an [[mourners|Abaddon]] rupture or a black-hole merger scrambles a region. It also quietly reports what it sees to the Core of Intelligence.
 
 - **Logo.** A folded letter whose crease lines bend inward like a gravity well, a small star at the center.
 
@@ -283,7 +283,7 @@ The fold-comm hardware house. Plica is Latin for a fold.
 
 - **Makes.** Fold transmitters and receivers, the gravity-folding sets that throw information-dense beams across the galaxy almost instantly.
 
-- **Ties.** Its sets sit in every [[herald-class|Herald-class]] relay and in Cormorant’s civil network. A misfolded beam can’t be recovered, so Plica sells on margins: every set carries the widest allowance for gravitational bodies and fields it can fit. The same gravity folding drives a [[diaconate|Deacon]]’s Shear Blips, but that gear is the Goliath Complex’s; Plica builds only the beams.
+- **Ties.** Its sets sit in every [[herald-class|Herald-class]] relay and in Cormorant’s civil network. A misfolded beam can’t be recovered, so Plica sells on margins: every set carries the widest allowance for gravitational bodies and fields it can fit. The same gravity folding drives a [[diaconate|Deacon]]’s Shear Blips, but that gear is the Goliath Complex’s, and Plica builds only the beams.
 
 - **Logo.** A logomark: two curves bending toward each other until they touch at a single bright point.
 
@@ -293,7 +293,7 @@ The fold-comm hardware house. Plica is Latin for a fold.
 
 ### Preston and Fletcher
 
-Two Eagle Sector families who still split the work. Preston builds the bores. Fletcher, named for the old trade of fitting feathers to arrows, builds the batteries and sights.
+Two Eagle Sector families who still split the work: Preston builds the bores, and Fletcher, named for the old trade of fitting feathers to arrows, builds the batteries and sights.
 
 - **Seat.** The Eagle Sector, Middling.
 
@@ -313,7 +313,7 @@ The big-gun house, and the Eagle Sector’s heaviest hitter.
 
 - **Makes.** The GWE main batteries, turrets and spinal guns of the heavy fleet, plus Rampart spinal batteries and Rope Wall point-defense nodes for stations.
 
-- **Ties.** Its guns fire Bronts rounds and Golgotha crosses, whose waiver rings come from Uhrwerk; Bronts sits in the same sector. A GWE bore field has to be fenced the way a hearth is, so after the engines its barrels are the most carefully certified hardware a warship carries. Castra’s station shells take its Ramparts, and Elmore Sensors feeds its fire control. Preston and Fletcher builds the small guns; Slugger builds nothing a man can carry.
+- **Ties.** Its guns fire Bronts rounds and Golgotha crosses, whose waiver rings come from Uhrwerk, and Bronts sits in the same sector. A GWE bore field has to be fenced the way a hearth is, so after the engines its barrels are the most carefully certified hardware a warship carries. Castra’s station shells take its Ramparts, and Elmore Sensors feeds its fire control. Preston and Fletcher builds the small guns, and Slugger builds nothing a man can carry.
 
 - **Logo.** A triple turret seen muzzle-on, three bores in a row, the center one lit.
 
@@ -397,7 +397,7 @@ A small house with one product. It refined the first skipjack and has never made
 
 - **Seat.** The Victoria Sector, Spokelands.
 
-- **Makes.** Skipjack, the hyper-reactive, hyper-efficient fuel fighters burn in atmosphere. Nothing else.
+- **Makes.** Skipjack, the hyper-reactive, hyper-efficient fuel fighters burn in atmosphere, and nothing else.
 
 - **Ties.** Every Slughorn and Holloway engine that flies in air burns it, switching over when the pilot opens the intakes. Bread-class lifters carry it to carriers and airfields. Losing it would ground every fighter in atmosphere, so the Core of Security guards its refineries far beyond the company’s size.
 
@@ -413,7 +413,7 @@ The Kingdom’s armor builders, from a soldier’s sealed suit to three-story Wa
 
 - **Makes.** Walking Armor, sealed regimental armor, helmets with filters, and sense grenades.
 
-- **Ties.** Basilica-class ships drop its frames from low to mid altitude, with Holloway’s Goose overhead and Slughorn’s Rapiers or Halberds on overwatch. Every soldier’s set is sealed and finished in his regiment’s color, and every helmet carries filters, up to a minute of clean air and a Zankyo SI. Its frames swing the walking-scale Spike against the [[monstrosities|Titans]] that block missiles with sorcery; the Spike itself comes from church-sponsored smiths. Diaconate armor belongs to the Goliath Complex alone.
+- **Ties.** Basilica-class ships drop its frames from low to mid altitude, with Holloway’s Goose overhead and Slughorn’s Rapiers or Halberds on overwatch. Every soldier’s set is sealed and finished in his regiment’s color, and every helmet carries filters, up to a minute of clean air and a Zankyo SI. Its frames swing the walking-scale Spike against the [[monstrosities|Titans]] that block missiles with sorcery, and the Spike itself comes from church-sponsored smiths. Diaconate armor belongs to the Goliath Complex alone.
 
 - **Logo.** A full suit of Walking Armor, helmet removed, hanging from a standard hangar.
 
@@ -437,7 +437,7 @@ The station builders. Castra were Rome’s fortified camps, built in a line alon
 
 ### Dennis Company Homes
 
-The colony builders. Atlas drags a world into the habitable zone; Dennis Company Homes makes it a place people can live.
+The colony builders. Atlas drags a world into the habitable zone, and Dennis Company Homes makes it a place people can live.
 
 - **Seat.** The Frontier Lands, Stretch.
 
@@ -451,7 +451,7 @@ The colony builders. Atlas drags a world into the habitable zone; Dennis Company
 
 ### Ostwerft
 
-The old shipwright, and the house from before the Kingdom. Ostwerft is German for “east yard”; its first yards stood in the East Core.
+The old shipwright, and the house from before the Kingdom. Ostwerft is German for “east yard,” and its first yards stood in the East Core.
 
 - **Seat.** The Reichlands, Core. Founded before the East Core War.
 
@@ -501,7 +501,7 @@ The miners, named for the old German miners’ greeting, *Glück auf!*, a wish t
 
 - **Does.** Mines asteroids, moons and the crusts of extreme worlds for ore and feedstock.
 
-- **Ties.** Dante Prime’s limit is freight, not heat, and Glückauf ore is what Große Handelsliga hauls in. Nordia holds the Kingdom’s most extreme planets, and the richest seams lie on worlds no one else will stand on. It works the worlds too rich to feed whole to a forge; the rest go to Atlas for hauling.
+- **Ties.** Dante Prime’s limit is freight, not heat, and Glückauf ore is what Große Handelsliga hauls in. Nordia holds the Kingdom’s most extreme planets, and the richest seams lie on worlds no one else will stand on. It works the worlds too rich to feed whole to a forge, and the rest go to Atlas for hauling.
 
 - **Logo.** The crossed hammer and pick of the old mining trade over a small, cratered asteroid.
 
@@ -545,7 +545,7 @@ The Grape Cluster’s other great wine house, and Clos de l’Étoile Blanche’
 
 - **Makes.** Wine.
 
-- **Ties.** Nothing industrial, like its rival. The two houses have argued for centuries over who planted the cluster first, and each sends its best bottles to the King’s Table feasts every year to settle it. Officers’ messes take sides.
+- **Ties.** Nothing industrial, like its rival. The two houses have argued for centuries over who planted the cluster first, and each sends its best bottles to the King’s Table feasts every year to settle it, while officers’ messes take sides.
 
 - **Logo.** A tilted wine glass whose wine spills out as white stars.
 

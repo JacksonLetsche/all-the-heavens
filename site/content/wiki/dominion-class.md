@@ -27,7 +27,7 @@ The Dominion Class is the backbone of human planetary assault logistics.
 
 - Sustained deployment cycles
 
-- Lightly armed; relies on escorts and orbital fire support
+- Lightly armed, relying on escorts and orbital fire support
 
 #### B. “Russian Doll” Deployment Architecture
 Dominion vessels function as **mother ships** for dropships:

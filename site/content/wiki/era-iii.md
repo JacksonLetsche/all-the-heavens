@@ -17,8 +17,8 @@ source: "The Final Crusade worldbuilding document"
 ## Theaters
 1. **[[the-reaches|The Stretch]] Theater / [[operation-upriver|Upriver]] Line**
 
-- Retreating but still contested; focus on holding “upstream” systems feeding into the core.
+- Retreating but still contested, with the focus on holding “upstream” systems feeding into the core.
 
 2. **[[stand-at-the-core-approaches|Core Approaches]] Theater**
 
-The line between The Middling and the Outer Core; Nephilim raids begin probing toward it.
+The line between The Middling and the Outer Core, which Nephilim raids begin probing toward it.

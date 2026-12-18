@@ -16,7 +16,7 @@ source: "The Final Crusade worldbuilding document"
 
 - At its core, this faith teaches belief in one supreme creator, rescue from sin through his Son, and a future hope of final justice and restored life to and with that creator.
 
-- **Design note:** The faith closely follows historic Christianity, simplified the way Narnia simplifies it, and stays within Evangelical Reformed Protestant orthodoxy. Only the divine titles, the factions, and the church’s vocabulary shift a shade. Biblical people and places keep their real names (Adam, Noah, Golgotha, Jericho, Goliath, Michael, Gehenna). The account follows the Bible as written up to the Flood; after the Flood it is purposely kept vague.
+- **Design note:** The faith closely follows historic Christianity, simplified the way Narnia simplifies it, and stays within Evangelical Reformed Protestant orthodoxy. Only the divine titles, the factions, and the church’s vocabulary shift a shade. Biblical people and places keep their real names (Adam, Noah, Golgotha, Jericho, Goliath, Michael, Gehenna). The account follows the Bible as written up to the Flood, and after the Flood it is purposely kept vague.
 
 ### 1. The One Throne
 a. The King Beyond the Stars is one God in three Persons, together called **the One Throne** (Rev 22:1: one throne shared by God and the Lamb).
@@ -25,9 +25,9 @@ i. **The King Beyond the Stars**: in the strict sense, the Father.
 
 ii. **The Crown Prince**: the King’s eternal Son, also called the Prince or the Heir. He is fully God and equal with the King, and in time he took on human flesh while remaining fully God.
 
-iii. **The Breath**: formally the Breath of the King; the Holy Spirit. The Holy Text uses a single word for both spirit and breath. The King breathes life into Adam (Gen 2:7), and the risen Prince breathes on his followers (John 20:22).
+iii. **The Breath**: formally the Breath of the King, the Holy Spirit. The Holy Text uses a single word for both spirit and breath. The King breathes life into Adam (Gen 2:7), and the risen Prince breathes on his followers (John 20:22).
 
-b. The three are not three gods, and they are not one Person wearing three roles. The King does not himself become the Prince; he sends his Son.
+b. The three are not three gods, and they are not one Person wearing three roles. The King does not himself become the Prince, but sends his Son.
 
 c. “Prince” names the Son’s relation to the King as Son and Heir, never a lesser rank. The Holy Text calls him Prince of Peace (Isa 9:6) and heir of all things (Heb 1:2), and in the Heir Psalm the King gives his Son the nations as an inheritance (Ps 2). At the Return he is hailed King of Kings (Rev 19:16).
 
@@ -101,9 +101,9 @@ g. **The long age.** Millennia pass, and many wars are fought between the Faithf
 
 h. **The Crisis and the Long Search.** The Return does not come. Theologians go back to the Proclamation and its phrase “all the heavens,” and conclude that a people out there has not yet heard. The Long Search is therefore a missionary expedition first and a military one second. That is why First Contact hits so hard: the Kingdom went looking for lost sheep and found wolves.
 
-i. **The Ruling and the Declaration.** After the Nephilim reject the Word at First Contact and strike human worlds, the [[kingdom-of-the-crown|Bright Council]] rules on what the Nephilim are. Its reasoning rests on Heb 2:16: the Prince came to help Abraham’s offspring, not angels. Because of their demonic fathers, the Nephilim share that rebellion by nature and stand outside redemption, as fallen angels do. The Bright Council does not declare war; under the Kingdom’s separation of church and state, it rules only on whether the sword is lawful. The Lord Regent and High Council declare the Crusade together, the Regent by his order and the Council by the supermajority required for war, as the magistrate who “does not bear the sword in vain” (Rom 13:4). The Crusade is a war waged by the civil government under God, never by the church holding the sword.
+i. **The Ruling and the Declaration.** After the Nephilim reject the Word at First Contact and strike human worlds, the [[kingdom-of-the-crown|Bright Council]] rules on what the Nephilim are. Its reasoning rests on Heb 2:16: the Prince came to help Abraham’s offspring, not angels. Because of their demonic fathers, the Nephilim share that rebellion by nature and stand outside redemption, as fallen angels do. The Bright Council does not declare war. Under the Kingdom’s separation of church and state, it rules only on whether the sword is lawful. The Lord Regent and High Council declare the Crusade together, the Regent by his order and the Council by the supermajority required for war, as the magistrate who “does not bear the sword in vain” (Rom 13:4). The Crusade is a war waged by the civil government under God, never by the church holding the sword.
 
-j. **The Day of the Crown.** 2 Peter 3:8–9 explains the long wait: to the King a day is like a thousand years, and he is not slow but patient. After the Final Battle in 12000, the Prince returns in his Father’s glory as King of Kings, and every knee bows: the Faithful in joy, the Sodden and the demons in defeat. The dead rise bodily and the judgment is held. The Accuser, his demons, and the Sodden are condemned to Gehenna, and the King makes a new heaven and a new earth (Rev 21). The Faithful are not simply gathered away into Heaven; they are raised in resurrected bodies to live with the King on a remade creation.
+j. **The Day of the Crown.** 2 Peter 3:8–9 explains the long wait: to the King a day is like a thousand years, and he is not slow but patient. After the Final Battle in 12000, the Prince returns in his Father’s glory as King of Kings, and every knee bows: the Faithful in joy, the Sodden and the demons in defeat. The dead rise bodily and the judgment is held. The Accuser, his demons, and the Sodden are condemned to Gehenna, and the King makes a new heaven and a new earth (Rev 21). The Faithful are not simply gathered away into Heaven, but raised in resurrected bodies to live with the King on a remade creation.
 
 7. **The Three Passages Behind the Crusade** (in-world renderings)
 
@@ -113,7 +113,7 @@ b. **The Proclamation** (Matt 24:14): “This Word of the Kingdom will be procla
 
 c. **The Bowing** (Phil 2:9–11): “So the King has exalted him and given him the Name above every name, that at the Name of the Prince every knee should bow, in heaven and on earth and under the earth.”
 
-d. “All the heavens” is the key phrase. Whether it means every nation under the sky or literal star-space is exactly what Kingdom scholars argue over. The Holy Text never names the Nephilim; the Kingdom inferred them.
+d. “All the heavens” is the key phrase. Whether it means every nation under the sky or literal star-space is exactly what Kingdom scholars argue over. The Holy Text never names the Nephilim, so the Kingdom inferred them.
 
 e. The Return is triggered by proclamation, not by every soul believing. The Proclamation goes out as a testimony, and the Bowing happens at the Return, including the damned bowing in defeat. The Nephilim heard the Word at First Contact and refused it, and that proclamation stands as testimony against them. What remains is 1 Cor 15:25: the Prince must reign until all his enemies are under his feet.
 
@@ -133,7 +133,7 @@ a. “Gives faith to the dead” expresses Ephesians 2: the King alone makes the
 ### 9. The Church in Practice
 a. **Leadership.** Each congregation is led by a minister and a body of elders, with deacons for works of mercy. Congregations answer to a world assembly, worlds to sector synods, and synods to the Bright Council. The Bright Council guards and confesses doctrine, but it stands under the Holy Text, never over it: councils can err, and the Text cannot. There is no papacy.
 
-b. **No priests.** The Crown Prince is the only mediator between the King and humanity (1 Tim 2:5). Ministers and chaplains preach, teach, and counsel; they do not stand between the Faithful and the King.
+b. **No priests.** The Crown Prince is the only mediator between the King and humanity (1 Tim 2:5). Ministers and chaplains preach, teach, and counsel, but they do not stand between the Faithful and the King.
 
 c. **First Day.** Every world keeps the same First Day by Earth’s Sol week, regardless of local day length. A hub world with a 31-hour rotation and a ship mid-burn keep the same First Day.
 

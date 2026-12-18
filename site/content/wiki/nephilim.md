@@ -48,14 +48,14 @@ source: "The Final Crusade worldbuilding document"
 
 - A justification for eternal rebellion.
 
-- They heard the Word of the Kingdom at First Contact and refused it; the Kingdom holds that proclamation as testimony against them.
+- They heard the Word of the Kingdom at First Contact and refused it, and the Kingdom holds that proclamation as testimony against them.
 
 ## 3. Society and Civilization
 - The Nephilim possess a **centralized civilization**.
 
-- Governed by the **Accuser’s Armorbearers (AA)** as a ruling caste who commune with The Accuser for direction. A demonic theocracy.
+- Governed by the **Accuser’s Armorbearers (AA)** as a ruling caste who commune with The Accuser for direction, making the Nephilim a demonic theocracy.
 
-- They call themselves **the Renowned**, after the “men of renown” of Gen 6:4. In Hebrew the phrase means, literally, “men of the Name.” The Kingdom calls the King the Name; the Nephilim claim the title for themselves.
+- They call themselves **the Renowned**, after the “men of renown” of Gen 6:4. In Hebrew the phrase means, literally, “men of the Name.” The Kingdom calls the King the Name, and the Nephilim claim the title for themselves.
 
 - They speak two languages. **Old Speech** descends from the one language all humans spoke before Babel (Gen 11:1). **Brim**, the language of the demons, is their liturgical and high language.
 
@@ -92,7 +92,7 @@ source: "The Final Crusade worldbuilding document"
 
 - Demons still come down to the most attractive Nephilim women, which keeps the demonic lineage strong. Being chosen is an exceedingly great privilege in Nephilim society.
 
-- Nephilim women are extremely promiscuous; children are raised communally rather than in a nuclear family.
+- Nephilim women are extremely promiscuous, and children are raised communally rather than in a nuclear family.
 
 - Lifespan:
 
@@ -135,7 +135,7 @@ source: "The Final Crusade worldbuilding document"
 
 - **Denial.** A [[warden-class|Warden]]’s denial field cuts the connection and slowly degrades Nephilim creatures, and larger creatures resist the loss better as well. Most stay combat-effective for days, the smallest for less, losing effectiveness over time.
 
-- **Madness.** A creature nearing its insanity mark is either broken down for parts and biomass for a new creature, or emptied of crew, stripped to a skeleton armament, and let loose. Loosing one is rare. A mad creature is completely uncontrollable: it may attack the Nephilim as readily as the Kingdom, or rupture out of the galaxy entirely.
+- **Madness.** A creature nearing its insanity mark is either broken down for parts and biomass for a new creature, or emptied of crew, stripped to a skeleton armament, and let loose, though loosing one is rare. A mad creature is completely uncontrollable: it may attack the Nephilim as readily as the Kingdom, or rupture out of the galaxy entirely.
 
 - **Heat.** Heat is a bigger problem for Mourners than for Kingdom ships, because both their flesh and their systems make copious heat. Mourners carry heat sinks they can open and close, and short-range heat weapons that fire superheated beams as an offensive answer to the problem. Heat disperses quickly, so the beams lose most of their bite beyond about two miles, but Mourners often fire them with no target at all, to vent heat and to deter close-range engagements.
 
@@ -191,7 +191,7 @@ source: "The Final Crusade worldbuilding document"
 - Last, all six Armorbearers together: the one force strong enough to bend orbital mechanics, which is why the war ends on the ground.
 
 ## 11. Military Organization
-- **Strength and cunning.** Rank is taken, not given. A Nephilim rises by strength, challenging a superior to single combat for his place, or by cunning, outmaneuvering or disgracing him. Scheming is legitimate if it succeeds; failure means death.
+- **Strength and cunning.** Rank is taken, not given. A Nephilim rises by strength, challenging a superior to single combat for his place, or by cunning, outmaneuvering or disgracing him. Scheming is legitimate if it succeeds, and failure means death.
 
 - **Recognizing talent.** The Nephilim are smart enough to recognize power when they see it. When a subordinate’s strength is visible enough, promoting him is often the better play, because recognizing and promoting talent looks good to one’s own superiors.
 
@@ -203,7 +203,7 @@ source: "The Final Crusade worldbuilding document"
 
 - **Uninscribed:** a soldier with no deeds yet, so his helmet is unengraved.
 
-- **Inscribed:** a proven soldier whose deeds are engraved on his helmet; second to the Named in a Hand.
+- **Inscribed:** a proven soldier whose deeds are engraved on his helmet, second to the Named in a Hand.
 
 - **Named:** has earned a name, and leads a Hand.
 

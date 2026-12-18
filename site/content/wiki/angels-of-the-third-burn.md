@@ -13,4 +13,4 @@ source: "The Final Crusade worldbuilding document"
 
 - Instead, a strange anomaly in the data accompanies their safe emergence precisely where they are needed to hold the line.
 
-- Officially an unexplained Paraspace anomaly; unofficially widely believed to be angelic or otherwise divine intervention.
+- Officially an unexplained Paraspace anomaly, though it is widely believed to be angelic or otherwise divine intervention.

@@ -26,7 +26,7 @@ Everything the [[nephilim|Nephilim]] wear and carry is built for their six finge
 
 - The tie still enhances the wearer, noticeably but not dramatically. It strengthens his minor sorcery and raises his strength, speed, reaction time, focus, and the like.
 
-- The enhancement depends on the armor’s cohesion. New armor gives the full effect; damaged armor gives less, and badly damaged armor gives none.
+- The enhancement depends on the armor’s cohesion. New armor gives the full effect, damaged armor gives less, and badly damaged armor gives none.
 
 #### Sense of the squad
 - The tie is too weak to share sight or speech, so squads use radios and communicate normally.

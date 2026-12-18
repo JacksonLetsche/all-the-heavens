@@ -1,7 +1,7 @@
 ---
 title: "Assault on Astrea Vulcanus"
 category: "Chronicle"
-summary: "Nephilim assemble a major task force including five Abaddon flagships, their Armorbearers, and supporting Mourners. Kingdom recalls available Michaels; three respond in time: White Raven arrives first via its near-prophetic SI navigation."
+summary: "Nephilim assemble a major task force including five Abaddon flagships, their Armorbearers, and supporting Mourners. Kingdom recalls available Michaels, and three respond in time. White Raven arrives first via its near-prophetic SI navigation."
 order: 1159
 visibility: "public"
 era: "Era IV"
@@ -11,7 +11,7 @@ source: "The Final Crusade worldbuilding document"
 ---
 - [[nephilim|Nephilim]] assemble a major task force including five [[mourners|Abaddon]] flagships, their [[armorbearers|Armorbearers]], and supporting Mourners.
 
-- Kingdom recalls available [[michael-class|Michaels]]; three respond in time:
+- Kingdom recalls available [[michael-class|Michaels]], and three respond in time:
 
 - *White Raven* arrives first via its near-prophetic SI navigation.
 

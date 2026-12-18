@@ -18,4 +18,4 @@ source: "The Final Crusade worldbuilding document"
 
 - Legacy Michaels (Big Iron, Headstone Engine, Wayward Scalpel) provide occasional back-stop support.
 
-- **Tone:** Reactive, sacrificial; the Kingdom is discovering what kind of enemy it faces.
+- **Tone:** Reactive and sacrificial, as the Kingdom discovers what kind of enemy it faces.

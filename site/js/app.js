@@ -52,11 +52,9 @@ const views = {
         <div class="sec-head"><div><h2>The armory</h2><p>Turn, fly and inspect the ships of both navies.</p></div><a class="btn sm" href="#armory">All models</a></div>
         <div class="grid">${S.models.map(m => `<a class="card" href="#armory-${m.id}"><span class="thumb" style="background-image:url(${thumb(m)})"></span><span class="k">${esc(m.faction)} · ${esc(m.scale)}</span><h3>${esc(m.title)}</h3><p>${esc(m.blurb)}</p></a>`).join('')}</div>
       </div></section>
-      <section class="band"><div class="wrap reach">
-        ${reachSVG()}
-        <div><h2>The Reaches</h2><p class="lede">Centred on Earth, Kingdom space is divided into five rings. More than a million worlds; Hub worlds carry 25 billion souls, Nub worlds a few million.</p>
-        <p class="muted ui">Nephilim space lies beyond the Stretch: some 20,000 densely settled worlds, their throneworld Bashan at the heart.</p>
-        <a class="btn sm" href="#wiki-the-reaches">Reaches and territories</a></div>
+      <section class="band"><div class="wrap">
+        <div class="sec-head"><div><h2>The war map</h2><p>The Kingdom of the Crown and the Renowned, with the war’s key systems. Pick an era to see its operations and the front.</p></div><a class="btn sm" href="#wiki-the-reaches">Reaches and territories</a></div>
+        <iframe class="embed map" src="embeds/war-map.html" title="The Final Crusade war map" loading="lazy"></iframe>
       </div></section>
       <section class="band vellum"><div class="wrap">
         <div class="sec-head"><div><h2>Begin here</h2><p>${S.index.length} articles, seeded from the worldbuilding document.</p></div><a class="btn sm" href="#wiki">Browse the wiki</a></div>
@@ -117,6 +115,7 @@ const views = {
         ${meta.summary ? `<p class="lede" style="max-width:52em;margin:0">${esc(meta.summary)}</p>` : ''}
         <div class="meta-row"><span>${Math.max(1, Math.round(words / 230))} min read</span><span>${(a.backlinks || []).length} articles link here</span>${meta.visibility === 'private' ? '<span class="chip">Writer’s bible</span>' : ''}${S.owner ? `<a class="btn sm" href="#edit-${slug}">Edit</a>` : ''}</div>
       </div></section>
+      ${meta.embed ? `<section class="embed-band"><div class="wrap"><iframe class="embed" src="${esc(meta.embed)}" title="${esc(meta.embedTitle || title)}" loading="lazy"></iframe>${meta.embedNote ? `<p class="caption ui">${esc(meta.embedNote)}</p>` : ''}</div></section>` : ''}
       <div class="wrap article">
         <nav class="toc" id="toc"></nav>
         <article class="prose" id="prose">
@@ -374,14 +373,14 @@ const BRAND = `
 <section class="wiki-top band"><div class="wrap"><h1>Brand identity</h1><p class="lede">How All the Heavens looks, sounds and builds. Use this page when making anything for The Final Crusade: covers, trailers, store pages and the site itself.</p></div></section>
 <section class="band"><div class="wrap">
   <h2>The mark</h2>
-  <p style="max-width:44em">A sword held between two raised angel wings. The wings are the heavens and the angels who keep them; the blade is the Crusade, pointing down into the war. Each wing is five swept feathers, the leading feather hooked like a blade. In the wordmark a small pair of the same wings frames the word “the”.</p>
+  <p style="max-width:44em">Two raised angel wings that meet in a point, so the pair reads as a V. Each wing is five swept feathers, the leading feather hooked like a blade. The same wings stand in for the V of HEAVENS in the wordmark.</p>
   <div class="lockups">
-    <div class="lockup wide"><div class="brand" style="transform:scale(1.45)">${document.querySelector('.top .brand')?.innerHTML.replace(/id="w([lr])"/g, 'id="bw$1"').replace(/url\(#w([lr])\)/g, 'url(#bw$1)') || ''}</div></div>
+    <div class="lockup wide"><div class="brand" style="transform:scale(1.45)">${document.querySelector('.top .brand')?.innerHTML.replace(/id="v([mg])"/g, 'id="bv$1"').replace(/url\(#v([mg])\)/g, 'url(#bv$1)') || ''}</div></div>
     <div class="lockup"><img src="assets/mark.svg" width="140" height="140" alt="The mark alone"></div>
     <div class="lockup light"><img src="assets/mark-ink.svg" width="120" height="120" alt="The one-colour mark"></div>
   </div>
   <div class="spec" style="margin-top:28px"><div class="lbl">Clear space</div><div>Keep the width of the leading feather clear on every side. Never set the mark smaller than 20px on screen or 8mm in print.</div></div>
-  <div class="spec"><div class="lbl">Grounds</div><div>The full-colour mark (gilt wings, parchment blade) sits on Kingdom grey or Nephilim purple. On vellum, paper or gold, use the one-colour ink mark.</div></div>
+  <div class="spec"><div class="lbl">Grounds</div><div>The full-colour gilt mark sits on Kingdom grey or Nephilim purple. On vellum, paper or gold, use the one-colour ink mark.</div></div>
 </div></section>
 <section class="band" style="border-top:1px solid var(--steel)"><div class="wrap">
   <h2>Colour</h2><p style="max-width:44em">Two factions, two palettes, never flat. Kingdom pages are graphite and gold, lit from the edges: a warm gold glow from one corner, a cool steel-blue night from the other, and gold worked as a gradient (gilt) rather than a flat fill. Vellum bands carry long reading. Nephilim pages turn to dark purple lit with crimson, with bone white for the brightest light. The Bones keep their red, and only on their own livery.</p>
@@ -482,7 +481,7 @@ document.addEventListener('pointerover', e => {
   const a = e.target.closest?.('[data-peek]'); if (!a || e.pointerType === 'touch') return;
   clearTimeout(peekT);
   peekT = setTimeout(() => {
-    const x = article(a.dataset.peek); if (!x || a.classList.contains('card')) return;
+    const x = article(a.dataset.peek); if (!x || a.classList.contains('card') || !a.isConnected || !a.matches(':hover')) return;
     peekEl?.remove(); peekEl = document.createElement('div'); peekEl.className = 'peek';
     peekEl.innerHTML = `<span class="k">${esc(x.category)}</span><b>${esc(x.title)}</b><p>${esc(x.summary || '')}</p>`;
     document.body.append(peekEl);
@@ -491,14 +490,18 @@ document.addEventListener('pointerover', e => {
     peekEl.style.top = (below ? r.bottom + 8 : r.top - peekEl.offsetHeight - 8) + 'px';
   }, 350);
 });
-document.addEventListener('pointerout', e => { if (e.target.closest?.('[data-peek]')) { clearTimeout(peekT); peekEl?.remove(); peekEl = null; } });
+function hidePeek() { clearTimeout(peekT); peekEl?.remove(); peekEl = null; }
+document.addEventListener('pointerout', e => { if (e.target.closest?.('[data-peek]')) hidePeek(); });
+// A followed link replaces the page under the pointer, so pointerout never comes: hide on click, scroll and navigation too.
+for (const ev of ['pointerdown', 'click', 'wheel', 'keydown']) document.addEventListener(ev, hidePeek, { capture: true, passive: true });
+addEventListener('hashchange', hidePeek); addEventListener('scroll', hidePeek, { passive: true });
 
 // ---------------- Toast ----------------
 function toast(msg) { const t = document.createElement('div'); t.className = 'peek'; t.style.cssText = 'left:50%;bottom:24px;top:auto;transform:translateX(-50%);width:auto'; t.textContent = msg; document.body.append(t); setTimeout(() => t.remove(), 2400); }
 
 // ---------------- Router ----------------
 async function route() {
-  cleanup(); peekEl?.remove(); if (dlg.open) dlg.close();
+  cleanup(); hidePeek(); if (dlg.open) dlg.close();
   const h = decodeURIComponent(location.hash.slice(1)) || 'home';
   let m, section = h.split('-')[0];
   document.title = 'All the Heavens';

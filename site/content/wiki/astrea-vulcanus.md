@@ -64,7 +64,7 @@ Astrea Vulcanus bears many conventional weapons, mostly arrayed near docking zon
 
 - The Stellar Round is the alignment of the star's total output across all energy types: photon luminosity, thermal radiation, and the full kinetic fury of the WR stellar wind, focused and coherent, threaded through a rupture drive to produce a faster-than-light energy beam of singular and terrible magnitude. It is not a weapon that is fired casually or often. The reconfiguration is visible from deep in the system. Every ship that can leave, leaves.
 
-- Upon firing from a lighthouse-like structure near Astrea’s peak, the beam erupts from the aligned Dyson rings, through the Inner Galleries where all Cascade Engines lend their maximum output. The beam then hurtles through Astrea Vulcanus where it hits the Eye of God. The Eye of God emplacement threads the energy with a power pulse from a rupture drive and the beam is released. A flash brighter than anything else in known space erupts from the Eye; then the stellar beam races down its vector, intersecting everything in its path with unquenchable power.
+- Upon firing from a lighthouse-like structure near Astrea’s peak, the beam erupts from the aligned Dyson rings, through the Inner Galleries where all Cascade Engines lend their maximum output. The beam then hurtles through Astrea Vulcanus where it hits the Eye of God. The Eye of God emplacement threads the energy with a power pulse from a rupture drive and the beam is released. A flash brighter than anything else in known space erupts from the Eye, and the stellar beam races down its vector, intersecting everything in its path with unquenchable power.
 
 - Upon a hit, a full charge delivers about a quetta-ton (~4 × 10³⁹ J) of equivalent explosive energy centered on its targets, and the beam can be slightly redirected while it is active. A hit completely vaporizes its target and all surrounding vessels and matter.
 
@@ -74,7 +74,7 @@ Astrea Vulcanus bears many conventional weapons, mostly arrayed near docking zon
 
 - However, the Eye of God can only sustain a brief pulse and cannot be used again for weeks or months, while the Eye of God is repaired, the Cascade Engines refill the threading reserve, and the Dyson Suite returns to its standard position and banks a fresh charge.
 
-- Relativistic systems like Golgotha or Jericho rounds annihilate along a line with mass; in principle they could be intercepted by [[paraspace|PIP flares]], and they can be dodged or soaked with armor and spacing.
+- Relativistic systems like Golgotha or Jericho rounds annihilate along a line with mass. In principle they could be intercepted by [[paraspace|PIP flares]], and they can be dodged or soaked with armor and spacing.
 
 - The Eye of God is categorically different: no known defense can block or endure it. It sits at the very top of human destructive capability.
 

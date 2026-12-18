@@ -1,7 +1,7 @@
 ---
 title: "Era V: Pendulum"
 category: "Chronicle"
-summary: "The front swings back and forth under Operation Pendulum; Nephilim no longer break inward at will, but the Kingdom also cannot yet reach their heart. The Stretch and Spokelands Theater Focus: retaking some outer systems, denying Nephilim staging points."
+summary: "The front swings back and forth under Operation Pendulum. The Nephilim no longer break inward at will, but the Kingdom also cannot yet reach their heart. The Stretch and Spokelands Theater Focus: retaking some outer systems, denying Nephilim staging points."
 order: 1200
 visibility: "public"
 era: "Era V"
@@ -10,7 +10,7 @@ infobox: {"Span":"9354–11000"}
 source: "The Final Crusade worldbuilding document"
 ---
 ## Strategic Situation
-- The front swings back and forth under **[[operation-pendulum|Operation Pendulum]]**; [[nephilim|Nephilim]] no longer break inward at will, but the Kingdom also cannot yet reach their heart.
+- The front swings back and forth under **[[operation-pendulum|Operation Pendulum]]**. The [[nephilim|Nephilim]] no longer break inward at will, but the Kingdom also cannot yet reach their heart.
 
 ## Theaters
 1. **[[the-reaches|The Stretch]] and Spokelands Theater**

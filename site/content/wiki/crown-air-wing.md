@@ -1,7 +1,7 @@
 ---
 title: "The Crown Air Wing and the Bones"
 category: "Kingdom Forces"
-summary: "The Crown Air Wing is a set of squadrons that all act independently but are the pinnacle of Humanity’s starfighter pilots. Acceptance is invite-only."
+summary: "The Crown Air Wing is a set of squadrons that all act independently but are the pinnacle of Humanity’s starfighter pilots, and acceptance is invite-only."
 order: 55
 visibility: "public"
 model: "rapier"
@@ -41,7 +41,7 @@ Rapier-class starfighters enhanced to the utmost possible effect with interchang
 
 All starfighters are equipped with standard flight controls for in-atmosphere maneuvering and an RCS system for deep space maneuvering. They all have a secondary mechanical pump that plugs into a pilot’s surgically implanted artery at the base of their neck to allow greater blood circulation and reduce cardiovascular strain in flight.
 
-Single pilot. No co-pilot. Twin engines running on small fusion reactors that can transition into burning “skipjack,” a hyper-reactive, hyper-efficient fuel that requires oxidation used in in-atmosphere maneuvers. Engine intakes may be opened or closed at the pilot’s discretion for transitioning into or out of atmosphere. 
+A single pilot with no co-pilot. Twin engines running on small fusion reactors that can transition into burning “skipjack,” a hyper-reactive, hyper-efficient fuel that requires oxidation, used in atmospheric maneuvers. Engine intakes may be opened or closed at the pilot’s discretion for transitioning into or out of atmosphere. 
 
 ## Active Pilots
 
@@ -98,7 +98,7 @@ Technically flawless and conservative, but decisive. Prevents bad situations fro
 Quiet, exacting, and deeply methodical. Blackbird approaches flying the way a watchmaker approaches machinery. His discipline extends beyond gunnery into power usage, vector selection, comms timing, and formation spacing. He was promoted alongside Runner due to unmistakable talent, despite lacking the same bravado. He has never been known to make a mistake.
 
 #### Flying Style
-Immaculate control. Blackbird flies with minimal wasted motion, minimal thrust variance, and near-perfect shot discipline. His kills are clean, efficient, and often surgical. Rarely damaged, rarely surprised.
+Immaculate control. Blackbird flies with minimal wasted motion, minimal thrust variance, and near-perfect shot discipline. His kills are clean, efficient, and often surgical, and he is rarely damaged or surprised.
 
 ### Runner
 *Assault Wildcard (Bones Seven)*
@@ -126,7 +126,7 @@ Limit-pushing to the extreme, unconventional, and aggressive. He dives for low-p
 Relaxed, irreverent, and deeply confident. BBL has an unnerving habit of flying *extremely* close to other craft—friendly or hostile. He jokes constantly, even in combat, but is deadly serious about protecting his wingmen.
 
 #### Flying Style
-Tail-hugging predator. BBL thrives in close formation chaos, sitting just off another pilot’s engines where targeting solutions break down. Exceptional spatial awareness. Terrifying at short range.
+Tail-hugging predator. BBL thrives in close formation chaos, sitting just off another pilot’s engines where targeting solutions break down. His spatial awareness is exceptional, and he is terrifying at short range.
 
 ### High Dive
 *Vertical Engagement Specialist*
@@ -210,7 +210,7 @@ Chaos exploitation. Pinball treats debris fields, wreckage clouds, and battle de
 Dry, meticulous, and obsessed with numbers. Tax knows exactly how many rounds he has fired, how many remain, and how many kills those rounds *should* statistically produce.
 
 #### Flying Style
-Hyper-efficient engagement. Tax never fires unnecessarily. His shots are deliberate, timed, and cost-effective. Often still combat-capable long after others would be.
+Tax engages with hyper-efficiency and never fires unnecessarily. His shots are deliberate, timed, and cost-effective. He is often still combat-capable long after others would be out.
 
 ## Squadron Balance Summary
 - **Command:** Virgil

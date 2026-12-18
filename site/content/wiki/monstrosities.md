@@ -29,7 +29,7 @@ Small enough to move through ducts and corridors, this classification excels in 
 
 - Choristers
 
-- Fly-sized parasites that burrow into throats and make their way to the brain, forcing victims to scream tailored phrases and false orders until their vocal cords fail; often seeded by Woe‑class plague shells or small Tomb-class vessels to collapse morale before boarding. Can be slapped away, but upon burrowing, the victim no longer has the willpower to damage the parasite directly.
+- Fly-sized parasites that burrow into throats and make their way to the brain, forcing victims to scream tailored phrases and false orders until their vocal cords fail. They are often seeded by Woe‑class plague shells or small Tomb-class vessels to collapse morale before boarding. They can be slapped away, but once one burrows in, the victim no longer has the willpower to damage the parasite directly.
 
 - Senses: deaf. They find throats by breath and warmth, and never hear the screams they force from their victims. Sealed helmets protect against them.
 
@@ -133,7 +133,7 @@ Human-sized to tank-sized abominations that act as the true bread and butter of 
 
 - Size: 2-10 miles long
 
-- Senses: no sense of smell. They live in their own plague clouds and never smell the corruption they spew. Their sight is heightened.
+- Senses: no sense of smell. They live in their own plague clouds and never smell the corruption they spew, but their sight is heightened.
 
 - Flying winged mourner/snake/centipede hybrids that fly or crawl across a target planet or installation spewing fire, bile, or plagues. Intentionally vulnerable, their death throes cause them to explode violently contaminating atmosphere, mantle, and near‑space with lingering corruption and disease in the area.
 
@@ -143,15 +143,15 @@ Human-sized to tank-sized abominations that act as the true bread and butter of 
 
 - Size: 3-5 miles long
 
-- Senses: no sense of touch. They feel nothing, which is why they destroy anything in sight until killed. Their sight is heightened.
+- Senses: no sense of touch. They feel nothing, which is why they destroy anything in sight until killed, and their sight is heightened.
 
-- A variant of the Hanging Beasts, Drakes are leviathan/dragon creatures designed for outright destruction rather than infection. Some fly, others swim. Incredibly strong interlocking scales able to ignore moderate ballistics. Powerful jaws and claws. Breath weapon identical to the Hanging Beasts. Will destroy anything in sight indiscriminately until killed.
+- A variant of the Hanging Beasts, Drakes are leviathan/dragon creatures designed for outright destruction rather than infection, and some fly while others swim. Incredibly strong interlocking scales able to ignore moderate ballistics, along with powerful jaws and claws. Breath weapon identical to the Hanging Beasts. Will destroy anything in sight indiscriminately until killed.
 
 - Those That Walk
 
 - Size: 30-100 feet tall
 
-- Senses: blind; their faces are bone with no eyes. Their hearing is sharp enough to catch incoming missiles and crumple them in flight.
+- Senses: blind, with faces of bone with no eyes. Their hearing is sharp enough to catch incoming missiles and crumple them in flight.
 
 - Biped creatures with bones for faces that wield offensive and defensive sorceries. Able to block and crumple missiles in-flight, these creatures are deployed and have never been seen running. They have magical answers to most weapons but are critically vulnerable to Spikes. Usually deployed as a blend of a morale-crusher with their inexorable walk towards their target as well as assured destruction of their assigned target. Once arrived at a target, any Those That Walk present join hands/claws and perform a ritual and explode with giga-ton yield. Ideal for missions that require neutralization of a heavily defended target where orbital support is not possible.
 

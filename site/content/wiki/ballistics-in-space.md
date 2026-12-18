@@ -73,13 +73,13 @@ Slugger Naval Ordnance builds the fleet’s large-caliber GWE batteries, turrets
 Every Kingdom gun turret, from a Crusader’s point-defense quad to a Michael’s main battery, is built to one of a handful of fleet-standard GWE designs and scaled to its hull. One set of rules gives every mount its numbers.
 
 #### How a turret fires
-- The round never touches the barrel. The bore field holds it in place and fires it by gravitational field induction, so barrel strength sets no limit; the kick passes through the field into the hull’s frame.
+- The round never touches the barrel. The bore field holds it in place and fires it by gravitational field induction, so barrel strength sets no limit, and the kick passes through the field into the hull’s frame.
 
 - Every bore runs the fleet-standard field of 100 billion g, ten times the Maw’s pull, so muzzle speed depends only on barrel length.
 
-- The field has to pull evenly across the round, so a bore is a field throat 50 to 200 times wider than the round it fires; the small twin is the one exception. Every round is a dense tungsten-class rod five times as long as it is wide.
+- The field has to pull evenly across the round, so a bore is a field throat 50 to 200 times wider than the round it fires, with the small twin as the one exception. Every round is a dense tungsten-class rod five times as long as it is wide.
 
-- The wider the throat is against the round, the more redundantly the field locks onto the round’s atoms, and the more accurate the launch. Mounts that need extreme accuracy run 1/200 to 1/125; mounts that will give up a little accuracy for a much heavier round run as fat as 1/50, and the small twin alone runs 1/3. The loss is minor, because the GWE system is precise at any throat.
+- The wider the throat is against the round, the more redundantly the field locks onto the round’s atoms, and the more accurate the launch. Mounts that need extreme accuracy run 1/200 to 1/125, while mounts that will give up a little accuracy for a much heavier round run as fat as 1/50, and the small twin alone runs 1/3. The loss is minor, because the GWE system is precise at any throat.
 
 - A round’s energy is its mass times the field times the barrel length. At a given throat, yield grows with the cube of the bore and with barrel length, so within one gun design a mount built k times larger hits k⁴ times harder. Halving the throat ratio makes the round eight times heavier: from the same gun, a 1/50 round hits 64 times harder than a 1/200 round.
 
@@ -111,7 +111,7 @@ Counts are a typical Michael’s: about three-quarters of the hull battery on *[
 | PIP launcher (24) | 2 pods of 3 tubes | 1.5 m / 7.5 m | PIP flare | ~3,800 km/s | None | — / 24 cents |
 
 #### Other hulls
-Other classes carry the same designs at their own scale, with the Michael’s throats and cycles; ×k is a mount’s scale against the fleet-standard original. A Michael’s heavy twins are ×9.2 and its dual-purpose triples ×5. Counts come from each class’s render; the Steeple has none yet, so its column holds placeholders. Spinal and nose guns are GWEs too: their bores come from the renders, and their barrels, which run inside the hull, are set to each class’s role. The [[radiance-class|Radiance]]’s spinal gun grows with its hull.
+Other classes carry the same designs at their own scale, with the Michael’s throats and cycles, where ×k is a mount’s scale against the fleet-standard original. A Michael’s heavy twins are ×9.2 and its dual-purpose triples ×5. Counts come from each class’s render, and the Steeple has none yet, so its column holds placeholders. Spinal and nose guns are GWEs too: their bores come from the renders, and their barrels, which run inside the hull, are set to each class’s role. The [[radiance-class|Radiance]]’s spinal gun grows with its hull.
 
 | **Mount** | **Radiance** | **Cathedral** | **Steeple** | **Crusader** |
 | --- | --- | --- | --- | --- |
@@ -141,7 +141,7 @@ The [[seraph-class|Seraph]]’s guns are its own builds, sized from its render w
 - **Interceptor twin.** The Seraph’s munition interceptor: a twin with 36 cm bores and 19 m barrels on the precision (1/200) throat, built to destroy incoming munitions. Each round is 0.4 g (1.8 × 9 mm) at 6,100 km/s (2.0% c), about 1.9 t. Each barrel fires 80 rounds a second, like a point-defense quad, reaching 38 cents against munitions.
 
 ## 5. Kingdom Weapons Master Table
-Every Kingdom weapon built out so far. Weapons with set yields run largest first; the rest still need numbers. Yields are in TNT equivalent: one teraton (Tt) is 4.184 × 10²¹ J, petatons (Pt), exatons (Et) and zettatons (Zt) each step up by a thousand, and gigatons (Gt), megatons (Mt) and kilotons (kt) each step down by a thousand.
+Every Kingdom weapon built out so far. Weapons with set yields run largest first, and the rest still need numbers. Yields are in TNT equivalent: one teraton (Tt) is 4.184 × 10²¹ J, petatons (Pt), exatons (Et) and zettatons (Zt) each step up by a thousand, and gigatons (Gt), megatons (Mt) and kilotons (kt) each step down by a thousand.
 
 #### Yields set
 | **Weapon** | **Platform** | **Yield** | **Notes** |
@@ -216,7 +216,7 @@ Every Kingdom weapon built out so far. Weapons with set yields run largest first
 | Light lance | Plasma pulse | ~c | 5 Tt | 30 s | Full strength to ~3 myria |
 | Heat beam | Superheated stream | — | Within 2 mi: Abaddon ~10 Tt/s; Blight and Butcher ~1 Tt/s; smaller Mourners ~50 Gt/s | Continuous | A hundredth at 20 mi |
 
-- A spinal shell wears a capital tile about 83% of the way, so it rarely breaks a fresh one; loaded as crystal, it breaks about two. A heavy-cannon shell wears 41% of one, or nearly all of one as crystal. A heavy lance pulse breaks a capital tile outright. A heavy railgun shell wears 6% of one.
+- A spinal shell wears a capital tile about 83% of the way, so it rarely breaks a fresh one, though loaded as crystal, it breaks about two. A heavy-cannon shell wears 41% of one, or nearly all of one as crystal. A heavy lance pulse breaks a capital tile outright. A heavy railgun shell wears 6% of one.
 
 ### The Quasar Core Lance
 The lance fires a 150 m beam that holds its width out to 10 miles. Beyond that it widens and loses coherence, and its energy per square meter falls with the cube of range. It recharges in three minutes.

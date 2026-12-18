@@ -13,6 +13,6 @@ source: "The Final Crusade worldbuilding document"
 
 - A detachment of the **Bones** pursues through AA-tainted upper atmosphere, dogfighting a [[nephilim-fighters|Talon]] screen with distorted sensors.
 
-- The shuttle is destroyed at heavy cost; this is recorded as the **last offworld Nephilim escape attempt**.
+- The shuttle is destroyed at heavy cost and is recorded as the **last offworld Nephilim escape attempt**.
 
-- From that point onward, no Nephilim ever successfully leaves the throneworld; the exit door is closed.
+- From that point onward, no Nephilim ever successfully leaves the throneworld. The exit door is closed.

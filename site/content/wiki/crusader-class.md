@@ -25,4 +25,4 @@ Crusader-class vessels exist to protect larger warships from asymmetric threats,
 - Carries an embarked boarding-defense detachment besides its own crew
 
 #### Doctrine
-Crusader-class ships avoid engagement with heavier vessels unless necessary. Their purpose is protection.
+Crusader-class ships avoid engagement with heavier vessels unless necessary, because their purpose is protection.

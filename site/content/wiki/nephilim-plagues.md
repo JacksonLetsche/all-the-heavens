@@ -35,7 +35,7 @@ source: "The Final Crusade worldbuilding document"
 
 - Lethality: Non-lethal. Treatable, but highly infective.
 
-- Use: Crowd‑control plague for cult uprisings and riot manipulation on occupied worlds; can easily seed attacks from the inside. Also boosts combat numbers. Breaks morale or fractures enemy forces or civilian populations for increased distraction and chaos.
+- Use: Crowd‑control plague for cult uprisings and riot manipulation on occupied worlds that can easily seed attacks from the inside. It also boosts combat numbers, and it breaks morale and fractures enemy forces and civilian populations to spread distraction and chaos.
 
 ## 4. The Rot
 
@@ -43,17 +43,17 @@ source: "The Final Crusade worldbuilding document"
 
 - Lethality: Lethal regardless of treatment. Non infective.
 
-- Use: First introduced during the defense of [[attack-of-the-dead-men|Grenwald]]. Infected defenders hold lines while literally rotting, knowing they will not survive. The Nephilim siege engine. Fungal infection that cannot infect other hosts unless exposed to a fresh set of spores from a Nephilim attack.
+- Use: First introduced during the defense of [[attack-of-the-dead-men|Grenwald]]. Infected defenders hold lines while literally rotting, knowing they will not survive, which makes it the Nephilim siege engine. Fungal infection that cannot infect other hosts unless exposed to a fresh set of spores from a Nephilim attack.
 
-- Twist: Designed to peak during crucial battles; after victory, almost all infected die within days, leaving victory bound forever to the smell of decay.
+- Twist: Designed to peak during crucial battles. After victory, almost all infected die within days, leaving victory bound forever to the smell of decay.
 
 ## 5. Hullmilk
 
-- Effect: Infects metal and flesh alike; biofilm grows on bulkheads, weapons, and bodies, secreting a slick, pale fluid.
+- Effect: Infects metal and flesh alike, as biofilm grows on bulkheads, weapons, and bodies, secreting a slick, pale fluid.
 
 - Lethality: Non-lethal. Non-infective.
 
-- Use: Woe shells or Tomb payloads seed it into ships or stations; systems gum up, boots slip, optics smear, and the enemy’s own defenses lose effectiveness. Used to great effect at the beginning of the war before the Kingdom developed a coating that killed hullmilk on contact. Hullmilk was quickly phased out after this.
+- Use: Woe shells or Tomb payloads seed it into ships or stations, where systems gum up, boots slip, optics smear, and the enemy’s own defenses lose effectiveness. Used to great effect at the beginning of the war before the Kingdom developed a coating that killed hullmilk on contact. Hullmilk was quickly phased out after this.
 
 - Twist: The biofilm gradually organizes into nerve‑like bundles that can transmit simple command impulses to nearby Thralls or [[monstrosities|monstrosities]]. Hullmilk was later modified for very specific engagements to limited success.
 

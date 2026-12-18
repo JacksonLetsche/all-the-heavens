@@ -134,7 +134,7 @@ source: "The Final Crusade worldbuilding document"
 
 - **Disruption.** A major gravitational event, such as one black hole merging with another, viciously disrupts comms across a significant area for a while. An exceptionally large starship entering a system close enough can disrupt comms temporarily. Expected gravitational bodies and fields are accounted for with a large margin for error.
 
-- **Kingdom weapons.** [[ballistics-in-space|GWE]] fields are far too localized and constrained to their weapon systems to affect fold comms; if they weren’t, they could do real damage to the ship itself. A Jericho detonation can throw comms off, but its window is so small, a single ripple, that it is unlikely to disrupt them meaningfully.
+- **Kingdom weapons.** [[ballistics-in-space|GWE]] fields are far too localized and constrained to their weapon systems to affect fold comms. If they weren’t, they could do real damage to the ship itself. A Jericho detonation can throw comms off, but its window is so small, a single ripple, that it is unlikely to disrupt them meaningfully.
 
 - **Planet moves.** A tug array moving a planet can throw off comms if the move isn’t communicated ahead of time.
 

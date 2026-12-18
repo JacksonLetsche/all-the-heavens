@@ -45,7 +45,7 @@ source: "The Final Crusade worldbuilding document"
 
 - Four rules follow:
 
-- **The 0.707 gate.** Waived speed passes c only when book speed passes 1/√2, about 0.707c. The waiver cannot lift a slow round over c; the first 71% must be earned the ordinary way.
+- **The 0.707 gate.** Waived speed passes c only when book speed passes 1/√2, about 0.707c. The waiver cannot lift a slow round over c, so the first 71% must be earned the ordinary way.
 
 - **No fee, no flash.** Engaging the waiver changes the round’s speed but not its energy or momentum. Nothing is paid or released at that instant.
 
@@ -74,7 +74,7 @@ source: "The Final Crusade worldbuilding document"
 
 - Like a [[paraspace|Guide Anchor]], it is paid in advance and costs the same whatever the round weighs.
 
-- The anchor is reused round after round. It is not consumed when a round snaps; it is only recharged for the next shot.
+- The anchor is reused round after round. It is not consumed when a round snaps, only recharged for the next shot.
 
 ### Causal Debt and Cost
 - Causal debt is the time dilation the universe expects of a round at its presented speed and never sees, because the waiver keeps the round’s clock in step with the anchor: the ledger the universe intends to collect.
@@ -116,7 +116,7 @@ source: "The Final Crusade worldbuilding document"
 
 - **Newton comes back.** Momentum is exactly mass times speed at every speed. At low speed K becomes ½mv², within 0.25% at 0.1c.
 
-- **Recoil is the barrel’s alone.** The launcher absorbs the momentum it gives the round at its launch speed. The anchor’s push has no reaction on the hull; its share goes on the ledger with the rest of the debt. One kilogram launched at 0.740c carries 3.3 × 10⁸ kg·m/s, enough to kick a 1,000-tonne ship backward at 330 m/s, whatever its waived speed.
+- **Recoil is the barrel’s alone.** The launcher absorbs the momentum it gives the round at its launch speed. The anchor’s push has no reaction on the hull, and its share goes on the ledger with the rest of the debt. One kilogram launched at 0.740c carries 3.3 × 10⁸ kg·m/s, enough to kick a 1,000-tonne ship backward at 330 m/s, whatever its waived speed.
 
 ### Effect: The Snap
 - A round that strikes while the waiver holds is settled at its presented speed and delivers that speed’s kinetic energy, Y = (γₚ − 1)mc², far more than it carries.
@@ -125,7 +125,7 @@ source: "The Final Crusade worldbuilding document"
 
 *Computed from the carried-energy and contact-yield formulas, speeds 0 to 10c, on a log scale. The gray curve is also what a round delivers if the waiver lapses before contact: it lands as its unwaived self, with K only.*
 
-- The Snap is the settlement of that surplus. The anchor holds it from launch and pays it out wherever the round is: at contact, into the blow; at a lapse, as a blast in open space.
+- The Snap is the settlement of that surplus. The anchor holds it from launch and pays it out wherever the round is, into the blow at contact or as a blast in open space at a lapse.
 
 - At a lapse the Snap goes off an instant before the waiver drops, while the round is still faster than light, so the round outruns the blast that would otherwise vaporize it. It then flies on below light speed and stays lethal to whatever it eventually hits.
 
@@ -153,7 +153,7 @@ source: "The Final Crusade worldbuilding document"
 - Observers at the target see the strike first, then the round’s flight replayed backward toward the gun, then the muzzle flash.
 
 ### Causality
-- The mismatch between when a shot lands and when it can be seen scales as a dissonance factor, χ = 1 − 1/β = (β − 1)/β. It grows almost linearly just above c and saturates at 1. At 1.1c χ is 0.091 against a linear guess of 0.1; at 2c it is 0.5 against 1, and at 10c it is 0.9 against 9. A linear rule is good to 10% up to about 1.1c.
+- The mismatch between when a shot lands and when it can be seen scales as a dissonance factor, χ = 1 − 1/β = (β − 1)/β. It grows almost linearly just above c and saturates at 1. At 1.1c χ is 0.091 against a linear guess of 0.1, at 2c it is 0.5 against 1, and at 10c it is 0.9 against 9. A linear rule is good to 10% up to about 1.1c.
 
 - χ measures three separate effects:
 
@@ -161,11 +161,11 @@ source: "The Final Crusade worldbuilding document"
 
 - **Backward replay.** A witness at the target sees the flight afterward, in reverse. The image runs from the impact point back to the gun at an apparent speed of c/χ: 2c for a 2c shot, 11c for a 1.1c shot. A witness off to the side sees two images split from one point and race apart.
 
-- **Reversal window.** An observer moving along the line of fire, in the direction of the shot, faster than c/β logs the impact before the launch. That window, from c/β up to c, is χc wide. In the observer’s frame the flight takes Δt′ = γ(u)·Δt·(1 − βu/c), which falls below zero when u > c/β; here u is the observer’s speed, γ(u) their Lorentz factor, and Δt the flight time in the anchor frame. At 1.1c only observers above 0.91c see the order flip; at 10c anyone above 0.1c does.
+- **Reversal window.** An observer moving along the line of fire, in the direction of the shot, faster than c/β logs the impact before the launch. That window, from c/β up to c, is χc wide. In the observer’s frame the flight takes Δt′ = γ(u)·Δt·(1 − βu/c), which falls below zero when u > c/β, where u is the observer’s speed, γ(u) their Lorentz factor, and Δt the flight time in the anchor frame. At 1.1c only observers above 0.91c see the order flip, but at 10c anyone above 0.1c does.
 
 - This is dissonance, not paradox. In the anchor frame, launch always precedes impact.
 
-- A real paradox needs two anchors. If two launchers move apart at speed u and each fires at waived speed β, a reply can land before the first shot was fired only when u/c > 2β/(1 + β²). At 2c the launchers must be parting at 0.8c; at the 10.1c ceiling, at about 0.2c. Fleets parting at 0.01c would need 200c shots, nearly twenty times the ceiling. Causality is protected by price, not by law.
+- A real paradox needs two anchors. If two launchers move apart at speed u and each fires at waived speed β, a reply can land before the first shot was fired only when u/c > 2β/(1 + β²). At 2c the launchers must be parting at 0.8c, and at the 10.1c ceiling at about 0.2c. Fleets parting at 0.01c would need 200c shots, nearly twenty times the ceiling. Causality is protected by price, not by law.
 
 ### Known Failure Scenarios
 - Premature Debt Resolution (Early Snap, colloquialized as “the tax man”)
@@ -194,7 +194,7 @@ source: "The Final Crusade worldbuilding document"
 ### Design Note
 - Three things are invented: the waiver itself, the rule that it keeps holding through contact, and the compensator’s filing of speed past c as nines. The base of ten belongs to the compensator, not to physics: it is how the Kingdom files its fraud. Every formula above follows from those three plus ordinary relativity.
 
-- Two other extensions exist, and neither won. The tachyon branch, the existing textbook math for always-superluminal particles (E = mc²/√(β² − 1), with imaginary rest mass), keeps an infinite energy wall at c from both sides, so no ordinary round can cross; above c, faster means weaker, which forces a trade where a round can arrive early or hit hard, never both. A raised ceiling replaces c with a higher limit κc inside a field, but κ is a free constant with nothing to fix it, and the wall reappears at κc.
+- Two other extensions exist, and neither won. The tachyon branch, the existing textbook math for always-superluminal particles (E = mc²/√(β² − 1), with imaginary rest mass), keeps an infinite energy wall at c from both sides, so no ordinary round can cross. Above c, faster means weaker, which forces a trade where a round can arrive early or hit hard, never both. A raised ceiling replaces c with a higher limit κc inside a field, but κ is a free constant with nothing to fix it, and the wall reappears at κc.
 
 - At 2c the tachyon branch gives a total energy of 0.58 mc², the raised ceiling 1.34 mc² at κ = 3, and the waiver 2.24 mc², with no wall, no new constant, and balanced energy books.
 
@@ -238,7 +238,7 @@ The standard relativistic cruciform round optimized for line-breaking and intern
 
 - A Golgotha passes the Jericho’s 260 Pt floor at about 3.9c and its 830 Pt maximum at about 4.9c. At the 10.1c ceiling it hits for about 340 Et.
 
-- A missed shot snaps in open space (Debt Overflow), releasing the surplus in the table. A standard shot’s Snap ablates unarmored surfaces out to about 1.8 megs, past the edge of Fleet Range; a 5c Snap reaches about 12 megs, and a 10.1c Snap about 240 megs, the whole battlespace.
+- A missed shot snaps in open space (Debt Overflow), releasing the surplus in the table. A standard shot’s Snap ablates unarmored surfaces out to about 1.8 megs, past the edge of Fleet Range. A 5c Snap reaches about 12 megs, and a 10.1c Snap about 240 megs, the whole battlespace.
 
 #### Effects
 - One target: single-shot, multi-kill penetrator. It enters at one end of a capital ship at its waived speed and exits as a glowing line, and the vessel tears itself apart if not vaporized by the snap.
@@ -265,7 +265,7 @@ The standard relativistic cruciform round optimized for line-breaking and intern
 #### Doctrine
 - The default warhead for the Michael Class warships.
 
-- Standard fire is 2c billed for 1 second, which reaches 37 myria, about the main battery’s reach; covering all of Fleet Range takes 3 seconds and three times the charge. A Michael on alert can carry a charged standard round for about 4 hours, a 3c round for about an hour and a 5c round for a few minutes, so it usually opens a fight with one charged. Past about 8c a round holds only seconds and cannot be carried at all, and past five nines its charge gives the ship away, so the fastest shots are charged on the spot for targets worth the wait. While one gun charges, a Michael’s other relativity gun fires crosses without their rings every 20 to 25 seconds. Those shots spend no Waiver Rings.
+- Standard fire is 2c billed for 1 second, which reaches 37 myria, about the main battery’s reach, and covering all of Fleet Range takes 3 seconds and three times the charge. A Michael on alert can carry a charged standard round for about 4 hours, a 3c round for about an hour and a 5c round for a few minutes, so it usually opens a fight with one charged. Past about 8c a round holds only seconds and cannot be carried at all, and past five nines its charge gives the ship away, so the fastest shots are charged on the spot for targets worth the wait. While one gun charges, a Michael’s other relativity gun fires crosses without their rings every 20 to 25 seconds. Those shots spend no Waiver Rings.
 
 - Provides the iconic GWE signature of the dreadnought. When people think capital ship guns, they think of Golgotha.
 
@@ -301,7 +301,7 @@ A rare, “last argument” round that weaponizes constrained singularities rath
 - A shell whose trim fails is drawn out of the flood at once, before it can outgrow its cages. A breach that reaches the engine room reaches the racked shells too, and a broken cage turns the wreck into a grave (Cascade Engine, IX).
 
 #### The Walls
-- The Walls, a mass-only derivative of the BS-7 Physics Compensator, present the shell to local spacetime at about one-thousandth of its true mass: roughly 12,000 tonnes. The mass never leaves the shell; it is only misreported.
+- The Walls, a mass-only derivative of the BS-7 Physics Compensator, present the shell to local spacetime at about one-thousandth of its true mass: roughly 12,000 tonnes. The mass never leaves the shell but is only misreported.
 
 - The GWE accelerates the presented mass, not the true mass. Recoil is scaled down the same way.
 
@@ -320,7 +320,7 @@ A rare, “last argument” round that weaponizes constrained singularities rath
 
 - On command or on impact, the Walls fall, and the universe collects everything it is owed in a single instant, as in a Golgotha Snap: 
 
-- The mass. The ring is 12 million tonnes again. The cages drive all ten singularities through an engineered Hawking cascade, the reverse of an emergency spin-out, evaporating them in microseconds rather than hours. This releases about 1.08 × 10²⁷ J (~260 Pt) as ultra-high-energy particles and radiation, mostly gamma rays. This is the floor; no Jericho detonation yields less.
+- The mass. The ring is 12 million tonnes again. The cages drive all ten singularities through an engineered Hawking cascade, the reverse of an emergency spin-out, evaporating them in microseconds rather than hours. This releases about 1.08 × 10²⁷ J (~260 Pt) as ultra-high-energy particles and radiation, mostly gamma rays. This is the floor, and no Jericho detonation yields less.
 
 - The momentum. The GWE accelerated 12,000 tonnes. The universe now finds 12 million tonnes moving at the same speed and bills the kinetic energy it was never paid, settled as blast.
 
@@ -361,7 +361,7 @@ A rare, “last argument” round that weaponizes constrained singularities rath
 
 - Standard launch is 0.8c. Doctrine keeps every friendly hull at least 13 megs from the aimpoint, and the line of flight beyond the target clear far past that. At 0.8c a shell takes about 90 seconds to cross the standoff.
 
-- Misfires risk catastrophic field failure and self-strike; the whole dreadnought drills evacuation and compartmental sealing plans specifically for Jericho loading cycles.
+- Misfires risk catastrophic field failure and self-strike, so the whole dreadnought drills evacuation and compartmental sealing plans specifically for Jericho loading cycles.
 
 ## 3. Nails - Fragmentation Rod Cluster
 A formation-murder round: less about overkilling one capital, more about turning a volume of space into a relativistic thresher.
@@ -372,7 +372,7 @@ A formation-murder round: less about overkilling one capital, more about turning
 
 - The cluster maintains tight cohesion thanks to synchronized guidance and magnetic mutual attraction, forming a spear-hedge rather than a loose spray.
 
-- Nails fly below light speed. Very select variants carry a Waiver Ring and go superluminal, but the anchor costs the same whatever the round weighs, so a waived Nails cartridge costs as much as a Golgotha shot for a fraction of the yield. They are rare.
+- Nails fly below light speed. Very select variants carry a Waiver Ring and go superluminal, but the anchor costs the same whatever the round weighs, so a waived Nails cartridge costs as much as a Golgotha shot for a fraction of the yield, so they are rare.
 
 - Effects
 
@@ -409,7 +409,7 @@ A non-exotic, massive planet-killer warhead.
 
 - The pull runs between the Pillar and the planet itself, so the world takes the reaction, and the Caustic takes no recoil.
 
-- The Maw fixes the path from release to aimpoint. A Pillar does not fly to its target; it falls into it in under a second, and it cannot miss.
+- The Maw fixes the path from release to aimpoint. A Pillar does not fly to its target. It falls into it in under a second, and it cannot miss.
 
 - How long the Maw is held sets the Pillar’s speed. Crews count speed in nines.
 
@@ -417,7 +417,7 @@ A non-exotic, massive planet-killer warhead.
 
 - 0.9c (one nine): ~4.2 × 10³⁰ J (~1 Zt). Unbinds a moon-class body and cracks a Mars-class world. Fall line about 7 cents.
 
-- 0.99c (two nines): ~2 × 10³¹ J (~5 Zt). Unbinds a Mars-class world; sterilizes and fractures the crust of an Earth-class world.
+- 0.99c (two nines): ~2 × 10³¹ J (~5 Zt). Unbinds a Mars-class world, and sterilizes and fractures the crust of an Earth-class world.
 
 - 0.9999c (four nines): ~2.3 × 10³² J (~54 Zt). About an Earth-class world’s full gravitational binding energy. Fall line about 4 myria.
 
@@ -466,7 +466,7 @@ A Caustic-class system that sets live coals around a world and lets them burn it
 - At Full, a coal puts out about 3.8 × 10²⁸ W, the light of a hundred suns, and its lens passes about 80% of that onto the world. Six coals lay the light of nearly five hundred suns on a world.
 
 #### Laying the coals
-- Each coal is kindled, struck and banked aboard its Caustic before release, about an hour and a half from cold. Each coal strikes its own singularity in its own hearth; nothing is drawn from the Caustic’s engines which run separately.
+- Each coal is kindled, struck and banked aboard its Caustic before release, about an hour and a half from cold. Each coal strikes its own singularity in its own hearth, and nothing is drawn from the Caustic’s engines, which run separately.
 
 - The aggressor engines and their coals are deployed from their recesses into cleansing position as the Caustics slip into natural orbits about one planetary radius up, open faces turned to the world, spaced so that between them they see the whole globe.
 
@@ -506,10 +506,10 @@ A Caustic-class system that sets live coals around a world and lets them burn it
 - The coals are lit hearths, and their signature is visible across the system.
 
 #### Cost
-- The power costs nothing; the Ember supplies it. The cost is six hearths built to be risked over a dying world.
+- The power costs nothing, since the Ember supplies it. The cost is six hearths built to be risked over a dying world.
 
 #### Doctrine
-- Used when a world must be cleansed but not broken. Breaking a plague world with a Pillar scatters its corruption across the system in fragments; the Censer leaves nothing to scatter.
+- Used when a world must be cleansed but not broken. Breaking a plague world with a Pillar scatters its corruption across the system in fragments, while the Censer leaves nothing to scatter.
 
 - Requires the Lord Regent’s order and a High Council supermajority in favor, as the Pillar does.
 
@@ -534,11 +534,11 @@ A single-use crystal optic that lets a hearth fire its output as one beam. It co
 #### Weapon-grade lens
 - Single use. Losses are negligible, about one part in 10¹², yet a standard shot still leaves about 90 Mt of equivalent energy in the lens. It survives one 10 Sig engine at Full for a single shot.
 
-- It is a smaller [[astrea-vulcanus|Eye of God]] in spirit, fed by the firing ship’s own Sigs. It fires at light speed; a faster-than-light version was set aside for complexity and cost.
+- It is a smaller [[astrea-vulcanus|Eye of God]] in spirit, fed by the firing ship’s own Sigs. It fires at light speed, since a faster-than-light version was set aside for complexity and cost.
 
 - One 10 Sig engine at Full puts out about 3.8 × 10²⁹ W, about 91 Et per second. The standard burn is 1 second: about 3.8 × 10²⁹ J (~91 Et), the energy of roughly 110 maximum-yield Jericho rounds. The hard cap is 1.5 seconds: about 5.7 × 10²⁹ J (~136 Et), roughly 165 Jericho rounds. A burn that long risks the lens shattering and spraying its energy wildly, so most captains fire for 1 second.
 
-- The beam is energy, and PIPs misfire against energy weapons, so it cannot be screened. An energy strike also vents poorly, so about 29 Et kills an [[mourners|Abaddon]] in combat posture and about 33 Et braced; a standard shot carries about three times that.
+- The beam is energy, and PIPs misfire against energy weapons, so it cannot be screened. An energy strike also vents poorly, so about 29 Et kills an [[mourners|Abaddon]] in combat posture and about 33 Et braced, while a standard shot carries about three times that.
 
 #### Firing
 - The lens takes one whole 10 Sig engine for the length of the burn, so only hulls with a 10 Sig engine can carry one.
@@ -553,7 +553,7 @@ A single-use crystal optic that lets a hearth fire its output as one beam. It co
 - Firing one at a world takes extreme circumstances, because a commander and the ship’s SI would both rather keep it for an imminent naval threat.
 
 #### Fitting and delivery
-- Only Michaels and one Radiance, *The Eyepatch*, may carry a lens beam: about 10 to 20 hulls at any time, including *Big Iron* and *The Indomitable*. “Sig weapon” means this beam only; Golgothas and Jericho rounds keep their own rules.
+- Only Michaels and one Radiance, *The Eyepatch*, may carry a lens beam: about 10 to 20 hulls at any time, including *Big Iron* and *The Indomitable*. “Sig weapon” means this beam only, and Golgothas and Jericho rounds keep their own rules.
 
 - A ship must be reconfigured to duct one of its 10 Sig engines into a lens, so only select hulls can take one. The ship is de-crewed, flown to Brothlutur under a tight skeleton crew of approved Brothlutur workers, retrofitted, returned to known space and re-crewed with its standard crew.
 

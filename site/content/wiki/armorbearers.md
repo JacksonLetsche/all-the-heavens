@@ -116,7 +116,7 @@ source: "The Final Crusade worldbuilding document"
 
 - This breaks perfect firing solutions, curves bullets slightly off target, or redirects shrapnel.
 
-- Cannot casually deflect capital‑scale weapons; those still threaten them on a macro level. Also requires focus to be “active.” Vector Twist is not a constant feat.
+- Cannot casually deflect capital‑scale weapons, which still threaten them on a macro level. Vector Twist also takes focus to keep “active,” so it is not a constant feat.
 
 - Grav Step
 

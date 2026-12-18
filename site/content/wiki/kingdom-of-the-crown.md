@@ -29,7 +29,7 @@ source: "The Final Crusade worldbuilding document"
 - The High Council reports to the Lord Regent as a body, and individual members also answer to both the council and the Regent. The council constrains the Lord Regent in two ways. Most of his decisions stand unless the council vetoes them: by unanimity for smaller-impact decisions, and by supermajority for major ones. War and glassing work the other way. They need both the Regent’s order and a council supermajority in favor, so nothing happens until the council approves.
 
 ## Cores
-- The Cores are the heads of ministry across the major functions of the Kingdom. They are not territorial rulers; their authority is functional, not geographic.
+- The Cores are the heads of ministry across the major functions of the Kingdom. They are not territorial rulers, and their authority is functional, not geographic.
 
 - Cores sit on the High Council and vote as councilmembers, but their power outside the council is tied to their ministry. They are independently authoritative inside their own ministries unless the Lord Regent intervenes.
 
@@ -150,7 +150,7 @@ source: "The Final Crusade worldbuilding document"
 
 - Beneath it, congregations (each led by a minister and elders, with deacons for works of mercy) answer to world assemblies, and world assemblies to sector synods.
 
-- The Bright Council does not declare war. It rules only on whether the sword is lawful; the Lord Regent and High Council declare war.
+- The Bright Council does not declare war. It rules only on whether the sword is lawful, and the Lord Regent and High Council declare war.
 
 ### 4. Territorial Layers
 - Below the High Council are the territorial ranks that govern the empire in descending scale.
@@ -167,7 +167,7 @@ source: "The Final Crusade worldbuilding document"
 
 - Governors are fairly free to manage their regions as they see fit, but they remain ultimately subject to the authority of the House Lords. The relationship is comparable to a federal system: House Lords are the federal authority, while governors function like state authorities within that framework.
 
-- These layers are administrative rather than military. Only the Lord Regent holds military rank in this structure; the others are political offices.
+- These layers are administrative rather than military. Only the Lord Regent holds military rank in this structure, and the others are political offices.
 
 ### 5. Merit System
 - To enter any office, even a low administrative post such as financial manager, a person must pass through the Sword and Shovel College. The College is the Kingdom’s rigorous merit gateway for public life.
@@ -197,7 +197,7 @@ source: "The Final Crusade worldbuilding document"
 
 - Any grievous immorality, repentant or not, is also grounds for removal, though restoration may be possible much later. This applies to all offices at every level of government.
 
-- Sexual immorality, idolatry, and unnecessary violence are treated with exceptional severity. Private life counts as well as public conduct; an official’s hidden affair can result in public stripping of title and punishment if exposed and corroborated.
+- Sexual immorality, idolatry, and unnecessary violence are treated with exceptional severity. Private life counts as well as public conduct, and an official’s hidden affair can result in public stripping of title and punishment if exposed and corroborated.
 
 ### 7. Review and Removal
 - Every office, from the bottom to the top, is subject to periodic review and reassignment. This keeps the state flexible and prevents office from becoming personal property.
@@ -272,7 +272,7 @@ The ruling system is built on five principles:
 
 - Men outside this age range are **explicitly prohibited** from military service.
 
-- **Exemptions:** [[diaconate|Diaconate]] service is exempt from the upper limit. A Deacon may serve past 62 and may leave once his defined term is fulfilled; a Wizard Hunter’s term is until death.
+- **Exemptions:** [[diaconate|Diaconate]] service is exempt from the upper limit. A Deacon may serve past 62 and may leave once his defined term is fulfilled, but a Wizard Hunter’s term is until death.
 
 - This creates a clearly defined:
 

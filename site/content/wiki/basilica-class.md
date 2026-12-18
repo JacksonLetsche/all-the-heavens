@@ -36,7 +36,7 @@ Basilica vessels are used to deploy:
 
 - Walking Armor units
 
-They do not operate in rapid cycles; each descent is a logistical event. In all cases, Basilicas can land inside and operate out of [[dominion-class|Dominion-class]] carriers. 
+They do not operate in rapid cycles, because each descent is a logistical event. In all cases, Basilicas can land inside and operate out of [[dominion-class|Dominion-class]] carriers. 
 
 ## Walking Armor
 
