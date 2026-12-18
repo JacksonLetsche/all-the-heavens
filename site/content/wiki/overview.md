@@ -25,7 +25,7 @@ As the Nephilim attack, humanity is prepared for a fight having at least a fairl
 
 The struggle is fairly one-sided as the Nephilim take heavy losses but are also taking territory at an alarming rate. The number of systems they control and their reserves are unknown. The Nephilim begin striking at sensitive systems deep in Kingdom space.
 
-After some time and after Humanity has built an overwhelming naval force, the opposing forces seem to be at least somewhat balanced with neither side able to win out over the other. This stalemate is broken after the story of a young, daring pilot (a pilot of [[crown-air-wing|the Bones]], a top gun level elite [[fighter-force|starfighter]] squadron, given command as the squadron dies around him) makes a brave bid, and with the help of [[deployment-groups|Credence Strike Fleet 7.8]], takes down the Nephilim’s ace starfighter pilot.
+After some time and after Humanity has built an overwhelming naval force, the opposing forces seem to be at least somewhat balanced with neither side able to win out over the other. This stalemate is broken in 9354, in the starfighter war, when [[crown-air-wing|the Bones]], the Kingdom’s most elite [[fighter-force|starfighter]] squadron, fight alongside [[deployment-groups|Credence Strike Fleet 7.8]] and deal the Nephilim a blow they never recover from.
 
 Humanity’s forces slowly pull on their growing tug-of-war advantage until they find the Nephilim fortress homeworld. It takes centuries to encircle and break its system, but finally, all Nephilim and the AA are killed.
 

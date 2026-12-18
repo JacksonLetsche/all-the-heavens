@@ -214,7 +214,7 @@ for (const a of A) {
   const fm = ['---', `title: ${yq(a.title.replace(/\*/g, ''))}`, `category: ${yq(a.cat)}`, `summary: ${yq(summary)}`];
   fm.push(`order: ${a.order}`);
   // Captain 2026-12-17: only the Bones storyline stays in the private bible for now.
-  const PRIVATE = new Set(['crown-air-wing', 'the-bones-9354', 'last-sortie-of-the-bones']);
+  const PRIVATE = new Set(['bones-crew-histories', 'the-bones-9354', 'last-sortie-of-the-bones']);
   fm.push(`visibility: ${PRIVATE.has(a.slug) ? '"private"' : '"public"'}`);
   if (a.era) fm.push(`era: ${yq(a.era)}`);
   if (a.model) fm.push(`model: ${yq(a.model)}`);

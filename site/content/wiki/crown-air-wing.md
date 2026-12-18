@@ -3,7 +3,7 @@ title: "The Crown Air Wing and the Bones"
 category: "Kingdom Forces"
 summary: "The Crown Air Wing is a set of squadrons that all act independently but are the pinnacle of Humanity’s starfighter pilots. Acceptance is invite-only."
 order: 55
-visibility: "private"
+visibility: "public"
 model: "rapier"
 featured: true
 aliases: ["Crown Air Wing","the Bones","The Bones","Bones Squadron","Runner","Virgil"]
@@ -48,9 +48,7 @@ One of the only squadrons to have a full, unique paint job and not just an insig
 ### The Thorns
 Around the edge of the cockpit, each starship bears a dark red lining. Each kill of a manned enemy vessel gives that pilot the privilege of adding a single red thorn to that lining. Upon all the thorn slots being filled (50 kills), upon achieving your 51st kill, the first thorn may be recolored to gold. Each thorn may be replaced by a golden thorn after achieving 10 further kills per thorn. A pilot is considered an ace once he receives his first golden thorn and will be able to wear a golden thorn insignia on his dress uniform in accordance with how many golden thorns he has earned. A full crown of golden thorns is the unimaginable 541 kills. Achieving even 1 golden thorn is a mark of an exceptional pilot. Only a handful of pilots have even approached a full crown across the Crown Air Wing’s decorated lifetime, much less achieved it.
 
-Only two pilots ever achieved a full crown. David Crowley, and Charles Marshal. Crowley was credited with 648 kills before he died. He had a few callsigns, but after intercepting a [[nephilim|Nephilim]] transmission, one name stuck. Scourge. He, at his peak, was worth nearly a full escort of Crusader-class ships *on his own* when going against enemy sub-capital ships*.* Scourge was known to rout full enemy task forces just by his appearance.
-
-Charles was a different beast, and many military historians argue over which pilot would win against the other in a fair fight, but most side with Marshal. Marshal had a lifetime kill count of 696 and was known for his incredible skill at the sticks and his unmatchable knowledge of his airframe, where each part of it was and would need to be in any scenario, allowing him to fly in virtually any situation and be able to survive and succeed. His high risk-tolerance and obsessive training mixed with natural talent to create one of if not the greatest pilot the Kingdom ever saw.
+Only two pilots in the Wing’s history have ever completed a full crown.
 
 ## Starfighter Description
 
@@ -104,7 +102,7 @@ Unfailingly calm and encouraging. Knows failure procedures as second nature and 
 ### Flying Style
 Technically flawless and conservative, but decisive. Prevents bad situations from becoming disasters. Emotional backbone of the squadron with the ability to talk any pilot off a cliff, no matter the severity. Knows all contingencies and operations.
 
-**[[the-bones-9354|Blackbird]] —** ***Precision Specialist (Bones Six)***
+**Blackbird —** ***Precision Specialist (Bones Six)***
 
 ### Name: Hans Dietrich
 **Role:** Surgical strikes and timing
@@ -210,7 +208,7 @@ Maximum output. Rico fires more than necessary and does so aggressively. He supp
 
 **Wingman:** Kong
 ### Personality
-Adaptive, creative, and nearly impossible to fluster. Pinball earned his name after surviving a catastrophic debris engagement by ricocheting through wreckage without losing control.
+Adaptive, creative, and nearly impossible to fluster.
 
 ### Flying Style
 Chaos exploitation. Pinball treats debris fields, wreckage clouds, and battle detritus as terrain rather than hazards. He uses obstacles to mask movement and break enemy targeting.
@@ -241,25 +239,6 @@ Hyper-efficient engagement. Tax never fires unnecessarily. His shots are deliber
 - **Control & Pursuit:** BBL, Hound Dog
 
 - **Spatial Mastery:** High Dive, Pinball
-
-### V. INTERNAL DYNAMIC AFTER Runner & Blackbird ARRIVE
-The simultaneous promotion of Hans and Runner from dropship pilots creates a quiet fault line.
-
-- **Blackbird** represents:
-
-- Precision
-
-- Discipline
-
-- Controlled excellence
-
-- **Runner** represents:
-
-- Intuition
-
-- Risk acceptance and high risk tolerance
-
-- Unorthodox problem-solving
 
 ### VI. UNOFFICIAL SQUADRON MOTTO
 ### “Close enough is close enough.”
