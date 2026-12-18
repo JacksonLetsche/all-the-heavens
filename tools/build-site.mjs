@@ -26,7 +26,11 @@ const node = process.execPath;
 const withPrivate = process.env.INCLUDE_PRIVATE === '1';
 execFileSync(node, ['tools/build-index.mjs', path.join(out, 'content'), path.join(out, 'content'), 'public'], { stdio: 'inherit' });
 if (withPrivate) execFileSync(node, ['tools/build-index.mjs', path.join(out, 'private'), path.join(out, 'private')], { stdio: 'inherit' });
-else fs.rmSync(path.join(out, 'private'), { recursive: true, force: true });
+else {
+  fs.rmSync(path.join(out, 'private'), { recursive: true, force: true });
+  const home = path.join(out, 'index.html');
+  fs.writeFileSync(home, fs.readFileSync(home, 'utf8').replace(/<a href="private\/" id="bible">[^<]*<\/a>/, ''));
+}
 // Landing page for the bible: Access signs you in, then this sends you back into the site.
 if (withPrivate) fs.writeFileSync(path.join(out, 'private', 'index.html'), '<!DOCTYPE html><meta charset="utf-8"><title>Writer’s bible</title><meta http-equiv="refresh" content="0; url=../#wiki"><a href="../#wiki">Open the wiki</a>');
 // Cloudflare Pages: no caching of the bible at the edge.
