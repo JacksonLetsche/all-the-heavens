@@ -15,9 +15,9 @@ A Mourner's dense, mineralized carapace is biologically deposited, a living cera
 
 Where the Kingdom's armor is an active powered machine that buys time by spreading, slowing, and shouldering each strike across surface and duration, the Nephilim's armor is a living thing that renews itself as it is eroded. The two solutions fail in opposite regimes:
 
-- The Kingdom's Whipple System excels at surviving **brief, intense** punishment: a close-range duel, crossing a macrocannon sector, the opening seconds of an ambush, because its powered phases exist to smear and absorb a spike in time. It fails, like most armor, over time to **sustained** punishment once every tile is finite and dead, and heat accumulates faster than damaged radiators can shed it.
+The Kingdom's Whipple System excels at surviving **brief, intense** punishment: a close-range duel, crossing a macrocannon sector, the opening seconds of an ambush, because its powered phases exist to smear and absorb a spike in time. It fails, like most armor, over time to **sustained** punishment once every tile is finite and dead, and heat accumulates faster than damaged radiators can shed it.
 
-- The Nephilim's living carapace excels at surviving **sustained** punishment: a Mourner grinding in the line of fire for hours because its armor regrows as fast as it is eroded. It fails against **catastrophic instantaneous** strikes beyond what it can vent, because biology cannot regenerate faster than a relativistic impact, a high-mass GWE round, or a cutting lance depositing its energy.
+The Nephilim's living carapace excels at surviving **sustained** punishment: a Mourner grinding in the line of fire for hours because its armor regrows as fast as it is eroded. It fails against **catastrophic instantaneous** strikes beyond what it can vent, because biology cannot regenerate faster than a relativistic impact, a high-mass GWE round, or a cutting lance depositing its energy.
 
 This is the material root of the stalemate. The Kingdom outnumbers the Nephilim and brings overwhelming firepower and superior peak-defense engineering, but cannot finish the grind, because Nephilim armor vents much of each strike into Paraspace and regrows the rest faster than the Kingdom can erode it. The Nephilim cannot break the Kingdom's core, because their terror and sorcery have limited range and can be rendered ineffective, and because Kingdom capital ships survive long enough in any single engagement through the Whipple System to return devastating fire before they must withdraw to re-plate. The armor doctrines are not arbitrary engineering. They are the material expression of each side's strategic character, and the Whipple System is specifically what closed the Kingdom's survivability gap enough to turn the early-war rout into the centuries-long standoff.
 
@@ -33,43 +33,43 @@ Every strike on a Mourner meets its Paraspace tie before it meets the carapace. 
 | Braced | 80% | 40% | Guns at half rate; no hard maneuvering |
 | Inside a [[warden-class|Warden]] or Star Dome field | 0% | 0% | The tie is cut, and nothing vents |
 
-- **Thin ties.** Woes, Watchers and fighter-creatures have thinner ties than larger Mourners and vent half these shares.
+**Thin ties.** Woes, Watchers and fighter-creatures have thinner ties than larger Mourners and vent half these shares.
 
-- **Shifting posture** takes a few seconds, so a Kingdom ambush that lands first meets a Mourner unfocused.
+**Shifting posture** takes a few seconds, so a Kingdom ambush that lands first meets a Mourner unfocused.
 
-- **Energy weapons** vent poorly because the transfer muddies. The Super-Lance’s beam is why a Super-Lance shot counts at the energy-weapon share.
+**Energy weapons** vent poorly because the transfer muddies. The Super-Lance’s beam is why a Super-Lance shot counts at the energy-weapon share.
 
-- **Spacetime weapons.** Nothing vents a Jericho. Its collection strikes the geometry the carapace sits in, not the plate (VIII).
+**Spacetime weapons.** Nothing vents a Jericho. Its collection strikes the geometry the carapace sits in, not the plate (VIII).
 
 ## III. The Carapace Limit
 Whatever the vent does not take, the living carapace spreads across its plate network. Each class has a carapace limit: the most energy one strike can leave behind as a wound the Mourner can regrow (VII).
 
-- **Wound.** A strike that leaves up to the carapace limit behind breaks plates but nothing beneath them, and it regrows.
+**Wound.** A strike that leaves up to the carapace limit behind breaks plates but nothing beneath them, and it regrows.
 
-- **Breach.** Up to twice the limit, the strike goes through the carapace and cripples the Mourner: a drive, a gun battery or an organ is lost.
+**Breach.** Up to twice the limit, the strike goes through the carapace and cripples the Mourner: a drive, a gun battery or an organ is lost.
 
-- **Kill.** Beyond twice the limit, the Mourner dies.
+**Kill.** Beyond twice the limit, the Mourner dies.
 
-- **Bracing** doubles the largest kinetic strike a Mourner can take as a wound, because it halves what the vent leaves behind.
+**Bracing** doubles the largest kinetic strike a Mourner can take as a wound, because it halves what the vent leaves behind.
 
 ## IV. Stacking
 Damage on an open wound adds up, so rounds that land together on one spot count as one strike, and a hit on an unhealed wound counts against what is still open there. Mourners roll under fire to turn wounds away from the guns while they heal, and they avoid tight formations, where a Golgotha or a synchronized volley can find them.
 
 ## V. Regrowth, Slurry and Heat
-- **Regrowth.** The living core heals open damage at its class’s regrowth rate (VII) for as long as it has slurry.
+**Regrowth.** The living core heals open damage at its class’s regrowth rate (VII) for as long as it has slurry.
 
-- **Slurry.** Healing costs about 2,000 t of slurry per Tt of damage. About one capital plate, roughly 300,000 t, breaks for every 150 Tt the carapace absorbs, and the rest is heat. Each class carries a reserve measured in minutes of full regrowth. Styes carry 2–60 billion t, and Carrions refill from the wreckage they digest.
+**Slurry.** Healing costs about 2,000 t of slurry per Tt of damage. About one capital plate, roughly 300,000 t, breaks for every 150 Tt the carapace absorbs, and the rest is heat. Each class carries a reserve measured in minutes of full regrowth. Styes carry 2–60 billion t, and Carrions refill from the wreckage they digest.
 
-- **Heat.** Absorbed energy is heat, and the tie bleeds it off as the carapace heals, so the regrowth rate is also the heat limit. A Mourner taking damage faster than it heals builds up wounds and heat together until it withdraws.
+**Heat.** Absorbed energy is heat, and the tie bleeds it off as the carapace heals, so the regrowth rate is also the heat limit. A Mourner taking damage faster than it heals builds up wounds and heat together until it withdraws.
 
 ## VI. Plates and Depth
-- A capital plate is about 150 m across and a few meters thick, and the carapace is several plates deep (VII).
+A capital plate is about 150 m across and a few meters thick, and the carapace is several plates deep (VII).
 
-- A wound’s width is set by the class: about 1.2 km on a Butcher, 4 km on a Blight and 22 km on an Abaddon.
+A wound’s width is set by the class: about 1.2 km on a Butcher, 4 km on a Blight and 22 km on an Abaddon.
 
-- Its depth at the center is the open damage divided by the carapace limit, times the layer count. A 3c Golgotha leaves a Blight wound one or two of its ten layers deep and a 4c one about five. A 5c one breaches it, and one past about 5.2c kills it. A breach has gone through every layer into flesh.
+Its depth at the center is the open damage divided by the carapace limit, times the layer count. A 3c Golgotha leaves a Blight wound one or two of its ten layers deep and a 4c one about five. A 5c one breaches it, and one past about 5.2c kills it. A breach has gone through every layer into flesh.
 
-- An Abaddon’s carapace is deep enough that no sub-light round reaches its body.
+An Abaddon’s carapace is deep enough that no sub-light round reaches its body.
 
 ## VII. Class Ratings
 Ratings are for a fresh Mourner. The largest wound-only strike is the carapace limit divided by the share the vent leaves behind.
@@ -106,16 +106,16 @@ Escorts fight at screen range, where Mourner fire lands tighter (Humanity and th
 | 5 Crusaders vs Carrion | The Crusaders win in about a minute without loss; if it braces, about 5 minutes, losing one about a third of the time |
 | Steeple vs Carrion | The Steeple wins in about a minute |
 
-- **Michaels.** A 2c Golgotha wounds a Butcher, a 3c kills one in combat posture, and a 5c kills one in either posture. A 5c shot cripples a Blight in combat posture and only wounds a braced one, and killing one outright takes about 5.2c, or 5.8c braced. A Michael can charge that shot before contact in about 6 minutes of its full output (12 braced) and hold it about 5 minutes (2.5 braced), but a charge past five nines shows across the system, and a Blight that sees one braces or breaks off. In a running fight a Michael kills a Blight in about half an hour at 2c or 5c and wins barring a serious failure, while the Blight strips about a third of the armor where it fires. Its turrets alone would kill a Butcher in about 7 minutes.
+**Michaels.** A 2c Golgotha wounds a Butcher, a 3c kills one in combat posture, and a 5c kills one in either posture. A 5c shot cripples a Blight in combat posture and only wounds a braced one, and killing one outright takes about 5.2c, or 5.8c braced. A Michael can charge that shot before contact in about 6 minutes of its full output (12 braced) and hold it about 5 minutes (2.5 braced), but a charge past five nines shows across the system, and a Blight that sees one braces or breaks off. In a running fight a Michael kills a Blight in about half an hour at 2c or 5c and wins barring a serious failure, while the Blight strips about a third of the armor where it fires. Its turrets alone would kill a Butcher in about 7 minutes.
 
-- **Radiances.** A Butcher heals a Radiance’s spinal wounds about as fast as they land until its slurry runs out, and then the wounds stack. A Butcher with a Stye alongside, or one that breaks off when its reserve runs low, survives, so a lone Radiance usually wins but not always. Blights are a job for a Michael or a squadron: ten Radiances firing together kill one in about 30 minutes.
+**Radiances.** A Butcher heals a Radiance’s spinal wounds about as fast as they land until its slurry runs out, and then the wounds stack. A Butcher with a Stye alongside, or one that breaks off when its reserve runs low, survives, so a lone Radiance usually wins but not always. Blights are a job for a Michael or a squadron: ten Radiances firing together kill one in about 30 minutes.
 
-- **Abaddons.** No single ship kills an Abaddon in a running fight. One 8.4c Golgotha would kill it in combat posture (9c braced), and a Strike Fleet’s five Michaels firing together would need about 7c each (7.6c braced). But each lone shot takes about 4 hours of a Michael’s full output to charge (8 braced), and each of the five about 50 minutes (1.6 hours braced), and none holds more than seconds once charged. Every charge past five nines shows across the system like a Jericho’s draw, so an Abaddon that sees one closes, braces or leaves long before it is ready. The kill happens only when something has gone badly wrong for the Abaddon. A Line Squadron cannot outpace its regrowth. As a gauge of firepower, a Strike Fleet that could put every gun on a lone Abaddon would kill it in combat posture in about 8 minutes. Braced, it would wound it by about 300 Pt a minute, crippling it in about 35 minutes and killing it in about 70. In practice a Strike Fleet almost always meets an Abaddon with its strike group, and cornering a lone one is very unlikely. Terror also thins the fire: breaking a fifth of the crews in range stops a braced Abaddon’s wounds from growing. An Abaddon wins by killing the Michaels and Wardens first and leaving before its wounds catch up. A Battle Fleet firing everything kills one in about 2 minutes.
+**Abaddons.** No single ship kills an Abaddon in a running fight. One 8.4c Golgotha would kill it in combat posture (9c braced), and a Strike Fleet’s five Michaels firing together would need about 7c each (7.6c braced). But each lone shot takes about 4 hours of a Michael’s full output to charge (8 braced), and each of the five about 50 minutes (1.6 hours braced), and none holds more than seconds once charged. Every charge past five nines shows across the system like a Jericho’s draw, so an Abaddon that sees one closes, braces or leaves long before it is ready. The kill happens only when something has gone badly wrong for the Abaddon. A Line Squadron cannot outpace its regrowth. As a gauge of firepower, a Strike Fleet that could put every gun on a lone Abaddon would kill it in combat posture in about 8 minutes. Braced, it would wound it by about 300 Pt a minute, crippling it in about 35 minutes and killing it in about 70. In practice a Strike Fleet almost always meets an Abaddon with its strike group, and cornering a lone one is very unlikely. Terror also thins the fire: breaking a fifth of the crews in range stops a braced Abaddon’s wounds from growing. An Abaddon wins by killing the Michaels and Wardens first and leaving before its wounds catch up. A Battle Fleet firing everything kills one in about 2 minutes.
 
-- **The Jericho.** A Jericho punches into any other Mourner, drops its Walls inside and kills it. It cannot punch into an Abaddon: it bursts at the surface, where it can be neither vented nor spread, and leaves the Abaddon crippled but alive.
+**The Jericho.** A Jericho punches into any other Mourner, drops its Walls inside and kills it. It cannot punch into an Abaddon: it bursts at the surface, where it can be neither vented nor spread, and leaves the Abaddon crippled but alive.
 
-- **Denial.** Inside a Warden or Star Dome field nothing vents, and a single 5c Golgotha kills a Butcher. An Abaddon caught in a Warden field can neither vent nor jump away, and a Strike Fleet kills it in about 2 minutes. The Nephilim kill Wardens first and siege from outside Star Domes.
+**Denial.** Inside a Warden or Star Dome field nothing vents, and a single 5c Golgotha kills a Butcher. An Abaddon caught in a Warden field can neither vent nor jump away, and a Strike Fleet kills it in about 2 minutes. The Nephilim kill Wardens first and siege from outside Star Domes.
 
-- **Stations.** A [[space-stations|Bastion]]’s Rampart kills a Butcher in one round, or cripples a braced one, and ten landing together cripple a Blight and fifteen kill it. A Bastion’s Super-Lance kills a Blight in combat posture and cripples a braced one (Station Gun Specifications).
+**Stations.** A [[space-stations|Bastion]]’s Rampart kills a Butcher in one round, or cripples a braced one, and ten landing together cripple a Blight and fifteen kill it. A Bastion’s Super-Lance kills a Blight in combat posture and cripples a braced one (Station Gun Specifications).
 
-- **Small ships.** [[steeple-class|Steeples]] and Crusaders live by not being hit. A Butcher cripples one with its first heavy hit and kills it within a minute or two, and an Abaddon’s shells kill one outright.
+**Small ships.** [[steeple-class|Steeples]] and Crusaders live by not being hit. A Butcher cripples one with its first heavy hit and kills it within a minute or two, and an Abaddon’s shells kill one outright.

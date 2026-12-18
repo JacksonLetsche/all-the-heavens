@@ -10,7 +10,7 @@ infobox: {"Span":"9354–11000"}
 source: "The Final Crusade worldbuilding document"
 ---
 ## Strategic Situation
-- The front swings back and forth under **[[operation-pendulum|Operation Pendulum]]**. The [[nephilim|Nephilim]] no longer break inward at will, but the Kingdom also cannot yet reach their heart.
+The front swings back and forth under **[[operation-pendulum|Operation Pendulum]]**. The [[nephilim|Nephilim]] no longer break inward at will, but the Kingdom also cannot yet reach their heart.
 
 ## Theaters
 1. **[[the-reaches|The Stretch]] and Spokelands Theater**

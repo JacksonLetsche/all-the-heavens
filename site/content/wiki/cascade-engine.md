@@ -7,6 +7,8 @@ visibility: "public"
 aliases: ["Cascade Engine","Cascade Engines","Sig"]
 source: "The Final Crusade worldbuilding document"
 ---
+## Overview
+
 Originally created during the Colonization Period, the Cascade Engine is the single most powerful and reliable source of power humanity has at its disposal. A 10 Sig engine at Full outshines a thousand Suns, and by and large the Cascade Engine is the battery that powers the Kingdom. Colloquially known as **God’s Fireplace**.
 
 Humanity still uses fission as a cheaper alternative where an application needs less risk, lower output and a lower construction bill, and fission plants kindle cold engines (Section VII). Because of the engine’s risk and complexity, [[fighter-force|starfighters]] and other small craft run on high-impact fusion instead.
@@ -14,21 +16,21 @@ Humanity still uses fission as a cheaper alternative where an application needs 
 ## I. Principle of Operation
 Every usable watt a Cascade Engine makes passes through a singularity, and that is the governing limit of the machine.
 
-- **Pillars and Ember.** At its simplest, the engine is a pair of conductive **pillars** mounted on the ceiling and floor of a heavily shielded chamber, the hearth. Their points nearly touch. When active, the pillars compress reality into a small glowing orb, the **Ember**, which releases energy without limit.
+**Pillars and Ember.** At its simplest, the engine is a pair of conductive **pillars** mounted on the ceiling and floor of a heavily shielded chamber, the hearth. Their points nearly touch. When active, the pillars compress reality into a small glowing orb, the **Ember**, which releases energy without limit.
 
-- **Dark yield.** That energy is useless on its own. It comes out *dark*: it barely interacts with matter, the way a flood of neutrinos passes through a planet. Coils, plates and shielding are all transparent to it.
+**Dark yield.** That energy is useless on its own. It comes out *dark*: it barely interacts with matter, the way a flood of neutrinos passes through a planet. Coils, plates and shielding are all transparent to it.
 
-- **The singularity as translator.** The one thing that catches every form of energy is an event horizon, because gravity couples to all energy without exception. The engine therefore induces one or more small **singularities** beside the Ember, each held off matter by a containment fence in its own cradle. Each singularity drinks the Ember’s dark yield and re-radiates it as ordinary energy into the chamber’s collector lining which feeds the ship’s power bus.
+**The singularity as translator.** The one thing that catches every form of energy is an event horizon, because gravity couples to all energy without exception. The engine therefore induces one or more small **singularities** beside the Ember, each held off matter by a containment fence in its own cradle. Each singularity drinks the Ember’s dark yield and re-radiates it as ordinary energy into the chamber’s collector lining which feeds the ship’s power bus.
 
-- **The cradle walls.** Each fence also presents its singularity to the ship at one-hundredth of its true mass, the same misreporting a Jericho’s Walls use at a thousandth. A 100,000-tonne singularity weighs on its cradle and pulls on the hull like 1,000 tonnes. The walls rise at the strike and hold until the unwind. Unlike a Jericho, a cradle runs up no debt: its walls pay what the hidden mass is owed as it comes due, from a vanishing fraction of the singularity’s own throughput. (A Jericho in flight has no Ember feeding it, so its debt accrues.) When a fence fails, its walls fall with nothing owed, and the singularity is simply its full mass again.
+**The cradle walls.** Each fence also presents its singularity to the ship at one-hundredth of its true mass, the same misreporting a Jericho’s Walls use at a thousandth. A 100,000-tonne singularity weighs on its cradle and pulls on the hull like 1,000 tonnes. The walls rise at the strike and hold until the unwind. Unlike a Jericho, a cradle runs up no debt: its walls pay what the hidden mass is owed as it comes due, from a vanishing fraction of the singularity’s own throughput. (A Jericho in flight has no Ember feeding it, so its debt accrues.) When a fence fails, its walls fall with nothing owed, and the singularity is simply its full mass again.
 
-- **The square law.** A singularity can drink only as fast as its horizon allows, and a horizon’s capture area grows with the square of its mass. The Ember can give infinitely, but every singularity has a maximum safe size: **the Brink.**
+**The square law.** A singularity can drink only as fast as its horizon allows, and a horizon’s capture area grows with the square of its mass. The Ember can give infinitely, but every singularity has a maximum safe size: **the Brink.**
 
 To make more power, an engine runs more singularities. A 1 Sig engine runs one and is the smallest built, and a 10 Sig engine is typically the largest. The exception is [[astrea-vulcanus|Astrea Vulcanus]], which runs four 30 Sig engines.
 
-- **The knife-edge.** Black holes have negative heat capacity: starve one and it runs hotter and burns away faster, overfeed one and its capture area widens. The pillars’ compression and the singularity’s size must therefore always grow or shrink together.
+**The knife-edge.** Black holes have negative heat capacity: starve one and it runs hotter and burns away faster, overfeed one and its capture area widens. The pillars’ compression and the singularity’s size must therefore always grow or shrink together.
 
-- At Full, each singularity passes the mass-equivalent of about 426 million tonnes per second while holding only 100,000 tonnes. A feed imbalance of one part in a million shifts its mass by about 0.4% per second. One part in a hundred thousand carries it from Full to the Brink in about five seconds.
+At Full, each singularity passes the mass-equivalent of about 426 million tonnes per second while holding only 100,000 tonnes. A feed imbalance of one part in a million shifts its mass by about 0.4% per second. One part in a hundred thousand carries it from Full to the Brink in about five seconds.
 
 #### Cascade Engine terms
 | **Term** | **Meaning** |
@@ -80,11 +82,11 @@ Heat is a fixed fraction of output up to Full. Past Full, a stretched singularit
 | The Brink | 120% | 144% | 11.5 TW | Deployed | The deliberate gamble (Section V) |
 
 #### Ramp rates
-- **Standard:** 0.5% of rated mass per second, banked to Full in about 2.5 minutes.
+**Standard:** 0.5% of rated mass per second, banked to Full in about 2.5 minutes.
 
-- **Combat:** 2% per second, banked to Full in about 35 seconds.
+**Combat:** 2% per second, banked to Full in about 35 seconds.
 
-- **Crash:** 5% per second, about 14 seconds, with sharply higher flashpoint risk.
+**Crash:** 5% per second, about 14 seconds, with sharply higher flashpoint risk.
 
 In balance terms, a combat ramp is the SI deliberately unbalancing the feed by about five parts per million.
 
@@ -101,15 +103,15 @@ Stowed radiators carry everything up to Full, but Redline and the Brink require 
 | Required | Up to Full | Redline and the Brink |
 | Time to deploy | — | ~60 s on a Michael, ~10 s on a Crusader |
 
-- **Stowed rating.** The 2 TW per Sig covers Full’s hearth heat plus 1 TW per Sig of headroom for system heat. The armor’s load never reaches them (Armor load, below). Kingdom radiators run near 4,300 K, hotter than tungsten melts, and shed about 20 MW per square meter.
+**Stowed rating.** The 2 TW per Sig covers Full’s hearth heat plus 1 TW per Sig of headroom for system heat. The armor’s load never reaches them (Armor load, below). Kingdom radiators run near 4,300 K, hotter than tungsten melts, and shed about 20 MW per square meter.
 
-- **Trough area.** That works out to about 0.1 km² of trough per Sig. A 20 Sig Michael needs about 2 km², while the smallest [[crusader-class|Crusaders]] give close to a third of their hull to radiators.
+**Trough area.** That works out to about 0.1 km² of trough per Sig. A 20 Sig Michael needs about 2 km², while the smallest [[crusader-class|Crusaders]] give close to a third of their hull to radiators.
 
-- **Shutters closed.** With shutters closed, stowed radiators shed nothing. The thermal spine can bank about 20 seconds of Full-level hearth heat before damage.
+**Shutters closed.** With shutters closed, stowed radiators shed nothing. The thermal spine can bank about 20 seconds of Full-level hearth heat before damage.
 
-- **Armor load.** The thermal spine feeds everything the Whipple System absorbs into the singularities as mass: about 47 t per Tt, a trace against the 426 million t a second each one passes, which the SI trims like any other feed imbalance. A singularity’s output grows with the square of its mass, so heavy fire lifts output instead of cooking the ship. A Michael under a [[mourners|Blight]]’s fire gains about 4% a minute, and under an Abaddon’s about 60% a minute, reaching Redline in about 20 seconds and the Brink in about 45 unless the SI trims the feed. Running above Full still needs deployed radiators.
+**Armor load.** The thermal spine feeds everything the Whipple System absorbs into the singularities as mass: about 47 t per Tt, a trace against the 426 million t a second each one passes, which the SI trims like any other feed imbalance. A singularity’s output grows with the square of its mass, so heavy fire lifts output instead of cooking the ship. A Michael under a [[mourners|Blight]]’s fire gains about 4% a minute, and under an Abaddon’s about 60% a minute, reaching Redline in about 20 seconds and the Brink in about 45 unless the SI trims the feed. Running above Full still needs deployed radiators.
 
-The governing rule: a ship can only run as many Sigs and at the power levels its surviving radiators can carry. A ship whose radiators are shot away must throttle back, and its Whipple System and guns weaken with it (Humanity and the Whipple System, VII).
+**The governing rule:** a ship can only run as many Sigs and at the power levels its surviving radiators can carry. A ship whose radiators are shot away must throttle back, and its Whipple System and guns weaken with it (Humanity and the Whipple System, VII).
 
 ## V. Running on the Brink
 A commander who runs on the Brink gets 144% output and more power than every system can use at its standard rate, effectively supercharging everything, at the price of exposed radiators and an engine at the edge of instability. On the Brink, a 20 Sig Michael makes 28.8 Sig, about 2,880 Suns.
@@ -119,17 +121,17 @@ A commander who runs on the Brink gets 144% output and more power than every sys
 A combat ramp back to Full takes ten seconds and overruns the spine by about half. Only a crash ramp, about four seconds, gets the ship down in time, and it carries its own flashpoint risk.
 
 #### The engine risk
-- An undamaged engine with healthy SI breaches the Brink about once per 130 ten-minute stretches.
+An undamaged engine with healthy SI breaches the Brink about once per 130 ten-minute stretches.
 
-- Damage near a hearth or a degraded SI multiplies that rate.
+Damage near a hearth or a degraded SI multiplies that rate.
 
-- A two-engine Michael faces roughly a 1.5% chance per ten minutes that one engine breaches.
+A two-engine Michael faces roughly a 1.5% chance per ten minutes that one engine breaches.
 
-- A breach triggers emergency caging and costs that engine for the rest of the fight.
+A breach triggers emergency caging and costs that engine for the rest of the fight.
 
-- About one breach in a thousand outruns the cages (Section IX).
+About one breach in a thousand outruns the cages (Section IX).
 
-- Pillar tips wear 100 times faster on the Brink.
+Pillar tips wear 100 times faster on the Brink.
 
 ## VI. Regulation and Crew
 Regulation load scales linearly. Each singularity is one unit of work, and every Cascade Engine is at least partly run by the ship’s SI. Holding balance to parts per million takes about ten million trim corrections per second per singularity, far beyond human speed. The crew set postures, authorize ramps and Brink runs, and watch the SI, which does the trimming.
@@ -166,15 +168,15 @@ Lighting a cold engine takes hours and shutting one down takes longer, so ships 
 ## VIII. Hearth Layout
 A 10 Sig hearth is a chamber about 120 m tall built around an Ember about from 1 to 18 m across depending on intensity and intended power output.
 
-- **Pillar tips:** 10–20 cm apart.
+**Pillar tips:** 10–20 cm apart.
 
-- **Ember:** about 1 m across when banked, about 6 m at Full in a 1 Sig engine and about 18 m in a 10 Sig.
+**Ember:** about 1 m across when banked, about 6 m at Full in a 1 Sig engine and about 18 m in a 10 Sig.
 
-- **Cradles:** a horizontal ring around the Ember, about 40 m across in a 10 Sig.
+**Cradles:** a horizontal ring around the Ember, about 40 m across in a 10 Sig.
 
-- **Chamber height:** about 40 m (1 Sig), 120 m (10 Sig) and 400 m (30 Sig).
+**Chamber height:** about 40 m (1 Sig), 120 m (10 Sig) and 400 m (30 Sig).
 
-- **Fired mass:** about 1,000 t (1 Sig), 10,000 t (10 Sig) and 30,000 t (30 Sig), the lit singularities at Full as the hull feels them through the cradle walls. Their true mass is a hundred times that.
+**Fired mass:** about 1,000 t (1 Sig), 10,000 t (10 Sig) and 30,000 t (30 Sig), the lit singularities at Full as the hull feels them through the cradle walls. Their true mass is a hundred times that.
 
 Nobody enters a lit hearth. Each singularity’s own Hawking glow at rated mass is about 36 petawatts of gamma radiation.
 
@@ -246,15 +248,15 @@ Banks are the pulse capacitors for weapons and Whipple tiles, plus the rupture b
 
 What things cost
 
-- Golgotha: 25 Sig-seconds per second of causal debt, which follows the presented speed, so each extra multiple of c multiplies the cost about 3.2 times. A standard shot (2c, billed for 1 second) costs about 152 Sig-seconds, or one shot every 43 seconds on combat posture’s 3.5 Sig. A 1-second 5c shot costs about 5,570, and a 10.1c shot about 2 million. The cost is the BS-7’s anchor, not accelerating the slug.
+**Golgotha:** 25 Sig-seconds per second of causal debt, which follows the presented speed, so each extra multiple of c multiplies the cost about 3.2 times. A standard shot (2c, billed for 1 second) costs about 152 Sig-seconds, or one shot every 43 seconds on combat posture’s 3.5 Sig. A 1-second 5c shot costs about 5,570, and a 10.1c shot about 2 million. The cost is the BS-7’s anchor, not accelerating the slug.
 
-- Nails: negligible, since their limit is loading time, not power. Select waived Nails pay the BS-7’s anchor like any waived round.
+**Nails:** negligible, since their limit is loading time, not power. Select waived Nails pay the BS-7’s anchor like any waived round.
 
-- Jericho: arming and launch draw about 200 Sig-seconds. The singularity itself is made off-ship and is never drawn from a Cascade Engine.
+**Jericho:** arming and launch draw about 200 Sig-seconds. The singularity itself is made off-ship and is never drawn from a Cascade Engine.
 
-- Lens beam: one 10 Sig engine for the burn, 10 Sig-seconds at the standard 1 second and 15 at the cap. The lens is spent with the shot.
+**Lens beam:** one 10 Sig engine for the burn, 10 Sig-seconds at the standard 1 second and 15 at the cap. The lens is spent with the shot.
 
-- Conventional turret GWEs: negligible at this scale.
+**Conventional turret GWEs:** negligible at this scale.
 
 ## XII. Paraspace Energy
 A rupture requires a ship to reach an energy threshold set by its mass, while the [[paraspace|Guide Anchor]] costs every hull the same.

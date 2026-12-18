@@ -10,6 +10,8 @@ embedTitle: "Kingdom Combat Frame visualiser"
 embedNote: "The Combat Frame visualiser: drag to orbit, move the sliders to place a contact and hear how it is called."
 source: "The Final Crusade worldbuilding document"
 ---
+## Overview
+
 In order for ships to be able to communicate effectively in three-dimensional space with no immediately apparent cardinal directions, in addition to the newly introduced scale of space combat, a new system had to be devised: the KCF or Kingdom Combat Frame.
 
 The KCF exists because “north,” “up,” and “toward the enemy” are meaningless in deep space unless every friendly unit agrees on the same reference.
@@ -31,19 +33,16 @@ The combat frame consists of three perpendicular axes: longitudinal, lateral, an
 **Axis 1**: Longitude (forwards and backwards)
 
 - Line (Forward)
-
 - Wake (Aft)
 
 **Axis 2**: Lateral (left and right)
 
 - Lee (left)
-
 - Gale (right)
 
 **Axis 3**: Vertical (up and down)
 
 - Zenith [abbreviated to Zen] (up)
-
 - Nadir [abbreviated to Nad] (down)
 
 The KCF is transmitted at first contact, at the beginning of a planned action, and whenever the tactical picture becomes confused.
@@ -69,60 +68,60 @@ This is particularly important for [[paraspace|Paraspace]] actions. A ship’s h
 The Kingdom retains the Imperial mile as the foundational close-range unit. It adds a factor-of-one-hundred ladder so crews can speak across the enormous spaces of fleet combat without strings of five- or six-digit numbers.
 
 #### Mile
-- **Distance**: 1 mile
+**Distance**: 1 mile
 
-- **Typical use**: docking, formation, dogfights, close-in weapons or major fleet clashes
+**Typical use**: docking, formation, dogfights, close-in weapons or major fleet clashes
 
-- **Spoken**: mile(s)
+**Spoken**: mile(s)
 
 #### Centimile
-- **Distance**: 100 miles
+**Distance**: 100 miles
 
-- **Typical use**: fighter screens, escort geometry, local fleet maneuver, defensive firing solutions
+**Typical use**: fighter screens, escort geometry, local fleet maneuver, defensive firing solutions
 
-- **Spoken**: cent(s)
+**Spoken**: cent(s)
 
 #### Myriamile
-- **Distance**: 10,000 miles
+**Distance**: 10,000 miles
 
-- **Typical use**: fleet separation, long range intercepts, operational fire geometry
+**Typical use**: fleet separation, long range intercepts, operational fire geometry
 
-- **Spoken**: myr [meer] (singular), myria [meer-ia] (plural)
+**Spoken**: myr [meer] (singular), myria [meer-ia] (plural)
 
 #### Megamile
-- **Distance**: 1,000,000 miles
+**Distance**: 1,000,000 miles
 
-- **Typical use**: system scale posture, distant force locations, cross-system firing solutions, major approach vectors
+**Typical use**: system scale posture, distant force locations, cross-system firing solutions, major approach vectors
 
-- **Spoken**: meg(s)
+**Spoken**: meg(s)
 
 #### Examples
-- Fighter pilot: “Heavy contact, twelve-point-five cents.”
+**Fighter pilot:** “Heavy contact, twelve-point-five cents.”
 
-- Fire control data: “Track 461: range twelve-point-four-nine-eight-one myria. Solution follows.”
+**Fire control data:** “Track 461: range twelve-point-four-nine-eight-one myria. Solution follows.”
 
 The human voice net gives only the precision required to decide, while the Choir or a ship’s tactical system carries the full precision through encrypted data. That suits a civilization whose Gull vessels supply long-range detection and whose Choir systems provide exceptional tactical computation and fire-control coordination.
 
 #### Operational range bands
-- **Hand Range:** 0-10 miles
+**Hand Range:** 0-10 miles
 
-- Docking, boarding approach, collision danger, close dogfight
+Docking, boarding approach, collision danger, close dogfight
 
-- **Close Range:** 10-100 miles
+**Close Range:** 10-100 miles
 
-- Fighter battle, immediate escort work
+Fighter battle, immediate escort work
 
-- **Screen Range:** 1-100 cents
+**Screen Range:** 1-100 cents
 
-- Pickets, fighter screens, local strike-fleet maneuvers
+Pickets, fighter screens, local strike-fleet maneuvers
 
-- **Fleet Range:** 1-100 myria
+**Fleet Range:** 1-100 myria
 
-- Capital-ship geometry, outer intercept, concentrated fleet action
+Capital-ship geometry, outer intercept, concentrated fleet action
 
-- **System Range:** 1+ megs
+**System Range:** 1+ megs
 
-- Major force positioning, strategic approach, system defense posture
+Major force positioning, strategic approach, system defense posture
 
 ### Position and Bearing
 The Kingdom uses two related methods: **bearing and elevation** **calls** for moving or newly detected contacts, and **Datum grid calls** for fixed positions, persistent targets, rendezvous volumes, firing boxes, mines, survivors, wreckage, or named maneuver points.
@@ -131,35 +130,20 @@ The Kingdom uses two related methods: **bearing and elevation** **calls** for mo
 Bearing is a three-digit angular value measured around the Line, Gale, Wake, Lee plane.
 
 - 000
-
 - Line
-
 - 045
-
 - Line-Gale
-
 - 090
-
 - Gale
-
 - 135
-
 - Wake-Gale
-
 - 180
-
 - Wake
-
 - 225
-
 - Wake-Lee
-
 - 270
-
 - Lee
-
 - 315
-
 - Line-Lee
 
 Elevation is stated relative to that plane with **Zen plus for** Zenithward elevation and **Nad minus for** Nadirward elevation. **Plane** or **zero** when the contact is level with the combat plane.
@@ -195,76 +179,53 @@ The standardized order for a new contact is:
 This tells the listener:
 
 - There are two confirmed enemy fighter-scale contacts.
-
 - They are 600 miles away.
-
 - They are 85° toward Gale from Line.
-
 - They are 21° Zenithward.
-
 - They are traveling toward Wake-Lee.
-
 - They are actively threatening the friendly force.
-
 - The identification is visual, not merely sensor-derived.
 
 ### Contact Identity Terms
-- **Friendly** – positively identified Kingdom unit
+**Friendly** – positively identified Kingdom unit
 
-- **Saint** – friendly unit of special protection priority: civilian, medical, disabled, rescue, or other protected asset
+**Saint** – friendly unit of special protection priority: civilian, medical, disabled, rescue, or other protected asset
 
-- **Unknown** – contact detected but not classified
+**Unknown** – contact detected but not classified
 
-- **Bogey** – unknown fighter-sized, aircraft-sized, or maneuvering small craft
+**Bogey** – unknown fighter-sized, aircraft-sized, or maneuvering small craft
 
-- **Devil** – confirmed hostile fighter, bomber, gunship, attack craft, or sub-capital ship
+**Devil** – confirmed hostile fighter, bomber, gunship, attack craft, or sub-capital ship
 
-- **Hostile** – confirmed enemy unit of any class, usually used before capital ship identification
+**Hostile** – confirmed enemy unit of any class, usually used before capital ship identification
 
-- **Ghost** – ambiguous or anomalous contact, possible decoy, spoof, sensor artifact, DSE remnant, or unclassified threat
+**Ghost** – ambiguous or anomalous contact, possible decoy, spoof, sensor artifact, DSE remnant, or unclassified threat
 
-- **Boil** – biological or contamination threat, potentially plague carrying, [[nephilim|Nephilim]] derived, or unsafe to recover
+**Boil** – biological or contamination threat, potentially plague carrying, [[nephilim|Nephilim]] derived, or unsafe to recover
 
-- **Angel** – verified divine or angelic manifestation, not casual slang and never a generic friendly call. Tightly regulated with severe punishments for misuse.
+**Angel** – verified divine or angelic manifestation, not casual slang and never a generic friendly call. Tightly regulated with severe punishments for misuse.
 
 ### Vessel Identification
 Use the shortest, reliable class term. Things like “three devils” are helpful, but if it is clear it’s two reavers and a wyrm, say that instead or in addition to if time permits. Things like “Hostile” are most helpful when added to the ship classification, particularly for capital ships, for example: “Hostile Butcher…” and then provide relevant vector information.
 
 ### Threat Status Calls
 - **Cold** - moving away from the friendly force or no longer pressing an attack
-
 - **Hot** - oriented toward friendlies and actively threatening or attacking
-
 - **Closing** – range is decreasing
-
 - **Opening** – range is increasing
-
 - **Crossing** – passing across the engagement volume rather than directly toward or away
-
 - **Flanking** – moving laterally to establish a side attack
-
 - **Committing** – deliberately entering an attack lane or fight
-
 - **Breaking** – abrupt evasive maneuver or disengagement
-
 - **Dragging** – drawing pursuers into friendly weapons or trap
-
 - **Screening** – protecting a larger, higher value asset
-
 - **Kindle** – heavy energy weapon charging, aligned, or imminently firing
-
 - **Tone** – targeting lock, inbound fire warning, or imminent weapon threat
-
 - **Bio** – suspected biological/contamination payload
-
 - **Boarder** – boarding, ramming, capture, or close assault threat
-
 - **Blind** – sensors degraded, jammed, spoofed, or unreliable
-
 - **Cripple** – enemy damaged, disabled, or tactically limited but not confirmed dead
-
 - **Dead** – destruction confirmed by visual, sensor, or fire-control evidence
-
 - **Ballistic** – enemy or friendly is operational but no longer has control of thrust or orientation and is now fully ballistic
 
 ### Standard radio examples
@@ -334,13 +295,9 @@ A [[deployment-groups|strike fleet]] has entered a system and now fights a Nephi
 The same simple grammatical rules apply everywhere:
 
 - **Line** and **Wake** replace positive/negative longitudinal numbers.
-
 - **Gale** and **Lee** replace positive/negative lateral numbers.
-
 - **Zen** and **Nad** replace positive/negative vertical numbers.
-
 - Never state a naked negative number when a directional word will remove ambiguity.
-
 - State the range unit once per position report unless components use different units.
 
 **Distance Standard:** The standard mile remains the close-combat measure. A cent equals 100 miles. A Myr equals 10,000 miles, with the plural myria, and a meg equals 1,000,000 miles, with the plural megs. Crews use the largest unit that keeps reported range clear and tactically useful.

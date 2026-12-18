@@ -9,10 +9,12 @@ aliases: ["The Pyre of Souls","Pyre of Souls"]
 infobox: {"Location":"Mizra System","Date":"c. 10350–10370","Era":"Era V"}
 source: "The Final Crusade worldbuilding document"
 ---
-- In Mizra, [[diaconate|Diaconate]] and regular troops assault a [[nephilim|Nephilim]] biomass refinery built around a former Kingdom station.
+## Overview
 
-- They find liquefied humans feeding [[mourners|Mourners]] and prisoners slowly torn apart as living seasoning.
+In Mizra, [[diaconate|Diaconate]] and regular troops assault a [[nephilim|Nephilim]] biomass refinery built around a former Kingdom station.
 
-- Despite orders to retrieve tech/intel, a Diaconate team demolishes the core facilities after extracting all salvageable prisoners.
+They find liquefied humans feeding [[mourners|Mourners]] and prisoners slowly torn apart as living seasoning.
 
-- The Pyre is later taught as a central case where righteous judgment overrode purely utilitarian orders.
+Despite orders to retrieve tech/intel, a Diaconate team demolishes the core facilities after extracting all salvageable prisoners.
+
+The Pyre is later taught as a central case where righteous judgment overrode purely utilitarian orders.

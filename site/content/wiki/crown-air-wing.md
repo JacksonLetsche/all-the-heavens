@@ -9,9 +9,11 @@ featured: true
 aliases: ["Crown Air Wing","the Bones","The Bones","Bones Squadron","Runner","Virgil"]
 source: "The Final Crusade worldbuilding document"
 ---
+## Overview
+
 The Crown Air Wing is a set of squadrons that all act independently but are the pinnacle of Humanity’s [[fighter-force|starfighter]] pilots. Acceptance is invite-only. Becoming a Crown pilot promotes one into a Pilot of the Standard, the highest rank possible for a pilot in the Kingdom’s navy.
 
-Across the Wing: 12 [[seraph-class|Seraphs]], 24 [[crusader-class|Crusaders]], and well over 144 pilots, since the Wing carries more than fighter pilots.
+**Across the Wing:** 12 [[seraph-class|Seraphs]], 24 [[crusader-class|Crusaders]], and well over 144 pilots, since the Wing carries more than fighter pilots.
 
 ## The Bones
 A small Seraph-class carrier, *The Boneyard*, is the exclusive carrier for the Bones Squadron.
@@ -48,10 +50,13 @@ A single pilot with no co-pilot. Twin engines running on small fusion reactors t
 ### Virgil
 *Squadron Lead (Bones One)*
 
-- **Name:** Gaius Hale
-- **Appearance:** average height, buzzcut and white stubble
-- **Role:** Command and cohesion
-- **Wingman:** Baldr
+**Name:** Gaius Hale
+
+**Appearance:** average height, buzzcut and white stubble
+
+**Role:** Command and cohesion
+
+**Wingman:** Baldr
 
 #### Personality
 Virgil is a natural-born leader whose authority never feels forced. He is widely read in classical literature—epics, philosophy, ancient military treatises—and frequently quotes them, though never pretentiously. His leadership style is calm, measured, and deeply human. He listens more than he speaks, and when he does speak, people tend to comply without argument.
@@ -62,10 +67,13 @@ Deliberate, composed, and anticipatory. Virgil does not react, rather he positio
 ### Baldr
 *Defensive Lead / Senior Pilot (Bones Two)*
 
-- **Name:** Erik Faulk
-- **Appearance:** bald with some scarring around the neck
-- **Role:** Squadron shield and rear-guard
-- **Wingman:** Virgil
+**Name:** Erik Faulk
+
+**Appearance:** bald with some scarring around the neck
+
+**Role:** Squadron shield and rear-guard
+
+**Wingman:** Virgil
 
 #### Personality
 Quiet, deeply responsible, and dryly funny. Bald early in his career, he embraced the callsign without comment. His understated humor stabilizes the squadron under stress. He is the oldest of the group and takes responsibility for the motley gang.
@@ -76,10 +84,13 @@ Defensive mastery, disengagement under fire, and damage mitigation. Famous for r
 ### Gimbal
 *Stability Anchor*
 
-- **Name:** Gideon Vance
-- **Appearance:** shorter with blond hair and kinder eyes than one would expect from a top-of-the-line pilot
-- **Role:** Emotional backbone and contingency specialist
-- **Wingman:** High Dive
+**Name:** Gideon Vance
+
+**Appearance:** shorter with blond hair and kinder eyes than one would expect from a top-of-the-line pilot
+
+**Role:** Emotional backbone and contingency specialist
+
+**Wingman:** High Dive
 
 #### Personality
 Unfailingly calm and encouraging. Knows failure procedures as second nature and talks pilots through emergencies with measured clarity.
@@ -90,9 +101,11 @@ Technically flawless and conservative, but decisive. Prevents bad situations fro
 ### Blackbird
 *Precision Specialist (Bones Six)*
 
-- **Name:** Hans Dietrich
-- **Role:** Surgical strikes and timing
-- **Wingman:** Runner
+**Name:** Hans Dietrich
+
+**Role:** Surgical strikes and timing
+
+**Wingman:** Runner
 
 #### Personality
 Quiet, exacting, and deeply methodical. Blackbird approaches flying the way a watchmaker approaches machinery. His discipline extends beyond gunnery into power usage, vector selection, comms timing, and formation spacing. He was promoted alongside Runner due to unmistakable talent, despite lacking the same bravado. He has never been known to make a mistake.
@@ -103,10 +116,13 @@ Immaculate control. Blackbird flies with minimal wasted motion, minimal thrust v
 ### Runner
 *Assault Wildcard (Bones Seven)*
 
-- **Name:** Charles Marshal
-- **Role:** High-risk penetration and decisive action
-- **Wingman:** Blackbird
-- **Background:** If there is a gap, however suicidal it looks, he assumes he can fit a ship through it. He knows the limits of his aircraft, mostly because he’s constantly riding them.
+**Name:** Charles Marshal
+
+**Role:** High-risk penetration and decisive action
+
+**Wingman:** Blackbird
+
+**Background:** If there is a gap, however suicidal it looks, he assumes he can fit a ship through it. He knows the limits of his aircraft, mostly because he’s constantly riding them.
 
 #### Personality
 Bold, unpredictable, and fearless. Will discard doctrine when a daring solution presents itself. Runner treats risk the way most pilots treat turbulence, noticed but basically irrelevant. Under the bravado sits a hard, almost ascetic sense of duty, and it does weigh on him even if he never lets it show. If someone has to flip the coin and see if the Lord lets it land on its edge, it might as well be him.
@@ -117,10 +133,13 @@ Limit-pushing to the extreme, unconventional, and aggressive. He dives for low-p
 ### BBL
 *Close-In Specialist*
 
-- **Name:** Blaize Locke
-- **Appearance:** tan with wavy black hair and an easygoing smirk
-- **Role:** Proximity pressure and denial
-- **Wingman:** Hound Dog
+**Name:** Blaize Locke
+
+**Appearance:** tan with wavy black hair and an easygoing smirk
+
+**Role:** Proximity pressure and denial
+
+**Wingman:** Hound Dog
 
 #### Personality
 Relaxed, irreverent, and deeply confident. BBL has an unnerving habit of flying *extremely* close to other craft—friendly or hostile. He jokes constantly, even in combat, but is deadly serious about protecting his wingmen.
@@ -131,10 +150,13 @@ Tail-hugging predator. BBL thrives in close formation chaos, sitting just off an
 ### High Dive
 *Vertical Engagement Specialist*
 
-- **Name:** Alton Pendel
-- **Appearance:** tall and thinner with long features
-- **Role:** Altitude dominance
-- **Wingman:** Gimbal
+**Name:** Alton Pendel
+
+**Appearance:** tall and thinner with long features
+
+**Role:** Altitude dominance
+
+**Wingman:** Gimbal
 
 #### Personality
 Ironically afraid of heights when standing still, utterly fearless at speed. High Dive is thoughtful, slightly anxious off-duty, and razor-focused in the cockpit. He trusts engines more than gravity.
@@ -145,10 +167,13 @@ Extreme vertical profiles. High Dive prefers steep insertion angles, high-speed 
 ### Kong
 *Brawler*
 
-- **Name:** Titus Laudor
-- **Appearance:** hairy man with a big smile, taller, but muscular enough to tear a man in half longways
-- **Role:** Chaos induction
-- **Wingman:** Pinball
+**Name:** Titus Laudor
+
+**Appearance:** hairy man with a big smile, taller, but muscular enough to tear a man in half longways
+
+**Role:** Chaos induction
+
+**Wingman:** Pinball
 
 #### Personality
 Good-natured, physically large, and endlessly amused by small things—most famously bananas. Kong is emotionally steady, rarely rattled, and acts as a morale anchor for the squadron.
@@ -159,10 +184,13 @@ Brute-force interception. Kong uses aggressive acceleration, collision-risk mane
 ### Hound Dog
 *Tracker*
 
-- **Name:** Caleb Vossler
-- **Appearance:** average sized man with firm brows, poised stance
-- **Role:** Persistent pursuit
-- **Wingman:** BBL
+**Name:** Caleb Vossler
+
+**Appearance:** average sized man with firm brows, poised stance
+
+**Role:** Persistent pursuit
+
+**Wingman:** BBL
 
 #### Personality
 Proud and relentless. Once Hound Dog locks onto a target, he will follow it across half a battlespace if necessary.
@@ -173,10 +201,13 @@ Extended pursuit. Exceptional at tracking damaged or fleeing craft, exploiting m
 ### Rico
 *Overkill Specialist*
 
-- **Name:** Ulrich Brandt
-- **Appearance:** black hair and a grin that is missing a few prominent teeth
-- **Role:** Firepower saturation
-- **Wingman:** Tax
+**Name:** Ulrich Brandt
+
+**Appearance:** black hair and a grin that is missing a few prominent teeth
+
+**Role:** Firepower saturation
+
+**Wingman:** Tax
 
 #### Personality
 Loud, enthusiastic, and unapologetically excessive. Rico believes that if a problem exists, it should be buried under fire until it no longer does.
@@ -187,10 +218,13 @@ Maximum output. Rico fires more than necessary and does so aggressively. He supp
 ### Pinball
 *Debris-Field Specialist*
 
-- **Name:** Boone Hollaway
-- **Appearance:** mustache and short brown hair that might fit better in a saddle and chaps
-- **Role:** Environmental combat
-- **Wingman:** Kong
+**Name:** Boone Hollaway
+
+**Appearance:** mustache and short brown hair that might fit better in a saddle and chaps
+
+**Role:** Environmental combat
+
+**Wingman:** Kong
 
 #### Personality
 Adaptive, creative, and nearly impossible to fluster.
@@ -201,10 +235,13 @@ Chaos exploitation. Pinball treats debris fields, wreckage clouds, and battle de
 ### Tax
 *Logistics & Ammunition Control*
 
-- **Name:** Luther Krauss
-- **Appearance:** very short, flawlessly cut blonde hair, stern features, and permanently furrowed eyebrows
-- **Role:** Resource discipline
-- **Wingman:** Rico
+**Name:** Luther Krauss
+
+**Appearance:** very short, flawlessly cut blonde hair, stern features, and permanently furrowed eyebrows
+
+**Role:** Resource discipline
+
+**Wingman:** Rico
 
 #### Personality
 Dry, meticulous, and obsessed with numbers. Tax knows exactly how many rounds he has fired, how many remain, and how many kills those rounds *should* statistically produce.
@@ -213,17 +250,17 @@ Dry, meticulous, and obsessed with numbers. Tax knows exactly how many rounds he
 Tax engages with hyper-efficiency and never fires unnecessarily. His shots are deliberate, timed, and cost-effective. He is often still combat-capable long after others would be out.
 
 ## Squadron Balance Summary
-- **Command:** Virgil
+**Command:** Virgil
 
-- **Survivability:** Baldr, Gimbal
+**Survivability:** Baldr, Gimbal
 
-- **Precision:** Blackbird, Tax
+**Precision:** Blackbird, Tax
 
-- **Aggression:** Runner, Rico, Kong
+**Aggression:** Runner, Rico, Kong
 
-- **Control & Pursuit:** BBL, Hound Dog
+**Control & Pursuit:** BBL, Hound Dog
 
-- **Spatial Mastery:** High Dive, Pinball
+**Spatial Mastery:** High Dive, Pinball
 
 ## Unofficial Squadron Motto
 > “Close enough is close enough.”

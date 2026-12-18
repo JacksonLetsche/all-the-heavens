@@ -9,81 +9,56 @@ source: "The Final Crusade worldbuilding document"
 ---
 ## 1. Small and Mid-Caliber Weapons
 - **GWE (gravitational wave emitters) replace most small-to-mid caliber cartridge weapons** in space combat. (Colloquially called “gooeys”)
-
 - Rationale:
-
 - Eliminates uncontrolled ejected casings in microgravity
-
 - Reduces internal ship hazards
-
 - Improves ammunition efficiency
-
 - GWE systems dominate:
-
 - Anti-fighter batteries
-
 - Ship-to-ship suppressive fire
-
 - Starfighter main guns
-
 - Risk
-
 - The bore field has to be fenced the way a hearth is. A field leak of hundreds of billions of g inside the hull would shred everything near the barrel
 
 ## 2. Large-Caliber Ship Weapons
 Slugger Naval Ordnance builds the fleet’s large-caliber GWE batteries, turrets and spinal guns (see [[chartered-companies|Chartered Companies]]).
 
 - Large-caliber cannons are **more frequently** GWE based because:
-
 - Power supplies are robust
-
 - Projectiles may be fired at higher velocity without deformation
-
 - Projectiles are cheaper and easier to manufacture
-
 - These weapons are typically:
-
 - Used for heavy ship-to-ship combat, anti-artillery point defense, and sustained bombardment
-
 - Employed where mass and recoil can be structurally absorbed
-
 - Large-caliber cannons **may still use cartridge-based ammunition occasionally** because:
-
 - They are mechanically reliable under extreme conditions, many of which are found on the battlefield
-
 - Heavy casings can be safely retained within reinforced ship structures
 
 ## 3. In-Atmosphere and Gravity-Well Combat
 ### GWE-based firearms of all sizes remain standard
 - On planets
-
 - In significant gravity wells
-
 - During boarding actions with artificial gravity
-
 - This preserves:
-
 - Tactical familiarity
-
 - Manufacturing flexibility
-
 - Logistical simplicity
 
 ## 4. Kingdom Turret GWEs
 Every Kingdom gun turret, from a Crusader’s point-defense quad to a Michael’s main battery, is built to one of a handful of fleet-standard GWE designs and scaled to its hull. One set of rules gives every mount its numbers.
 
 #### How a turret fires
-- The round never touches the barrel. The bore field holds it in place and fires it by gravitational field induction, so barrel strength sets no limit, and the kick passes through the field into the hull’s frame.
+The round never touches the barrel. The bore field holds it in place and fires it by gravitational field induction, so barrel strength sets no limit, and the kick passes through the field into the hull’s frame.
 
-- Every bore runs the fleet-standard field of 100 billion g, ten times the Maw’s pull, so muzzle speed depends only on barrel length.
+Every bore runs the fleet-standard field of 100 billion g, ten times the Maw’s pull, so muzzle speed depends only on barrel length.
 
-- The field has to pull evenly across the round, so a bore is a field throat 50 to 200 times wider than the round it fires, with the small twin as the one exception. Every round is a dense tungsten-class rod five times as long as it is wide.
+The field has to pull evenly across the round, so a bore is a field throat 50 to 200 times wider than the round it fires, with the small twin as the one exception. Every round is a dense tungsten-class rod five times as long as it is wide.
 
-- The wider the throat is against the round, the more redundantly the field locks onto the round’s atoms, and the more accurate the launch. Mounts that need extreme accuracy run 1/200 to 1/125, while mounts that will give up a little accuracy for a much heavier round run as fat as 1/50, and the small twin alone runs 1/3. The loss is minor, because the GWE system is precise at any throat.
+The wider the throat is against the round, the more redundantly the field locks onto the round’s atoms, and the more accurate the launch. Mounts that need extreme accuracy run 1/200 to 1/125, while mounts that will give up a little accuracy for a much heavier round run as fat as 1/50, and the small twin alone runs 1/3. The loss is minor, because the GWE system is precise at any throat.
 
-- A round’s energy is its mass times the field times the barrel length. At a given throat, yield grows with the cube of the bore and with barrel length, so within one gun design a mount built k times larger hits k⁴ times harder. Halving the throat ratio makes the round eight times heavier: from the same gun, a 1/50 round hits 64 times harder than a 1/200 round.
+A round’s energy is its mass times the field times the barrel length. At a given throat, yield grows with the cube of the bore and with barrel length, so within one gun design a mount built k times larger hits k⁴ times harder. Halving the throat ratio makes the round eight times heavier: from the same gun, a 1/50 round hits 64 times harder than a 1/200 round.
 
-- Reach is how far a round flies in 5 seconds against ships, 1 second against fighters and munitions, or half a second for point defense. Beyond that, a target’s own motion outruns the fire-control prediction.
+Reach is how far a round flies in 5 seconds against ships, 1 second against fighters and munitions, or half a second for point defense. Beyond that, a target’s own motion outruns the fire-control prediction.
 
 #### Throats
 Each mount runs the throat its job calls for, and a gun can load either way: an Aegis hub’s heavy twin fires the precision round, while a line heavy twin fires the 1/100 round.
@@ -130,15 +105,15 @@ Other classes carry the same designs at their own scale, with the Michael’s th
 The [[seraph-class|Seraph]]’s guns are its own builds, sized from its render with the Michael’s throats and cycles: 4 dual-purpose triples (×1, 230 t), 24 interceptor twins (1.9 t), 72 point-defense quads (70 t), 14 PIP launchers and 50 small twins (×0.57, 25 kt). Together they deliver about 1.3 Gt a minute, most of it from the small twins.
 
 ### Aegis hub, rotary, PIP launcher, small twin and interceptor twin
-- **Aegis hub.** A munition-interceptor, dual-purpose and point-defense hub: one heavy twin on a barbette ringed by four dual-purpose triples, fighting as a single battery against incoming munitions and fighters. Every gun on it fires precision (1/200) rounds.
+**Aegis hub.** A munition-interceptor, dual-purpose and point-defense hub: one heavy twin on a barbette ringed by four dual-purpose triples, fighting as a single battery against incoming munitions and fighters. Every gun on it fires precision (1/200) rounds.
 
-- **Rotary.** A GWE like every other mount. Its rotating barrels share the heat, so it fires faster than a point-defense quad, about 960 rounds a second to the quad’s 320, with smaller rounds.
+**Rotary.** A GWE like every other mount. Its rotating barrels share the heat, so it fires faster than a point-defense quad, about 960 rounds a second to the quad’s 320, with smaller rounds.
 
-- **PIP launcher.** Fires [[paraspace|PIP flares]], not rounds, so it has no yield. Its tubes are GWEs that throw each flare at moderate speed, about 3,800 km/s, onto the vector of an incoming high-energy munition.
+**PIP launcher.** Fires [[paraspace|PIP flares]], not rounds, so it has no yield. Its tubes are GWEs that throw each flare at moderate speed, about 3,800 km/s, onto the vector of an incoming high-energy munition.
 
-- **Small twin.** The smallest fleet-standard mount: a twin turret about 15 m across with 22 cm bores. It is the one mount that breaks the throat rule: its round is a third of the bore’s width, a 31 kg rod (7.5 × 37 cm), far heavier than a precision round at some cost in accuracy. Its bore field runs 32.6 m, on through the turret into a well below deck, though only 12.1 m shows as barrel, and throws the round at 8,000 km/s (2.7% c), about 240 kt. Each barrel fires every eighth of a second, reaching 50 cents against fighters and 2.5 myria against ships. The mounts sit in fore-and-aft pairs, clustered across the hull. The Seraph carries a 0.57-scale version with 12.7 cm bores and an 18.5 m field, throwing a 5.7 kg round at 6,020 km/s, about 25 kt.
+**Small twin.** The smallest fleet-standard mount: a twin turret about 15 m across with 22 cm bores. It is the one mount that breaks the throat rule: its round is a third of the bore’s width, a 31 kg rod (7.5 × 37 cm), far heavier than a precision round at some cost in accuracy. Its bore field runs 32.6 m, on through the turret into a well below deck, though only 12.1 m shows as barrel, and throws the round at 8,000 km/s (2.7% c), about 240 kt. Each barrel fires every eighth of a second, reaching 50 cents against fighters and 2.5 myria against ships. The mounts sit in fore-and-aft pairs, clustered across the hull. The Seraph carries a 0.57-scale version with 12.7 cm bores and an 18.5 m field, throwing a 5.7 kg round at 6,020 km/s, about 25 kt.
 
-- **Interceptor twin.** The Seraph’s munition interceptor: a twin with 36 cm bores and 19 m barrels on the precision (1/200) throat, built to destroy incoming munitions. Each round is 0.4 g (1.8 × 9 mm) at 6,100 km/s (2.0% c), about 1.9 t. Each barrel fires 80 rounds a second, like a point-defense quad, reaching 38 cents against munitions.
+**Interceptor twin.** The Seraph’s munition interceptor: a twin with 36 cm bores and 19 m barrels on the precision (1/200) throat, built to destroy incoming munitions. Each round is 0.4 g (1.8 × 9 mm) at 6,100 km/s (2.0% c), about 1.9 t. Each barrel fires 80 rounds a second, like a point-defense quad, reaching 38 cents against munitions.
 
 ## 5. Kingdom Weapons Master Table
 Every Kingdom weapon built out so far. Weapons with set yields run largest first, and the rest still need numbers. Yields are in TNT equivalent: one teraton (Tt) is 4.184 × 10²¹ J, petatons (Pt), exatons (Et) and zettatons (Zt) each step up by a thousand, and gigatons (Gt), megatons (Mt) and kilotons (kt) each step down by a thousand.
@@ -189,17 +164,17 @@ Every Kingdom weapon built out so far. Weapons with set yields run largest first
 [[mourners|Mourner]] guns are grafted machines run on Paraspace power (see 7. Paraspace Power). Their railguns throw conventional or crystal shells at about 6–9.5% of light speed, far slower than GWE rounds, so Kingdom main batteries reach about four times as far. Mourners close the range by rupture, and Kingdom captains fight to hold it open. The fights in [[nephilim|The Nephilim]] and Regrowth, VIII assume a Mourner has closed to lance range, about 3 myria, well inside its guns’ reach.
 
 #### Rules
-- **Crystal penetrators.** Any railgun can load them. They fall on the [[whipple-system|Whipple System]]’s non-conductive row, where 35% of a hit gets through instead of 15%. They are grown, not made in the field, so loads are rationed: about 30% of an Abaddon’s heavy rounds, 20% of a Butcher’s and 10% of a Carrion’s.
+**Crystal penetrators.** Any railgun can load them. They fall on the [[whipple-system|Whipple System]]’s non-conductive row, where 35% of a hit gets through instead of 15%. They are grown, not made in the field, so loads are rationed: about 30% of an Abaddon’s heavy rounds, 20% of a Butcher’s and 10% of a Carrion’s.
 
-- **Lances** are plasma weapons: 10% of a pulse gets through a Whipple tile, and no gun or PIP flare can screen them. They fire about once a minute, hold full strength to about 3 myria and fade with the square of range beyond.
+**Lances** are plasma weapons: 10% of a pulse gets through a Whipple tile, and no gun or PIP flare can screen them. They fire about once a minute, hold full strength to about 3 myria and fade with the square of range beyond.
 
-- **Heat beams** run continuously at full power within 2 miles and fall to a hundredth at 20 miles. A Butcher’s cripples a Crusader in about 8 seconds point-blank and takes about 6 minutes to crack a capital tile.
+**Heat beams** run continuously at full power within 2 miles and fall to a hundredth at 20 miles. A Butcher’s cripples a Crusader in about 8 seconds point-blank and takes about 6 minutes to crack a capital tile.
 
-- **Melt-shells** foul the tile they hit to 40% of its strength, and each further hit cuts it by another 60% (Humanity and the Whipple System, VIII).
+**Melt-shells** foul the tile they hit to 40% of its strength, and each further hit cuts it by another 60% (Humanity and the Whipple System, VIII).
 
-- **Plague shells** do almost nothing to a tiled face. They are aimed at breaches and bare belt, where the payload gets past the biocide membrane.
+**Plague shells** do almost nothing to a tiled face. They are aimed at breaches and bare belt, where the payload gets past the biocide membrane.
 
-- **Heavy shells.** A shell of a million tonnes or more breaks a Steeple or Crusader outright instead of punching through it. Only the Abaddon fires them (Humanity and the Whipple System, XI).
+**Heavy shells.** A shell of a million tonnes or more breaks a Steeple or Crusader outright instead of punching through it. Only the Abaddon fires them (Humanity and the Whipple System, XI).
 
 #### Weapons
 | **Weapon** | **Round** | **Speed** | **Yield** | **Cycle** | **Reach (5 s)** |
@@ -216,7 +191,7 @@ Every Kingdom weapon built out so far. Weapons with set yields run largest first
 | Light lance | Plasma pulse | ~c | 5 Tt | 30 s | Full strength to ~3 myria |
 | Heat beam | Superheated stream | — | Within 2 mi: Abaddon ~10 Tt/s; Blight and Butcher ~1 Tt/s; smaller Mourners ~50 Gt/s | Continuous | A hundredth at 20 mi |
 
-- A spinal shell wears a capital tile about 83% of the way, so it rarely breaks a fresh one, though loaded as crystal, it breaks about two. A heavy-cannon shell wears 41% of one, or nearly all of one as crystal. A heavy lance pulse breaks a capital tile outright. A heavy railgun shell wears 6% of one.
+A spinal shell wears a capital tile about 83% of the way, so it rarely breaks a fresh one, though loaded as crystal, it breaks about two. A heavy-cannon shell wears 41% of one, or nearly all of one as crystal. A heavy lance pulse breaks a capital tile outright. A heavy railgun shell wears 6% of one.
 
 ### The Quasar Core Lance
 The lance fires a 150 m beam that holds its width out to 10 miles. Beyond that it widens and loses coherence, and its energy per square meter falls with the cube of range. It recharges in three minutes.
@@ -239,6 +214,6 @@ The lance fires a 150 m beam that holds its width out to 10 miles. Beyond that i
 | Carrion | 8 medium railguns; 1 light lance; heat beams; fighter wing | ~34 Tt |
 | Stye, Woe, Watcher | 4, 2 and 2 medium railguns, and heat beams; a Woe adds a light lance to force its gap | — |
 
-- For scale, a Radiance puts out about 5 Pt a minute and a Michael about 58, Golgothas included. Outside Quasar Core Lance range, the Nephilim are outgunned at every size and win on armor.
+For scale, a Radiance puts out about 5 Pt a minute and a Michael about 58, Golgothas included. Outside Quasar Core Lance range, the Nephilim are outgunned at every size and win on armor.
 
-- Braced, an Abaddon cripples a Michael about every 10 minutes. A close Quasar Core Lance pass kills one every 3 minutes, at the cost of time in combat posture.
+Braced, an Abaddon cripples a Michael about every 10 minutes. A close Quasar Core Lance pass kills one every 3 minutes, at the cost of time in combat posture.

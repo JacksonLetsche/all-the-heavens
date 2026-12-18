@@ -9,10 +9,12 @@ aliases: ["The Return of the Six","Return of the Six"]
 infobox: {"Date":"c. 7400","Era":"Era IV"}
 source: "The Final Crusade worldbuilding document"
 ---
-- With all six seats filled, [[nephilim|the Renowned]] return as a highly dangerous and coordinated threat.
+## Overview
 
-- They fight with incredible ferocity, break [[piston-campaign|the Piston]]’s momentum, and begin pushing the Kingdom back.
+With all six seats filled, [[nephilim|the Renowned]] return as a highly dangerous and coordinated threat.
 
-- But the Kingdom is more prepared than it has ever been. It sets up an [[armorbearers|Armorbearer]] tracking system within its intelligence and scouting detachments, dedicated solely to keeping eyes on Armorbearer movements.
+They fight with incredible ferocity, break [[piston-campaign|the Piston]]’s momentum, and begin pushing the Kingdom back.
 
-- For the first time in the war, both sides feel it is a fair fight rather than being steamrolled by their enemy.
+But the Kingdom is more prepared than it has ever been. It sets up an [[armorbearers|Armorbearer]] tracking system within its intelligence and scouting detachments, dedicated solely to keeping eyes on Armorbearer movements.
+
+For the first time in the war, both sides feel it is a fair fight rather than being steamrolled by their enemy.

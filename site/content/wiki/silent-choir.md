@@ -9,8 +9,10 @@ aliases: ["The Silent Choir of Hannah’s Cry","Hannah’s Cry"]
 infobox: {"Location":"Granq System","Date":"c. 10000–10017","Era":"Era V"}
 source: "The Final Crusade worldbuilding document"
 ---
-- [[choir-class|Choir-class]] *Hannah’s Cry* operates in the Granq System during a multi-system push.
+## Overview
 
-- A Woe weapon ruins the crew’s voices instead of killing them, and they fight a full campaign in silence with lights and hand signals, far longer than they should have been deployed.
+[[choir-class|Choir-class]] *Hannah’s Cry* operates in the Granq System during a multi-system push.
 
-- None regain their voices, and many refuse prosthetics, living as symbols that obedience and worship do not depend on speech.
+A Woe weapon ruins the crew’s voices instead of killing them, and they fight a full campaign in silence with lights and hand signals, far longer than they should have been deployed.
+
+None regain their voices, and many refuse prosthetics, living as symbols that obedience and worship do not depend on speech.

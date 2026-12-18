@@ -7,6 +7,8 @@ visibility: "private"
 aliases: ["Scourge","David Crowley"]
 source: "The Final Crusade worldbuilding document"
 ---
+## Overview
+
 The public roster of [[crown-air-wing|the Bones]] keeps callsigns, names, looks, personalities and flying styles. Their stories and exploits live here.
 
 ## The full-crown aces
@@ -23,19 +25,12 @@ Pinball earned his name after surviving a catastrophic debris engagement by rico
 The simultaneous promotion of Hans and Runner from dropship pilots creates a quiet fault line.
 
 - **Blackbird** represents:
-
 - Precision
-
 - Discipline
-
 - Controlled excellence
-
 - **Runner** represents:
-
 - Intuition
-
 - Risk acceptance and high risk tolerance
-
 - Unorthodox problem-solving
 
 ## The turning point (as first written in the overview)

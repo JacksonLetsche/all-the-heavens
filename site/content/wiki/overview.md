@@ -9,6 +9,8 @@ featured: true
 aliases: ["Final Crusade"]
 source: "The Final Crusade worldbuilding document"
 ---
+## Overview
+
 Humanity figured out FTL travel through [[paraspace|Paraspace]] travel in the [[dates-and-the-annum|Annum]] 3318. This led to interstellar colonization which was an ongoing process as vast swaths of space were claimed and reorganized. After our galaxy was somewhat colonized, the Great Unification Wars broke out as major ideologies fought it out.
 
 After the Great Unification Wars concluded, it took some time before the entirety of humanity was converted to the same ideology. Once this happened, though, people were expecting the end of time and for the [[king-beyond-the-stars|Crown Prince]], the Son of The King Beyond the Stars, to return as the Holy Text promised. The Crown Prince did not return. So, people then looked to their holy text and read the Proclamation: the Word of the Kingdom would be proclaimed in all the heavens and all the earth, as a testimony to every people, and then the end would come. If every human people had heard the Word, then there must be someone out in the heavens who had not.

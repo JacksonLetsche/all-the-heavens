@@ -499,3 +499,25 @@ footer::before { content: ""; position: absolute; left: 0; right: 0; top: 0; hei
 .wm .hv .v { width: 1.08em; height: 1.06em; margin: 0 .1em -.02em .04em; flex: none; filter: drop-shadow(0 0 4px rgba(201,162,79,.25)); }
 .wm .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 [data-faction=nephilim] .wm .the { color: #f2c6cf; -webkit-text-fill-color: #f2c6cf; }
+/* Readability pass: every contents entry is a banner; prose beneath h3 is indented */
+.prose h2 { margin: 2.2em 0 .9em; }
+.prose > h2:first-of-type, .prose > .draftbar + h2 { margin-top: .2em; }
+.prose h3 {
+  margin: 1.8em 0 .7em; padding: 7px 12px 7px 14px; font: 600 20px/1.2 var(--f-head); color: color-mix(in srgb, var(--bone) 88%, var(--gold));
+  background: linear-gradient(90deg, color-mix(in srgb, var(--slate) 55%, transparent), color-mix(in srgb, var(--thorn) 10%, transparent) 60%, transparent 100%);
+  border-left: 2px solid color-mix(in srgb, var(--gold) 70%, transparent); border-radius: 0 4px 4px 0;
+}
+.prose h3::before { display: none; }
+.prose h2 + h3 { margin-top: .6em; }
+.prose .sub { margin: 0 0 1.4em 16px; padding-left: 16px; border-left: 1px solid color-mix(in srgb, var(--steel) 70%, transparent); }
+.prose .sub > :first-child { margin-top: 0; }
+.prose .sub > p:last-child, .prose .sub > ul:last-child { margin-bottom: 0; }
+.prose h4 { margin: 1.4em 0 .4em; }
+.prose .sub h4:first-child { margin-top: .2em; }
+.prose h4 + p, .prose h4 + ul, .prose h4 + .kv { margin-left: 0; }
+.prose p.kv { margin: .35em 0; padding-left: 0; }
+.prose p.kv > strong:first-child { color: color-mix(in srgb, var(--gold) 80%, var(--bone)); font-family: var(--f-ui); font-weight: 700; font-size: .86em; letter-spacing: .06em; text-transform: uppercase; margin-right: .35em; }
+.prose p.kv + p:not(.kv) { margin-top: 1em; }
+.prose h3 + p > em:only-child { margin-top: 0; }
+[data-faction=nephilim] .prose h3 { background: linear-gradient(90deg, color-mix(in srgb, #5a2a52 55%, transparent), color-mix(in srgb, #b8354a 10%, transparent) 60%, transparent 100%); }
+@media (max-width: 700px) { .prose .sub { margin-left: 4px; padding-left: 12px; } }

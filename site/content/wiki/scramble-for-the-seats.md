@@ -9,8 +9,10 @@ aliases: ["The Scramble for the Seats"]
 infobox: {"Date":"6799–c. 6900","Era":"Era IV"}
 source: "The Final Crusade worldbuilding document"
 ---
-- [[astrea-vulcanus|Astrea]] leaves five seats empty and only the Og alive. The [[nephilim|Renowned]] are both stronger and weaker for it.
+## Overview
 
-- Aspiring generals make bold, daring plays to attract attention and garner support, while infighting and inner conflict sharply reduce Renowned coordination and effectiveness in places.
+[[astrea-vulcanus|Astrea]] leaves five seats empty and only the Og alive. The [[nephilim|Renowned]] are both stronger and weaker for it.
 
-- Renowned attention is split between an enemy they still have on the back foot and the glaring, tantalizing power vacuum on Bashan.
+Aspiring generals make bold, daring plays to attract attention and garner support, while infighting and inner conflict sharply reduce Renowned coordination and effectiveness in places.
+
+Renowned attention is split between an enemy they still have on the back foot and the glaring, tantalizing power vacuum on Bashan.

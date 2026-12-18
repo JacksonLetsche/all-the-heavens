@@ -28,6 +28,12 @@ marked.use({
       if (n && depth <= 3) text = `<span class="num">${n[1]}</span><span class="tt">${text.slice(n[0].length)}</span>`;
       return `<h${depth} id="h-${id}">${text}</h${depth}>`;
     },
+    paragraph({ tokens }) {
+      const t = this.parser.parseInline(tokens);
+      // "**Label:** text" paragraphs read as labelled rows, not as loose bold text.
+      const kv = /^<strong>[^<]{1,70}<\/strong>\s*[:.]?\s/.test(t) || /^<strong>[^<]{1,70}[:.]<\/strong>/.test(t);
+      return kv ? `<p class="kv">${t}</p>\n` : `<p>${t}</p>\n`;
+    },
     table(t) { return `<div class="tw">${marked.Renderer.prototype.table.call(this, t)}</div>`; },
     html({ text }) { return esc(text); }, // content is text, never markup
   },

@@ -16,18 +16,16 @@ Fleets and ships are identified by layers, starting with the name of the armada 
 
 #### Battle Fleet
 - Knight Battle Fleet 2
-
 - Second Battle Fleet in the Knight Grand Armada
 
 #### Strike Fleet
 - Knight Strike Fleet 6.2
-
 - Sixth Strike Fleet, Second Battle Fleet in the Knight Grand Armada
 
 #### Line Squadron
-- Knight Line Squadron 7.6.2
+Knight Line Squadron 7.6.2
 
-- Seventh Line Squadron, Sixth Strike Fleet, Second Battle Fleet in the Knight Grand Armada
+Seventh Line Squadron, Sixth Strike Fleet, Second Battle Fleet in the Knight Grand Armada
 
 And so on.
 
@@ -282,11 +280,11 @@ iv. 10-20 Spotlights
 ## Notable Fleets
 
 ### The Conspirator Squadron
-- Made up of exclusively 7 Michael-class vessels led by *White Raven*
+Made up of exclusively 7 Michael-class vessels led by *White Raven*
 
-- *White Raven* has permission to lead the squadron as she sees fit and does not operate under the direct command or supervision of high command. The squadron will obey direct orders if given but often operates without explicit orders and causes as much chaos and damage for the enemy and rescues as many friendly ships and worlds as possible.
+*White Raven* has permission to lead the squadron as she sees fit and does not operate under the direct command or supervision of high command. The squadron will obey direct orders if given but often operates without explicit orders and causes as much chaos and damage for the enemy and rescues as many friendly ships and worlds as possible.
 
 ### The Bones
-- 1 Seraph (*The Boneyard*), 2 Crusaders, and 12 pilots
+1 Seraph (*The Boneyard*), 2 Crusaders, and 12 pilots
 
-- The single most elite [[fighter-force|starfighter]] squadron in the Kingdom. Limited protection to allow for very low deployment time and quick repositioning. Rarely undertakes an attack alone but often attaches to a host fleet for an operation.
+The single most elite [[fighter-force|starfighter]] squadron in the Kingdom. Limited protection to allow for very low deployment time and quick repositioning. Rarely undertakes an attack alone but often attaches to a host fleet for an operation.

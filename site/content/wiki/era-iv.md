@@ -10,6 +10,6 @@ infobox: {"Span":"6798–9354"}
 source: "The Final Crusade worldbuilding document"
 ---
 ## Strategic Situation
-- [[nephilim|The Nephilim]] choose to strike at the Kingdom’s heart to break its will and decapitate its command.
+[[nephilim|The Nephilim]] choose to strike at the Kingdom’s heart to break its will and decapitate its command.
 
 ## Core Theater: Astrea Vulcanus

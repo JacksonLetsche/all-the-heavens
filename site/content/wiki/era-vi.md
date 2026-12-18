@@ -10,7 +10,7 @@ infobox: {"Span":"11000–c. 11892"}
 source: "The Final Crusade worldbuilding document"
 ---
 ## Strategic Situation
-- 10987: The **[[nephilim|Nephilim]] throneworld**, Bashan, is located, and the war shifts from generalized attrition to a focused encirclement.
+10987: The **[[nephilim|Nephilim]] throneworld**, Bashan, is located, and the war shifts from generalized attrition to a focused encirclement.
 
 ## Theaters
 1. **Probing into Nephilim territory**

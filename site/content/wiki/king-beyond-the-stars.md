@@ -8,15 +8,17 @@ featured: true
 aliases: ["King Beyond the Stars","Crown Prince","The Return","Day of the Crown"]
 source: "The Final Crusade worldbuilding document"
 ---
-- Worshipping The King Beyond the Stars was not a late fad in the [[overview|Final Crusade]] timeline. Rather, the ideology played a key role in the Great Unification Wars.
+## Overview
 
-- The King Beyond the Stars himself is referred to as The Name by believers, more formally, “The King,” and most formally by his full title.
+Worshipping The King Beyond the Stars was not a late fad in the [[overview|Final Crusade]] timeline. Rather, the ideology played a key role in the Great Unification Wars.
 
-- He is an omnipotent, omniscient, omnipresent, perfect, inerrant, and benevolent god.
+The King Beyond the Stars himself is referred to as The Name by believers, more formally, “The King,” and most formally by his full title.
 
-- At its core, this faith teaches belief in one supreme creator, rescue from sin through his Son, and a future hope of final justice and restored life to and with that creator.
+He is an omnipotent, omniscient, omnipresent, perfect, inerrant, and benevolent god.
 
-- **Design note:** The faith closely follows historic Christianity, simplified the way Narnia simplifies it, and stays within Evangelical Reformed Protestant orthodoxy. Only the divine titles, the factions, and the church’s vocabulary shift a shade. Biblical people and places keep their real names (Adam, Noah, Golgotha, Jericho, Goliath, Michael, Gehenna). The account follows the Bible as written up to the Flood, and after the Flood it is purposely kept vague.
+At its core, this faith teaches belief in one supreme creator, rescue from sin through his Son, and a future hope of final justice and restored life to and with that creator.
+
+**Design note:** The faith closely follows historic Christianity, simplified the way Narnia simplifies it, and stays within Evangelical Reformed Protestant orthodoxy. Only the divine titles, the factions, and the church’s vocabulary shift a shade. Biblical people and places keep their real names (Adam, Noah, Golgotha, Jericho, Goliath, Michael, Gehenna). The account follows the Bible as written up to the Flood, and after the Flood it is purposely kept vague.
 
 ### 1. The One Throne
 a. The King Beyond the Stars is one God in three Persons, together called **the One Throne** (Rev 22:1: one throne shared by God and the Lamb).

@@ -9,8 +9,10 @@ aliases: ["The Last Stand of Dead Ahead","Dead Ahead","Andronicus Corridor"]
 infobox: {"Location":"The Stretch, Andronicus Corridor","Date":"c. 5716–5718","Era":"Era II"}
 source: "The Final Crusade worldbuilding document"
 ---
-- [[radiance-class|Radiance-class]] *Dead Ahead* covers a mass refugee evacuation along an established [[paraspace|Paraspace]] route dubbed the Andronicus Corridor.
+## Overview
 
-- As the last transports jump, [[nephilim|Nephilim]] fire cores the ship as it ruptures into Paraspace, causing a DSE.
+[[radiance-class|Radiance-class]] *Dead Ahead* covers a mass refugee evacuation along an established [[paraspace|Paraspace]] route dubbed the Andronicus Corridor.
 
-- Salvage later recovers the captain’s final line: “Hold the course; we are already home,” spoken as the Paraspace walls crush in. It becomes the standard line at Kingdom navy funerals.
+As the last transports jump, [[nephilim|Nephilim]] fire cores the ship as it ruptures into Paraspace, causing a DSE.
+
+Salvage later recovers the captain’s final line: “Hold the course; we are already home,” spoken as the Paraspace walls crush in. It becomes the standard line at Kingdom navy funerals.

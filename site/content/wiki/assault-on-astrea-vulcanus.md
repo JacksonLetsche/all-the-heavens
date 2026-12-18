@@ -9,22 +9,24 @@ aliases: ["Assault on Astrea Vulcanus","Assault on Astrea Vulcanus"]
 infobox: {"Date":"6798","Era":"Era IV"}
 source: "The Final Crusade worldbuilding document"
 ---
-- [[nephilim|Nephilim]] assemble a major task force including five [[mourners|Abaddon]] flagships, their [[armorbearers|Armorbearers]], and supporting Mourners.
+## Overview
 
-- Kingdom recalls available [[michael-class|Michaels]], and three respond in time:
+[[nephilim|Nephilim]] assemble a major task force including five [[mourners|Abaddon]] flagships, their [[armorbearers|Armorbearers]], and supporting Mourners.
 
-- *White Raven* arrives first via its near-prophetic SI navigation.
+Kingdom recalls available [[michael-class|Michaels]], and three respond in time:
 
-- *Devil May Cry* arrives second, burning with the mandate to avenge the outer planets.
+*White Raven* arrives first via its near-prophetic SI navigation.
 
-- *Headstone Engine* arrives last, helping to stabilize the defense but unable to prevent heavy damage.
+*Devil May Cry* arrives second, burning with the mandate to avenge the outer planets.
 
-- The [[astrea-vulcanus|Eye of God]] charges through the entire engagement. The Michaels cripple the Abaddons so they cannot flee, while the other Nephilim forces do. The Eye fires once, and the Abaddons and everything around them, down to the surrounding matter, are vaporized, forcing complete Nephilim withdrawal.
+*Headstone Engine* arrives last, helping to stabilize the defense but unable to prevent heavy damage.
 
-- Five AAs are killed and their flagships destroyed. It is a great victory, but the attack was so costly and struck so near the heart of humanity that it showed the Nephilim’s teeth and how close they had come to the Kingdom’s jugular. Had Astrea fallen, it would likely have marked the beginning of the end of the war in the Nephilim’s favor.
+The [[astrea-vulcanus|Eye of God]] charges through the entire engagement. The Michaels cripple the Abaddons so they cannot flee, while the other Nephilim forces do. The Eye fires once, and the Abaddons and everything around them, down to the surrounding matter, are vaporized, forcing complete Nephilim withdrawal.
 
-- Until Astrea, the Kingdom knew the Armorbearers only from legend. Every distinct Armorbearer encounter had left no one alive and few usable records, and Abaddons were taken simply for the Renowned’s greatest ships, which they are.
+Five AAs are killed and their flagships destroyed. It is a great victory, but the attack was so costly and struck so near the heart of humanity that it showed the Nephilim’s teeth and how close they had come to the Kingdom’s jugular. Had Astrea fallen, it would likely have marked the beginning of the end of the war in the Nephilim’s favor.
 
-- After the victory, intercepted transmissions and hundreds of millions of combined [[choir-class|Choir]] hours spent on the wreckage, prior knowledge, and old legends finally reveal the Armorbearers’ true nature. For the first time the Kingdom has discernible threats and concrete powers to equip its soldiers against, along with the desperately needed morale boost to mount [[piston-campaign|the Piston]] Campaign.
+Until Astrea, the Kingdom knew the Armorbearers only from legend. Every distinct Armorbearer encounter had left no one alive and few usable records, and Abaddons were taken simply for the Renowned’s greatest ships, which they are.
 
-- Over time, new Armorbearers are born and mature into the empty seats, their flagships are rebuilt, and they rejoin the war.
+After the victory, intercepted transmissions and hundreds of millions of combined [[choir-class|Choir]] hours spent on the wreckage, prior knowledge, and old legends finally reveal the Armorbearers’ true nature. For the first time the Kingdom has discernible threats and concrete powers to equip its soldiers against, along with the desperately needed morale boost to mount [[piston-campaign|the Piston]] Campaign.
+
+Over time, new Armorbearers are born and mature into the empty seats, their flagships are rebuilt, and they rejoin the war.

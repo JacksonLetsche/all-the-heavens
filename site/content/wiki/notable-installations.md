@@ -7,6 +7,8 @@ visibility: "public"
 aliases: ["The Cogitatio","Bellum Uplink"]
 source: "The Final Crusade worldbuilding document"
 ---
+## Overview
+
 [[astrea-vulcanus|Astrea Vulcanus]] and the Goliath System are listed with the Kingdom’s other industry under VII. [[forges-and-arsenals|Forges, Foundries, Yards and Arsenals]].
 
 ## The Cogitatio

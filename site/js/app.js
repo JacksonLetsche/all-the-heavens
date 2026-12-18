@@ -132,10 +132,11 @@ const views = {
       </div>`;
     // outline
     // Contents: sections, plus their named items when that stays short enough to scan.
+    nestSections($('#prose'));
     let hs = [...view.querySelectorAll('#prose h2, #prose h3')];
     if (hs.length > 22) hs = hs.filter(h => h.tagName === 'H2');
     if (hs.length > 2) {
-      $('#toc').innerHTML = '<b>Contents</b>' + hs.map(h => { const n = h.querySelector('.num'); return `<a class="l${h.tagName[1]}" href="#" data-to="${h.id}">${n ? `<i>${esc(n.textContent)}</i>` : ''}${esc((h.querySelector('.tt') || h).textContent)}</a>`; }).join('');
+      $('#toc').innerHTML = '<b>Contents</b>' + hs.map(h => { const n = h.querySelector('.num'); return `<a class="l${h.tagName[1]}" href="#" data-to="${h.id}">${n ? `<i>${esc(n.textContent)}</i>` : ''}${esc((h.querySelector('.tt') || h).textContent.replace(/\s*\([^)]*\)\s*$/, ''))}</a>`; }).join('');
       $('#toc').onclick = e => { const t = e.target.closest('a'); if (!t) return; e.preventDefault(); document.getElementById(t.dataset.to)?.scrollIntoView({ behavior: 'smooth' }); };
       const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { view.querySelectorAll('#toc a').forEach(x => x.classList.toggle('on', x.dataset.to === en.target.id)); } }), { rootMargin: '-80px 0px -70% 0px' });
       hs.forEach(h => io.observe(h)); active.push({ dispose: () => io.disconnect() });
@@ -497,6 +498,17 @@ for (const ev of ['pointerdown', 'click', 'wheel', 'keydown']) document.addEvent
 addEventListener('hashchange', hidePeek); addEventListener('scroll', hidePeek, { passive: true });
 
 // ---------------- Toast ----------------
+// Content under an h3 is indented beneath its banner, so the hierarchy reads at a glance.
+function nestSections(root) {
+  if (!root) return;
+  const stop = n => /^H[23]$/.test(n.tagName) || n.matches('.note, .pager, .events, .draftbar');
+  for (const h of [...root.querySelectorAll(':scope > h3')]) {
+    const box = document.createElement('div'); box.className = 'sub';
+    let n = h.nextElementSibling;
+    while (n && !stop(n)) { const next = n.nextElementSibling; box.append(n); n = next; }
+    if (box.childElementCount) h.after(box);
+  }
+}
 function toast(msg) { const t = document.createElement('div'); t.className = 'peek'; t.style.cssText = 'left:50%;bottom:24px;top:auto;transform:translateX(-50%);width:auto'; t.textContent = msg; document.body.append(t); setTimeout(() => t.remove(), 2400); }
 
 // ---------------- Router ----------------
