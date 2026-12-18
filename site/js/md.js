@@ -31,7 +31,7 @@ marked.use({
     paragraph({ tokens }) {
       const t = this.parser.parseInline(tokens);
       // "**Label:** text" paragraphs read as labelled rows, not as loose bold text.
-      const kv = /^<strong>[^<]{1,70}<\/strong>\s*[:.]?\s/.test(t) || /^<strong>[^<]{1,70}[:.]<\/strong>/.test(t);
+      const m = /^<strong>([\s\S]*?)<\/strong>(\s*:?)\s/.exec(t); const lab = m ? m[1].replace(/<[^>]+>/g, '') : ''; const kv = !!m && lab.length > 0 && lab.length <= 70 && (/[:.]$/.test(lab) || m[2].includes(':'));
       return kv ? `<p class="kv">${t}</p>\n` : `<p>${t}</p>\n`;
     },
     table(t) { return `<div class="tw">${marked.Renderer.prototype.table.call(this, t)}</div>`; },

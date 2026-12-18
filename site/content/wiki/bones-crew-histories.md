@@ -25,13 +25,13 @@ Pinball earned his name after surviving a catastrophic debris engagement by rico
 The simultaneous promotion of Hans and Runner from dropship pilots creates a quiet fault line.
 
 - **Blackbird** represents:
-- Precision
-- Discipline
-- Controlled excellence
+  - Precision
+  - Discipline
+  - Controlled excellence
 - **Runner** represents:
-- Intuition
-- Risk acceptance and high risk tolerance
-- Unorthodox problem-solving
+  - Intuition
+  - Risk acceptance and high risk tolerance
+  - Unorthodox problem-solving
 
 ## The turning point (as first written in the overview)
 

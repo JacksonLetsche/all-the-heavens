@@ -40,17 +40,17 @@ Rupture drives are not mounted on fighter-size craft, with minor exceptions such
 **Primary Mission:** Destroy enemy starfighters and light escorts
 
 - Configuration:
-- Compact, angular hull
-- Extensive RCS jet lattice
-- High acceleration, extreme maneuverability
+  - Compact, angular hull
+  - Extensive RCS jet lattice
+  - High acceleration, extreme maneuverability
 - Armament:
-- Dual nose-mounted GWE guns
+  - Dual nose-mounted GWE guns
 - Armor:
-- Light but layered
+  - Light but layered
 - Doctrine:
-- Aggressive engagement
-- Massed swarms overwhelm [[nephilim|Nephilim]] pilots
-- High pilot attrition accepted as necessary
+  - Aggressive engagement
+  - Massed swarms overwhelm [[nephilim|Nephilim]] pilots
+  - High pilot attrition accepted as necessary
 
 #### Notes
 The Valor is the most widely produced space fighter in human service and forms the backbone of fleet engagements.
@@ -60,14 +60,14 @@ The Valor is the most widely produced space fighter in human service and forms t
 **Primary Mission:** Fighter, bomber, and strike-craft interception
 
 - Configuration:
-- Smaller and denser than the Valor
-- Optimized rotational agility over top speed
+  - Smaller and denser than the Valor
+  - Optimized rotational agility over top speed
 - Armament:
-- Rapid-cycle GWE gun arrays
-- Intercept munitions
+  - Rapid-cycle GWE gun arrays
+  - Intercept munitions
 - Doctrine:
-- Assigned directly to capital ships
-- Operates in layered defensive screens
+  - Assigned directly to capital ships
+  - Operates in layered defensive screens
 
 #### Notes
 Arbiters are often deployed with capital ships rather than other fighter squadrons.
@@ -77,13 +77,13 @@ Arbiters are often deployed with capital ships rather than other fighter squadro
 **Primary Mission:** Forward observation, target designation, long-range patrol
 
 - Configuration:
-- Extended fuel stores
-- Enhanced sensor and communications suites
+  - Extended fuel stores
+  - Enhanced sensor and communications suites
 - Armament:
-- Minimal, defensive only
+  - Minimal, defensive only
 - Doctrine:
-- Avoid combat unless unavoidable
-- Often paired with Spotlight and [[choir-class|Choir-class]] vessels
+  - Avoid combat unless unavoidable
+  - Often paired with Spotlight and [[choir-class|Choir-class]] vessels
 
 #### Notes
 The information tendrils of the Communication and Surveillance corps. Comm Surv ships are their only mobile launchers, though stations carry Kestrels as well.
@@ -95,14 +95,14 @@ The information tendrils of the Communication and Surveillance corps. Comm Surv 
 **Primary Mission:** Space combat, atmospheric interception, limited strike
 
 - Configuration:
-- Reinforced hull and thermal protection
-- Fusion drive plus atmospheric thrust vectoring
-- Deployable control surfaces for dense atmosphere
+  - Reinforced hull and thermal protection
+  - Fusion drive plus atmospheric thrust vectoring
+  - Deployable control surfaces for dense atmosphere
 - Armament:
-- GWE guns
+  - GWE guns
 - Doctrine:
-- Elite squadrons only
-- Pilots rigorously screened for skill
+  - Elite squadrons only
+  - Pilots rigorously screened for skill
 
 #### Notes
 The Rapier is expensive, rarer, and lethal—seen as the pinnacle of single-seat fighter design.
@@ -112,14 +112,14 @@ The Rapier is expensive, rarer, and lethal—seen as the pinnacle of single-seat
 **Primary Mission:** Bomber escort, orbital-to-surface strike
 
 - Configuration:
-- Larger than the Rapier
-- Heavier armor and payload
+  - Larger than the Rapier
+  - Heavier armor and payload
 - Armament:
-- Heavy GWE guns
-- Penetrator and bunker-buster munitions
+  - Heavy GWE guns
+  - Penetrator and bunker-buster munitions
 - Doctrine:
-- Operates at the threshold between space and atmosphere
-- Often small first craft into contested gravity wells
+  - Operates at the threshold between space and atmosphere
+  - Often small first craft into contested gravity wells
 
 ## IV. Sub-orbital / Atmospheric Fighters
 
@@ -128,14 +128,14 @@ The Rapier is expensive, rarer, and lethal—seen as the pinnacle of single-seat
 **Primary Mission:** Control of planetary airspace
 
 - Configuration:
-- Conventional aerodynamic frame
-- Air-breathing engines
+  - Conventional aerodynamic frame
+  - Air-breathing engines
 - Armament:
-- High-caliber cannons
-- Air-to-air missiles
+  - High-caliber cannons
+  - Air-to-air missiles
 - Doctrine:
-- Large formations
-- Emphasis on reliability and maintainability
+  - Large formations
+  - Emphasis on reliability and maintainability
 
 #### Notes
 The Archer is the planetary equivalent of the Valor: simple, numerous, and effective.
@@ -145,15 +145,15 @@ The Archer is the planetary equivalent of the Valor: simple, numerous, and effec
 **Primary Mission:** Direct support of ground forces
 
 - Configuration:
-- Heavy armor
-- Stable, slow flight profile
+  - Heavy armor
+  - Stable, slow flight profile
 - Armament:
-- Autocannons
-- Rockets
-- Bomb racks
+  - Autocannons
+  - Rockets
+  - Bomb racks
 - Doctrine:
-- Low-altitude operations
-- Often coordinates directly with ground commanders
+  - Low-altitude operations
+  - Often coordinates directly with ground commanders
 
 #### Notes
 The Goose is loved by infantry and despised by enemies. “Coming in hot” and “danger close” are a Goose pilot’s favorite phrases.
@@ -166,13 +166,13 @@ The Goose is loved by infantry and despised by enemies. “Coming in hot” and 
 - Planetary bombardment after orbital dominance
 - Anti-capital ship assault when additional firepower is required
 - Configuration:
-- Vacuum-only
-- Extremely heavy ordnance capacity
+  - Vacuum-only
+  - Extremely heavy ordnance capacity
 - Armament:
-- Kinetic bombardment packages
-- Heavy strike munitions
+  - Kinetic bombardment packages
+  - Heavy strike munitions
 - Doctrine:
-- Used to beat enemy forces into submission with raw firepower
+  - Used to beat enemy forces into submission with raw firepower
 
 #### Notes
 The Sledge is a blunt instrument, used when precision is not preferred over leveling a cardinal direction.
@@ -182,10 +182,10 @@ The Sledge is a blunt instrument, used when precision is not preferred over leve
 **Primary Mission:** Tactical and strategic bombing within atmosphere
 
 - Configuration:
-- Large airframe
-- Atmospheric-only
+  - Large airframe
+  - Atmospheric-only
 - Armament:
-- Conventional bombs
-- Incendiaries
+  - Conventional bombs
+  - Incendiaries
 - Doctrine:
-- Standard in-atmosphere bomber used on ground or water surface targets
+  - Standard in-atmosphere bomber used on ground or water surface targets

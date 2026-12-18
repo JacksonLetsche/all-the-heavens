@@ -9,7 +9,7 @@ model: "talon"
 source: "The Final Crusade worldbuilding document"
 ---
 ## 1. Reaver Gunship — Heavy Assault Mourner
-**Role**: Heavy assault and ship-killer gunship, prioritizing armor and firepower over agility.
+**Role:** Heavy assault and ship-killer gunship, prioritizing armor and firepower over agility.
 
 #### Nature
 Roughly gunboat-sized: larger than most Kingdom fighters, smaller than a full gunship corvette.
@@ -17,13 +17,13 @@ Roughly gunboat-sized: larger than most Kingdom fighters, smaller than a full gu
 A compact [[mourners|Mourner]] core encased in dense carapace and armor, heavily plated and shot through with reinforcement spars. The organic tissue mainly provides shock absorption and self-sealing.
 
 #### Capabilities
-**Primary weapon**: One heavy spinal cannon (ballistic or energy) capable of punching through destroyer hulls and savaging larger ships’ exposed sections.
+**Primary weapon:** One heavy spinal cannon (ballistic or energy) capable of punching through destroyer hulls and savaging larger ships’ exposed sections.
 
-**Secondary weapons**: Limited side turrets or fixed mounts for anti-fighter/anti-munitions fire, but these are secondary to the main gun.
+**Secondary weapons:** Limited side turrets or fixed mounts for anti-fighter/anti-munitions fire, but these are secondary to the main gun.
 
-**Defenses**: Thick armor, redundant vital systems, and fast clotting/sealing around breaches, so it can take punishment that would instantly kill a lighter fighter.
+**Defenses:** Thick armor, redundant vital systems, and fast clotting/sealing around breaches, so it can take punishment that would instantly kill a lighter fighter.
 
-**Mobility**: Moderate thrust, poor agility—built to charge in, take hits, and deliver killing blows, not to out-dance agile opponents.
+**Mobility:** Moderate thrust, poor agility—built to charge in, take hits, and deliver killing blows, not to out-dance agile opponents.
 
 #### Doctrine
 Flies in small packs from Butcher and Carrion decks to batter capital ships, stations, and heavy escorts once PD is degraded.
@@ -31,7 +31,7 @@ Flies in small packs from Butcher and Carrion decks to batter capital ships, sta
 Often used to finish off crippled Kingdom vessels or hammer gaps opened by Blight-class siege fire.
 
 ## 2. Talon — Air/Space Superiority Fighter
-**Role**: Mid-size, high-agility superiority fighter for anti-fighter and anti-bomber work, prioritizing speed and maneuverability.
+**Role:** Mid-size, high-agility superiority fighter for anti-fighter and anti-bomber work, prioritizing speed and maneuverability.
 
 #### Nature
 Larger and more robust than a human single-seat [[fighter-force|starfighter]], but clearly “fighter scale,” not a gunship.
@@ -44,9 +44,9 @@ Dual or quad forward medium-caliber guns for killing fighters and bombers.
 
 Small hardpoints for specialized cannons and rounds (e.g., cockpit-buster, engine-disabler) tailored to Kingdom craft.
 
-**Mobility**: High thrust, excellent vectoring, and the living structure flexes with muscles and tendons to aid rapid rolls, skids, and high-g turns.
+**Mobility:** High thrust, excellent vectoring, and the living structure flexes with muscles and tendons to aid rapid rolls, skids, and high-g turns.
 
-**Survivability**: Light to medium armor, but superior handling and self-sealing around minor hits, surviving by out-flying, not tanking.
+**Survivability:** Light to medium armor, but superior handling and self-sealing around minor hits, surviving by out-flying, not tanking.
 
 #### Doctrine
 Deployed as the [[nephilim|Nephilim]]’s primary air/space superiority platform to counter Valors, Rapiers, and bombers.
@@ -56,7 +56,7 @@ Flies in coordinated “packs” directed by Carrion/Butcher fire control, clear
 Pilots are selected for aggression and precision, trained to prioritize high-value targets (strike craft, bombers, command shuttles) over simple kill-counts.
 
 ## 3. Wyrm — Interceptor and Executioner
-**Role**: Fast interceptor optimized to chase down fleeing ships, bombers, and damaged fighters.
+**Role:** Fast interceptor optimized to chase down fleeing ships, bombers, and damaged fighters.
 
 #### Nature
 Slim, dart-like Mourner offshoot, with the pilot’s capsule sits deep inside a long, reinforced “spine.”
@@ -76,7 +76,7 @@ Deployed as screens for Abaddon and Blight formations, tasked with obliterating 
 Also used to hunt down crippled ships and shuttles, ensuring few survivors escape Nephilim battlefields.
 
 ## 4. Boxer — Boarding and Insertion Craft
-**Role**: Small boarding and insertion vessel used to deliver Nephilim assault teams or compact [[monstrosities|monstrosities]] to enemy hulls.
+**Role:** Small boarding and insertion vessel used to deliver Nephilim assault teams or compact [[monstrosities|monstrosities]] to enemy hulls.
 
 #### Nature
 Stubby, heavily armored pod-like craft, with the “meat” mostly around impact structures and seals.
@@ -97,7 +97,7 @@ High-casualty missions, where pilots and passengers are expected to die either o
 
 ## Uncrewed Bio-Drones
 ## 5. Scour — Cannon-Fodder Swarm Drones
-**Role**: Massed expendable bio-drones used to saturate defenses, draw fire, and exploit gaps—but individually weak.
+**Role:** Massed expendable bio-drones used to saturate defenses, draw fire, and exploit gaps—but individually weak.
 
 #### Nature
 Small, semi-organic darts grown in vats inside Carrion and Butcher Mourners, then fitted with simple propulsion and either warheads or simple guns.
@@ -117,7 +117,7 @@ Launched in vast clouds ahead of main attacks to exhaust Kingdom PD ammo, reveal
 Also used as “mine swarms,” left loitering in high-traffic volumes after battles to cause attritional losses.
 
 ## 6. Gallows — Semi-Autonomous Fighters
-**Role**: More capable uncrewed fighters that sit between true fighters and Scours. They are still inferior to piloted craft but dangerous in numbers.
+**Role:** More capable uncrewed fighters that sit between true fighters and Scours. They are still inferior to piloted craft but dangerous in numbers.
 
 #### Nature
 Larger than Scours, approaching light fighter size.
@@ -137,7 +137,7 @@ Used as flexible padding around Nephilim formations, guarding flanks and reinfor
 Commanders treat them as “disposable tactics”—happy to throw them into suicidal maneuvers to force mistakes or expose enemy dispositions.
 
 ## 7. Tomb — Uncrewed Monstrosity Deliverer
-**Role**: Uncrewed “torpedo-fighter” hybrid that carries a single, terrifying payload: a small monstrosity or bio-weapon meant to be delivered intact to close range. Similar to a Boxer but with far less survivability features since monstrosities are more durable than Nephilim troops.
+**Role:** Uncrewed “torpedo-fighter” hybrid that carries a single, terrifying payload: a small monstrosity or bio-weapon meant to be delivered intact to close range. Similar to a Boxer but with far less survivability features since monstrosities are more durable than Nephilim troops.
 
 Nature
 

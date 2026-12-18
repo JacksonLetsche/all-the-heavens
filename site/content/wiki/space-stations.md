@@ -222,7 +222,7 @@ Significant fighter wings, especially Valors, Arbiters and Kestrels, plus some R
 
 Full-capacity docks for Michael, [[radiance-class|Radiance]], Cathedral, and [[seraph-class|Seraph]] carriers, and the place where capital ships go to be restored and turned back to war.
 
-**Citadels get**: strong Ramparts, full Rope Wall, 1–2 Super Lances, localized Anchor Minefields, medium-to-strong Star Dome fields, and a major but not ultimate Choir Loft. In a serious assault, they need fleet support.
+**Citadels get:** strong Ramparts, full Rope Wall, 1–2 Super Lances, localized Anchor Minefields, medium-to-strong Star Dome fields, and a major but not ultimate Choir Loft. In a serious assault, they need fleet support.
 
 ## Banner-Class: Outposts and Line Extenders (1–50-mile radius)
 

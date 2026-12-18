@@ -10,7 +10,7 @@ source: "The Final Crusade worldbuilding document"
 ---
 ## Overview
 
-**Carries**: Super-heavy, surface to orbital weapons, engineering corps
+**Carries:** Super-heavy, surface to orbital weapons, engineering corps
 
 **Operational Zone:** Orbital to surface with Low to Mid-Altitude Blitz Insertion
 

@@ -8,7 +8,7 @@ source: "The Final Crusade worldbuilding document"
 ---
 ## Overview
 
-**Role**: Twin [[forges-and-arsenals|star forge]], the Kingdom’s spare heart
+**Role:** Twin [[forges-and-arsenals|star forge]], the Kingdom’s spare heart
 
 **Where.** A binary pair of blue giants in the Motherlands, in the [[the-reaches|Outer Core]]. Each star carries its own forge, Dyson suite and Star-Lift.
 
@@ -22,7 +22,7 @@ source: "The Final Crusade worldbuilding document"
 
 ## Wayland
 
-**Role**: Front-line star forge
+**Role:** Front-line star forge
 
 **Where.** A blue giant in the Victoria Sector, in the Spokelands. It is the star forge nearest the front.
 
@@ -39,7 +39,7 @@ It was retaken for good in [[operation-starblight|Operation Starblight]] and rel
 
 ## The Telchines
 
-**Role**: Cluster of small star forges
+**Role:** Cluster of small star forges
 
 **Where.** Nine small forges around the brightest hot stars of a cluster in the Motherlands, in the Outer Core near the Middling border. Each star shines with a few thousand Suns.
 
@@ -55,7 +55,7 @@ It was retaken for good in [[operation-starblight|Operation Starblight]] and rel
 
 ## The Oven
 
-**Role**: The first large-scale foundry, engine works and artificers’ school
+**Role:** The first large-scale foundry, engine works and artificers’ school
 
 **Where.** The Sol system, in the Reichlands. It fed first on Mercury and consumed it over its first centuries.
 
@@ -77,7 +77,7 @@ It was the first structure to use a [[cascade-engine|Cascade Engine]] as the hea
 
 ## Dante Prime
 
-**Role**: Geothermal foundry-yard
+**Role:** Geothermal foundry-yard
 
 **Where.** A massive, young and extremely tectonically active world in Nordia, in the Outer Core just behind the Core Approaches.
 
@@ -103,9 +103,9 @@ Its limit is freight, not heat. Resources are shipped in from other systems.
 
 The Goliath System consists of:
 
-**Goliath Prime**: A failed-star-class gas hypergiant—immense, turbulent, and banded with lightning-rich storms of metallic hydrogen. Its near-fusion mass keeps the atmosphere incandescent in parts, radiating a dull crimson glow across the system.
+**Goliath Prime:** A failed-star-class gas hypergiant—immense, turbulent, and banded with lightning-rich storms of metallic hydrogen. Its near-fusion mass keeps the atmosphere incandescent in parts, radiating a dull crimson glow across the system.
 
-**Goliath Secundus**: Goliath Secundus orbits dangerously close to Goliath Prime, a gas hypergiant on the threshold of stellar ignition. This proximity subjects the planet to constant gravitational shearing, resulting in extreme tectonic motion both vertical and horizontal, continuous volcanism, and high electromagnetic interference. The surface environment is defined by unstable crustal plates, magma oceans, and dense atmospheric particulates. These conditions generate abundant geothermal power, which the Kingdom exploits through deep mantle conduits and thermo-reactive grid networks centered on Mons Mortis.
+**Goliath Secundus:** Goliath Secundus orbits dangerously close to Goliath Prime, a gas hypergiant on the threshold of stellar ignition. This proximity subjects the planet to constant gravitational shearing, resulting in extreme tectonic motion both vertical and horizontal, continuous volcanism, and high electromagnetic interference. The surface environment is defined by unstable crustal plates, magma oceans, and dense atmospheric particulates. These conditions generate abundant geothermal power, which the Kingdom exploits through deep mantle conduits and thermo-reactive grid networks centered on Mons Mortis.
 
 Gravity tides cause massive tectonic surges and frequent planetary quakes.
 
@@ -123,18 +123,18 @@ The Kingdom selected Mons Mortis for its geological stability within an otherwis
 ### The Goliath Complex
 The Goliath Complex is a massive underground/undermagma complex powered by a mantle-tap reactor and uses magma pressure and electromagnetic induction to forge the strongest armor the Kingdom can produce.
 
-**Role**: [[diaconate|Diaconate]] armor production, Diaconate surgery and training, specialized armor and weapons production
+**Role:** [[diaconate|Diaconate]] armor production, Diaconate surgery and training, specialized armor and weapons production
 
 The Goliath Complex functions as the Kingdom’s primary armory for the Diaconate Frames. Constructed within the volcanic superstructure of Mons Mortis on Goliath Secundus, the facility converts the planet’s intense geothermal and tidal energy into practical industrial output. Its operations encompass the full production chain: resource extraction, refinement, biomechanical integration, and final assembly of all Diaconate combat systems deployed by the Kingdom’s military forces.
 
 ### Internal Configuration
 The Goliath Complex integrates directly into the active geological structures of Mons Mortis. Instead of building against the environment, Kingdom engineers designed the facility to operate with the constant motion around and below.
 
-**The Crucible**: The primary power and materials processing core, located at the mountain’s lower strata. Here, molten output from surrounding magma conduits is routed through controlled thermoclines to heat-forge alloys and power deep industrial systems. Automated refineries harvest rare composites and high-density metallics produced by tidal compression reactions.
+**The Crucible:** The primary power and materials processing core, located at the mountain’s lower strata. Here, molten output from surrounding magma conduits is routed through controlled thermoclines to heat-forge alloys and power deep industrial systems. Automated refineries harvest rare composites and high-density metallics produced by tidal compression reactions.
 
-**The Foundries**: Located around the midsection above the Crucible, these vast foundry spaces and fabrication lines support armored systems production from Diaconate armor to Bastion-level ablative shielding. Environmental dampeners and counter-seismic frames maintain production stability during gravitational surges caused by Goliath Prime’s rotational shifts.
+**The Foundries:** Located around the midsection above the Crucible, these vast foundry spaces and fabrication lines support armored systems production from Diaconate armor to Bastion-level ablative shielding. Environmental dampeners and counter-seismic frames maintain production stability during gravitational surges caused by Goliath Prime’s rotational shifts.
 
-**Research and Integration Levels**: Mid-to-upper facilities specialize in mechanical-biological interface work, structural testing, and experimental kinetics. These areas operate under high-security protocols due to frequent testing of next-generation weapons and armor prototypes.
+**Research and Integration Levels:** Mid-to-upper facilities specialize in mechanical-biological interface work, structural testing, and experimental kinetics. These areas operate under high-security protocols due to frequent testing of next-generation weapons and armor prototypes.
 
 ### The Living Cathedral
 Deep beneath the mid-tier structures lies the Living Cathedral, an architectural and engineering anomaly unique to the Goliath Complex. Conceived as a self-adapting stabilizer framework, its design utilizes the cooling magma of Mons Mortis as both a dynamic foundation and ambient illumination source.
@@ -150,7 +150,7 @@ The Goliath Complex is one of the two largest cutting-edge R&D sites in the King
 
 ## Vesta
 
-**Role**: The Kingdom’s main engine yard
+**Role:** The Kingdom’s main engine yard
 
 **Where.** A works in close orbit of a magnetar in Nordia, in the Outer Core.
 
@@ -168,7 +168,7 @@ Every tile’s chronoceramic lattice is grown under Cascade-engine conditioning,
 
 ## Varda
 
-**Role**: Capital tile works
+**Role:** Capital tile works
 
 **Where.** Superterrainia, in the Outer Core.
 
@@ -180,7 +180,7 @@ Every tile’s chronoceramic lattice is grown under Cascade-engine conditioning,
 
 ## Nehemiah Station
 
-**Role**: Escort tile works
+**Role:** Escort tile works
 
 **Where.** Great Espania, in the Middling, beside the Navalia yards.
 
@@ -190,7 +190,7 @@ Every tile’s chronoceramic lattice is grown under Cascade-engine conditioning,
 
 ## Lorica
 
-**Role**: Forward tile works
+**Role:** Forward tile works
 
 **Where.** Novas Terras, in the Spokelands, near Kurogane.
 
@@ -202,7 +202,7 @@ Every tile’s chronoceramic lattice is grown under Cascade-engine conditioning,
 
 ## The Kronos Anchorage
 
-**Role**: The great forward yard of Eras II and III
+**Role:** The great forward yard of Eras II and III
 
 **Where.** The Eagle Sector, in the Middling.
 
@@ -212,7 +212,7 @@ Every tile’s chronoceramic lattice is grown under Cascade-engine conditioning,
 
 ## Navalia
 
-**Role**: Escort shipyard
+**Role:** Escort shipyard
 
 **Where.** A yard world in Great Espania, in the Middling.
 
@@ -222,7 +222,7 @@ Every tile’s chronoceramic lattice is grown under Cascade-engine conditioning,
 
 ## Kurogane
 
-**Role**: Forward yard
+**Role:** Forward yard
 
 **Where.** Rajin, in the Spokelands.
 
@@ -236,7 +236,7 @@ The Eagle Sector, known for weapons and ammunition production, holds the Kingdom
 
 ## Bronts
 
-**Role**: Heavy munitions world
+**Role:** Heavy munitions world
 
 **Where.** The Eagle Sector, in the Middling.
 
@@ -248,7 +248,7 @@ The Eagle Sector, known for weapons and ammunition production, holds the Kingdom
 
 ## Steropes
 
-**Role**: Fighter munitions world
+**Role:** Fighter munitions world
 
 **Where.** The Eagle Sector, in the Middling.
 
@@ -258,7 +258,7 @@ The Eagle Sector, known for weapons and ammunition production, holds the Kingdom
 
 ## Arges
 
-**Role**: Defensive munitions world
+**Role:** Defensive munitions world
 
 **Where.** The Eagle Sector, in the Middling.
 
@@ -268,7 +268,7 @@ The Eagle Sector, known for weapons and ammunition production, holds the Kingdom
 
 ## Uhrwerk
 
-**Role**: Precision works
+**Role:** Precision works
 
 **Where.** The Reichlands, in the Core.
 
@@ -278,7 +278,7 @@ The Eagle Sector, known for weapons and ammunition production, holds the Kingdom
 
 ## The Cage
 
-**Role**: Jericho works
+**Role:** Jericho works
 
 **Where.** An empty system on the Reichlands rim, far from any inhabited world.
 

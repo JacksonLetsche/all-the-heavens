@@ -16,20 +16,20 @@ source: "The Final Crusade worldbuilding document"
 - The demons have never stopped meddling. They intervene far more openly than the angels do, and they still give the Nephilim knowledge above their station, as they did before the Flood. It was the demons who taught the Nephilim to grow creatures that draw their power from Paraspace (see 7. Paraspace Power).
 - The Flood’s judgment reached into orbit and destroyed every craft but the Ark. Those already beyond reach were not drowned but lost: the King took Earth from their memory.
 - Physical traits:
-- Height: 8–12 feet on average.
-- Six fingers and six toes on each appendage.
-- Unparalleled physical strength and beauty.
-- Resistant to damage or injury
-- Incredibly intelligent
-- All Nephilim possess minor innate sorcery.
-- Each has a minor gift: a lesser version of one [[armorbearers|Armorbearer]] power, or another minor sorcery of its own, such as kindling a small flame or sensing the living through a wall.
+  - Height: 8–12 feet on average.
+  - Six fingers and six toes on each appendage.
+  - Unparalleled physical strength and beauty.
+  - Resistant to damage or injury
+  - Incredibly intelligent
+  - All Nephilim possess minor innate sorcery.
+  - Each has a minor gift: a lesser version of one [[armorbearers|Armorbearer]] power, or another minor sorcery of its own, such as kindling a small flame or sensing the living through a wall.
 
 ## 2. Theology and Allegiance
 - The Nephilim worship **The Accuser** as their god.
 - They hate [[king-beyond-the-stars|The King Beyond the Stars]] and all his works.
 - They interpret the Flood as:
-- A hateful act of divine tyranny.
-- A justification for eternal rebellion.
+  - A hateful act of divine tyranny.
+  - A justification for eternal rebellion.
 - They heard the Word of the Kingdom at First Contact and refused it, and the Kingdom holds that proclamation as testimony against them.
 
 ## 3. Society and Civilization
@@ -74,16 +74,16 @@ A strategic weapon.
 - Demons still come down to the most attractive Nephilim women, which keeps the demonic lineage strong. Being chosen is an exceedingly great privilege in Nephilim society.
 - Nephilim women are extremely promiscuous, and children are raised communally rather than in a nuclear family.
 - Lifespan:
-- Typical: 110 Annums.
-- Maximum: ~150 Annums.
+  - Typical: 110 Annums.
+  - Maximum: ~150 Annums.
 
 ## 5. Attitude Toward Humanity
 - Humanity is hated as The King Beyond the Stars’ favored and saved creation.
 - Conversion is rejected violently and absolutely.
 - Captured humans are:
-- Tortured.
-- Coerced into denying The King Beyond the Stars.
-- Brainwashed, mutilated, repurposed, killed, or fed to Mourners.
+  - Tortured.
+  - Coerced into denying The King Beyond the Stars.
+  - Brainwashed, mutilated, repurposed, killed, or fed to Mourners.
 - Escape from Nephilim captivity is nearly impossible and being captured is the worst fate.
 
 ## 6. Why the Nephilim Never Found Earth

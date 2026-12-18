@@ -13,7 +13,7 @@ source: "The Final Crusade worldbuilding document"
 
 The single largest non-natural object ever created reaching over 40 million miles in length.
 
-**Role**: High command, head foundry, hyperstructure
+**Role:** High command, head foundry, hyperstructure
 
 #### Details
 ## History and Construction

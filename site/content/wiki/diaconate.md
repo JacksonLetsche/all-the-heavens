@@ -14,21 +14,21 @@ source: "The Final Crusade worldbuilding document"
 
 ## Diaconate Ranking
 
-**Deacon**: standard operative.
+**Deacon:** standard operative.
 
-**Senior Deacon**: veteran Deacon trusted with harder independent assignments.
+**Senior Deacon:** veteran Deacon trusted with harder independent assignments.
 
-**Elder**: team-level lead inside a 15-man Deacon unit, commander, mentor, and final authority within the Order.
+**Elder:** team-level lead inside a 15-man Deacon unit, commander, mentor, and final authority within the Order.
 
-**Field Elder**: leads multiple Deacon squads in a campaign.
+**Field Elder:** leads multiple Deacon squads in a campaign.
 
-**High Elder**: oversees high level command on large Diaconate groups
+**High Elder:** oversees high level command on large Diaconate groups
 
-**Diaconate Marshal**: theater-level authority over the order’s deployed strength.
+**Diaconate Marshal:** theater-level authority over the order’s deployed strength.
 
 ## Diaconate Structure
 
-**Diaconate Host**: 150 million Deacons. Two Diaconate Hosts exist within the Kingdom.
+**Diaconate Host:** 150 million Deacons. Two Diaconate Hosts exist within the Kingdom.
 
 Led by a Diaconate Marshal
 
@@ -52,7 +52,7 @@ Led by a High Elder
 
 Led by a Field Elder
 
-**Detachment**: 150 Deacons, 10 squads.
+**Detachment:** 150 Deacons, 10 squads.
 
 Led by a Field Elder
 
@@ -64,7 +64,7 @@ Led by an Elder
 
 Led by an Elder
 
-**Section**: 5 Deacons able to deploy as fully functional sub-squads within missions.
+**Section:** 5 Deacons able to deploy as fully functional sub-squads within missions.
 
 Led by a Senior Deacon
 
@@ -118,11 +118,11 @@ There is **no genetic modification**, no attempt to exceed human nature, and no 
 - Mortality is *rare*
 - Lethal outcomes occur only through gross neglect or malpractice
 - Enhancements include:
-- Skeletal reinforcement
-- Musculature anchoring and enhancement
-- Cardiovascular strengthening
-- Neural response optimization
-- Sensory enhancement
+  - Skeletal reinforcement
+  - Musculature anchoring and enhancement
+  - Cardiovascular strengthening
+  - Neural response optimization
+  - Sensory enhancement
 
 C. Liturgical Conditioning
 
@@ -254,16 +254,16 @@ Deacons carry weapons far heavier than standard infantry issue:
 - Scaled-down capital-ship GWEs designed to fire rounds at excessive speed. High-mass bullets combine with this to create hypersonic sledgehammers capable of punching through staunch armor. They are expensive, difficult to produce, and impossible to handle well without a Deacon’s enhanced abilities, and are thus not standard issue to all troops, only to the Diaconate.
 - High-caliber, high-mass rounds able to quickly overwhelm normal forces and chip away at Armorbearers.
 - Ammunition types include:
-- EFP Thermobaric (adjustable fuse)
-- Incendiary
-- AP (Depleted Uranium solid)
-- APHE
-- Grenades
-- Thermobaric
-- Rad (Radiation)
-- Small grenades that release blinding beams of high-power radiation in every direction, stripping atoms away.
-- Fragmentation
-- Incendiary
+  - EFP Thermobaric (adjustable fuse)
+  - Incendiary
+  - AP (Depleted Uranium solid)
+  - APHE
+  - Grenades
+  - Thermobaric
+  - Rad (Radiation)
+    - Small grenades that release blinding beams of high-power radiation in every direction, stripping atoms away.
+  - Fragmentation
+  - Incendiary
 
 #### B. Melee Combat
 Deacons carry dedicated melee weapons
@@ -318,7 +318,7 @@ Many choose the latter. Some choose life beyond war, and both paths are respecte
 #### B. Vow Enforcement
 Discipline within the Diaconate is absolute.
 
-**Minor infractions**: severe punishment, correction, or reassignment
+**Minor infractions:** severe punishment, correction, or reassignment
 
 **Major infractions** (cowardice, treason, apostasy, grievous violation of vow):
 

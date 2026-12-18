@@ -13,58 +13,58 @@ source: "The Final Crusade worldbuilding document"
 - Overshooting targets is a known risk.
 - No fixed lanes.
 - Catastrophic failure may cause:
-- [[paraspace|Paraspace]] floor collision.
-- Dimensional shredding.
-- Shimmering wreckage untouchable in realspace.
+  - [[paraspace|Paraspace]] floor collision.
+  - Dimensional shredding.
+  - Shimmering wreckage untouchable in realspace.
 - Interference:
-- Among starships, only **[[warden-class|Warden-class]] ships** can block Paraspace, denying entry and exit within a small radius. Stations are a separate category and carry fixed Star Dome arrays. [[nephilim|The Nephilim]] instead grow stationary Veil creatures (see Nephilim Naval Classifications).
-- Communication across light-years: the Kingdom folds information-dense beams across galactic distances almost instantly (see 7. Fold Comms) and keeps messenger ships for when folds cannot get through. The Nephilim use messenger ships and two methods of their own (see the Nephilim, 9. Communication).
+  - Among starships, only **[[warden-class|Warden-class]] ships** can block Paraspace, denying entry and exit within a small radius. Stations are a separate category and carry fixed Star Dome arrays. [[nephilim|The Nephilim]] instead grow stationary Veil creatures (see Nephilim Naval Classifications).
+  - Communication across light-years: the Kingdom folds information-dense beams across galactic distances almost instantly (see 7. Fold Comms) and keeps messenger ships for when folds cannot get through. The Nephilim use messenger ships and two methods of their own (see the Nephilim, 9. Communication).
 
 ## 2. Military Doctrine
 - Humanity favors:
-- Ballistics.
-- Relativistic weapons.
-- Overwhelming firepower.
-- Energy weapons exist but are secondary.
+  - Ballistics.
+  - Relativistic weapons.
+  - Overwhelming firepower.
+  - Energy weapons exist but are secondary.
 - Nephilim favor:
-- Biological warfare.
-- Engineered [[monstrosities|monstrosities]].
-- Psychological terror.
+  - Biological warfare.
+  - Engineered [[monstrosities|monstrosities]].
+  - Psychological terror.
 - Both sides maintain:
-- Elite troops.
-- Advanced fleets.
-- Ballistics.
+  - Elite troops.
+  - Advanced fleets.
+  - Ballistics.
 
 ## 3. Ethics of War
 - No codified crusader code beyond Scripture.
 - Policies established by precedent:
-- **All Nephilim are to be killed on sight**, including children.
-- Planets deemed irredeemable or unsalvageable are **glassed** to end suffering.
-- Martyrdom is honored but not encouraged.
-- Relics are prohibited.
-- Chaplains serve on all mid-to-large vessels as moral authorities and as mediators of disputes among the crew. They are ministers, not priests: the [[king-beyond-the-stars|Crown Prince]] is the only mediator between the King and humanity.
+  - **All Nephilim are to be killed on sight**, including children.
+  - Planets deemed irredeemable or unsalvageable are **glassed** to end suffering.
+  - Martyrdom is honored but not encouraged.
+  - Relics are prohibited.
+  - Chaplains serve on all mid-to-large vessels as moral authorities and as mediators of disputes among the crew. They are ministers, not priests: the [[king-beyond-the-stars|Crown Prince]] is the only mediator between the King and humanity.
 
 ## 4. Gender Roles
 - Women are barred from military service.
 - Women are viewed as precious and essential to civilization.
 - They:
-- Maintain economies.
-- Work in the chartered companies, but do not hold leadership roles in them (see [[chartered-companies|Chartered Companies]]).
-- Raise families.
-- Preserve faith and culture during war.
+  - Maintain economies.
+  - Work in the chartered companies, but do not hold leadership roles in them (see [[chartered-companies|Chartered Companies]]).
+  - Raise families.
+  - Preserve faith and culture during war.
 
 ## 5. Nephilim Combat Doctrine (Naval vs Planetary)
 ### Nephilim naval warfare
 - Relies heavily on conventional ballistic and energy weapons
 - Comparable in form (but not intent) to human fleet combat
 - **Planetary conquest**, however, favors:
-- Biological weapons
-- Engineered monstrosities
-- Psychological and ecological devastation when necessary
+  - Biological weapons
+  - Engineered monstrosities
+  - Psychological and ecological devastation when necessary
 - They do require immense amounts of biomass to grow and heal their fleet and will therefore mount more conventional assaults on worlds with easily renewable biomass.
 - This distinction reinforces:
-- Naval battles as contests of force
-- Planetary assaults as exercises in cruelty and corruption
+  - Naval battles as contests of force
+  - Planetary assaults as exercises in cruelty and corruption
 
 ## 6. Why the War Is Not Won From Orbit
 **Biomass.** Both sides need it. The Nephilim need far more: it feeds their population, grows their soldiers, ships, and many of their weapons, and heals their creatures. The Kingdom has farming worlds and agriculturally designed megastructures, but it still needs living worlds to support its population and keep its worlds habitable.

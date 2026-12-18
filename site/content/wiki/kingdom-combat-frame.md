@@ -30,17 +30,17 @@ Every active engagement must have one declared coordinate frame. That declaratio
 
 The combat frame consists of three perpendicular axes: longitudinal, lateral, and vertical.
 
-**Axis 1**: Longitude (forwards and backwards)
+**Axis 1:** Longitude (forwards and backwards)
 
 - Line (Forward)
 - Wake (Aft)
 
-**Axis 2**: Lateral (left and right)
+**Axis 2:** Lateral (left and right)
 
 - Lee (left)
 - Gale (right)
 
-**Axis 3**: Vertical (up and down)
+**Axis 3:** Vertical (up and down)
 
 - Zenith [abbreviated to Zen] (up)
 - Nadir [abbreviated to Nad] (down)
@@ -49,9 +49,9 @@ The KCF is transmitted at first contact, at the beginning of a planned action, a
 
 The frame of origin is called the **Datum.** It is the defined point from which all persistent grid points are measured, most often the lead capital ship in an engagement. A complete frame declaration includes: the **Datum**, the **Line** vector, the **Zenith** vector, and the time the frame becomes active.
 
-**Example of establishing a KCF**: “All Kingdom elements, establish combat frame. Datum is *The Boneyard*. Line is zero-four-five towards hostile center. Zenith is stellar north. Frame active mark zero-six.
+**Example of establishing a KCF:** “All Kingdom elements, establish combat frame. Datum is *The Boneyard*. Line is zero-four-five towards hostile center. Zenith is stellar north. Frame active mark zero-six.
 
-**Explanation**: *The Boneyard* is the capital ship acting as the zero-point. A forward Line vector is set at 045<sup>o</sup>. The vertical reference uses the regional stellar navigation plane. The shared activation point for all systems is 06.
+**Explanation:** *The Boneyard* is the capital ship acting as the zero-point. A forward Line vector is set at 045<sup>o</sup>. The vertical reference uses the regional stellar navigation plane. The shared activation point for all systems is 06.
 
 **Example of a KCF without capital ship:** “All Saints, free frame. Datum Righteous One. Line on the lead devil. Zen is my dorsal. Frame now.”
 
@@ -62,38 +62,38 @@ There are occasions where an established frame has become tactically counterprod
 
 This is particularly important for [[paraspace|Paraspace]] actions. A ship’s heading at rupture fixes its linear Guide Anchor vector, and ships cannot turn inside Paraspace, so the force must establish its desired realspace geometry before it makes another jump.
 
-**Example of a frame reset**: “All stations, frame reset. Datum shifts to *Back Burner*. Line is now one-eight-zero. Zenith unchanged. Mark and confirm.”
+**Example of a frame reset:** “All stations, frame reset. Datum shifts to *Back Burner*. Line is now one-eight-zero. Zenith unchanged. Mark and confirm.”
 
 ### Distance Standardization
 The Kingdom retains the Imperial mile as the foundational close-range unit. It adds a factor-of-one-hundred ladder so crews can speak across the enormous spaces of fleet combat without strings of five- or six-digit numbers.
 
 #### Mile
-**Distance**: 1 mile
+**Distance:** 1 mile
 
-**Typical use**: docking, formation, dogfights, close-in weapons or major fleet clashes
+**Typical use:** docking, formation, dogfights, close-in weapons or major fleet clashes
 
-**Spoken**: mile(s)
+**Spoken:** mile(s)
 
 #### Centimile
-**Distance**: 100 miles
+**Distance:** 100 miles
 
-**Typical use**: fighter screens, escort geometry, local fleet maneuver, defensive firing solutions
+**Typical use:** fighter screens, escort geometry, local fleet maneuver, defensive firing solutions
 
-**Spoken**: cent(s)
+**Spoken:** cent(s)
 
 #### Myriamile
-**Distance**: 10,000 miles
+**Distance:** 10,000 miles
 
-**Typical use**: fleet separation, long range intercepts, operational fire geometry
+**Typical use:** fleet separation, long range intercepts, operational fire geometry
 
-**Spoken**: myr [meer] (singular), myria [meer-ia] (plural)
+**Spoken:** myr [meer] (singular), myria [meer-ia] (plural)
 
 #### Megamile
-**Distance**: 1,000,000 miles
+**Distance:** 1,000,000 miles
 
-**Typical use**: system scale posture, distant force locations, cross-system firing solutions, major approach vectors
+**Typical use:** system scale posture, distant force locations, cross-system firing solutions, major approach vectors
 
-**Spoken**: meg(s)
+**Spoken:** meg(s)
 
 #### Examples
 **Fighter pilot:** “Heavy contact, twelve-point-five cents.”
@@ -163,9 +163,9 @@ For pilot brevity, the same calls can use direction instead of a numerical beari
 ### Datum Grid Calls
 A persistent location is called in **Line / Gale-Lee / Zenith-Nadir** order. The full format is: Datum grid: Line [distance], Gale or Lee [distance], Zen or Nad [distance]. The word Datum is only required when confusion is possible, or the frame has just changed. On a controlled net, crews may shorten the call provided all units are easily understood.
 
-**Example**: “Target position: Line twelve myria, Gale three myria, Zen point-eight myr.”
+**Example:** “Target position: Line twelve myria, Gale three myria, Zen point-eight myr.”
 
-**Shortened**: “Reserve at Line twelve, Gale three, Zen point-eight.”
+**Shortened:** “Reserve at Line twelve, Gale three, Zen point-eight.”
 
 ### Contact and Threat Calls
 The standardized order for a new contact is:
@@ -174,7 +174,7 @@ The standardized order for a new contact is:
 
 **Example:** “Devil, two contacts, range six cents, bearing zero-eight-five, Zen plus two-one, vector Wake-Lee, hot, visual confirmed.”
 
-**Shortened**: “Two devils, six cents, zero-eight-five, Zen two-one, hot.”
+**Shortened:** “Two devils, six cents, zero-eight-five, Zen two-one, hot.”
 
 This tells the listener:
 

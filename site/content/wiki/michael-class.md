@@ -11,7 +11,7 @@ source: "The Final Crusade worldbuilding document"
 ---
 ## Overview
 
-**Names**: *Big Iron, Devil May Cry, The Indomitable Human Spirit (Called The Indomitable), Wayward Scalpel, [[patient-zero|Patient Zero]], Headstone Engine, White Raven, Nevermore*
+**Names:** *Big Iron, Devil May Cry, The Indomitable Human Spirit (Called The Indomitable), Wayward Scalpel, [[patient-zero|Patient Zero]], Headstone Engine, White Raven, Nevermore*
 
 ## Named ships
 ### Big Iron
@@ -65,21 +65,21 @@ The Michael-class represents the absolute apex of human naval engineering. These
 
 #### Characteristics
 - Houses:
-- Relativity weapon arrays
-- Entire subordinate fleets
-- Ground armies and logistics chains
-- Strategic SI cores
+  - Relativity weapon arrays
+  - Entire subordinate fleets
+  - Ground armies and logistics chains
+  - Strategic SI cores
 - Functions simultaneously as:
-- Flagship
-- Mobile high command
-- Forward strategic capital
-- Lead firepower provider
+  - Flagship
+  - Mobile high command
+  - Forward strategic capital
+  - Lead firepower provider
 
 #### Doctrine
 A Michael-class is committed only when desperate need calls for aid or unfathomable firepower is required. They are the flagships or central warships large scale naval organization and structures are built around.
 
 #### Weapon count
-**Main battery triple**: 26
+**Main battery triple:** 26
 
 **Heavy twin:** 38
 

@@ -10,29 +10,29 @@ source: "The Final Crusade worldbuilding document"
 ## 1. Small and Mid-Caliber Weapons
 - **GWE (gravitational wave emitters) replace most small-to-mid caliber cartridge weapons** in space combat. (Colloquially called “gooeys”)
 - Rationale:
-- Eliminates uncontrolled ejected casings in microgravity
-- Reduces internal ship hazards
-- Improves ammunition efficiency
+  - Eliminates uncontrolled ejected casings in microgravity
+  - Reduces internal ship hazards
+  - Improves ammunition efficiency
 - GWE systems dominate:
-- Anti-fighter batteries
-- Ship-to-ship suppressive fire
-- Starfighter main guns
-- Risk
-- The bore field has to be fenced the way a hearth is. A field leak of hundreds of billions of g inside the hull would shred everything near the barrel
+  - Anti-fighter batteries
+  - Ship-to-ship suppressive fire
+  - Starfighter main guns
+- Risk:
+  - The bore field has to be fenced the way a hearth is. A field leak of hundreds of billions of g inside the hull would shred everything near the barrel
 
 ## 2. Large-Caliber Ship Weapons
 Slugger Naval Ordnance builds the fleet’s large-caliber GWE batteries, turrets and spinal guns (see [[chartered-companies|Chartered Companies]]).
 
 - Large-caliber cannons are **more frequently** GWE based because:
-- Power supplies are robust
-- Projectiles may be fired at higher velocity without deformation
-- Projectiles are cheaper and easier to manufacture
+  - Power supplies are robust
+  - Projectiles may be fired at higher velocity without deformation
+  - Projectiles are cheaper and easier to manufacture
 - These weapons are typically:
-- Used for heavy ship-to-ship combat, anti-artillery point defense, and sustained bombardment
-- Employed where mass and recoil can be structurally absorbed
+  - Used for heavy ship-to-ship combat, anti-artillery point defense, and sustained bombardment
+  - Employed where mass and recoil can be structurally absorbed
 - Large-caliber cannons **may still use cartridge-based ammunition occasionally** because:
-- They are mechanically reliable under extreme conditions, many of which are found on the battlefield
-- Heavy casings can be safely retained within reinforced ship structures
+  - They are mechanically reliable under extreme conditions, many of which are found on the battlefield
+  - Heavy casings can be safely retained within reinforced ship structures
 
 ## 3. In-Atmosphere and Gravity-Well Combat
 ### GWE-based firearms of all sizes remain standard
@@ -40,9 +40,9 @@ Slugger Naval Ordnance builds the fleet’s large-caliber GWE batteries, turrets
 - In significant gravity wells
 - During boarding actions with artificial gravity
 - This preserves:
-- Tactical familiarity
-- Manufacturing flexibility
-- Logistical simplicity
+  - Tactical familiarity
+  - Manufacturing flexibility
+  - Logistical simplicity
 
 ## 4. Kingdom Turret GWEs
 Every Kingdom gun turret, from a Crusader’s point-defense quad to a Michael’s main battery, is built to one of a handful of fleet-standard GWE designs and scaled to its hull. One set of rules gives every mount its numbers.
