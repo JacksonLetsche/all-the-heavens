@@ -25,7 +25,7 @@ marked.use({
       const id = slugify(text.replace(/<[^>]+>/g, ''));
       // Numbered section titles ("IV. Armor Systems", "3. Kestrel") get the number set apart.
       const n = /^((?:[IVXL]+|\d{1,2}|[A-H]))\.\s+/.exec(text);
-      if (n && depth <= 3) text = `<span class="num">${n[1]}</span><span class="tt">${text.slice(n[0].length)}</span>`;
+      if (n && depth <= 3) text = `<span class="num">${n[1]}.</span><span class="tt">${text.slice(n[0].length)}</span>`;
       return `<h${depth} id="h-${id}">${text}</h${depth}>`;
     },
     paragraph({ tokens }) {

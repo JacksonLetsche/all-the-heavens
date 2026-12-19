@@ -37,6 +37,7 @@ Rupture drives are not mounted on fighter-size craft, with minor exceptions such
 
 ### 1. Valor
 **Role:** Space Superiority Starfighter
+
 **Primary Mission:** Destroy enemy starfighters and light escorts
 
 - Configuration:
@@ -57,6 +58,7 @@ The Valor is the most widely produced space fighter in human service and forms t
 
 ### 2. Arbiter
 **Role:** Fleet Defense / Point Intercept
+
 **Primary Mission:** Fighter, bomber, and strike-craft interception
 
 - Configuration:
@@ -74,6 +76,7 @@ Arbiters are often deployed with capital ships rather than other fighter squadro
 
 ### 3. Kestrel
 **Role:** Deep-Space Recon Fighter
+
 **Primary Mission:** Forward observation, target designation, long-range patrol
 
 - Configuration:
@@ -92,6 +95,7 @@ The information tendrils of the Communication and Surveillance corps. Comm Surv 
 
 ### 4. Rapier
 **Role:** Hybrid Superiority Fighter
+
 **Primary Mission:** Space combat, atmospheric interception, limited strike
 
 - Configuration:
@@ -109,6 +113,7 @@ The Rapier is expensive, rarer, and lethal—seen as the pinnacle of single-seat
 
 ### 5. Halberd
 **Role:** Hybrid Strike Fighter
+
 **Primary Mission:** Bomber escort, orbital-to-surface strike
 
 - Configuration:
@@ -125,6 +130,7 @@ The Rapier is expensive, rarer, and lethal—seen as the pinnacle of single-seat
 
 ### 6. Archer
 **Role:** Atmospheric Air Superiority Fighter
+
 **Primary Mission:** Control of planetary airspace
 
 - Configuration:
@@ -142,6 +148,7 @@ The Archer is the planetary equivalent of the Valor: simple, numerous, and effec
 
 ### 7. Goose
 **Role:** Close Air Support
+
 **Primary Mission:** Direct support of ground forces
 
 - Configuration:
@@ -179,6 +186,7 @@ The Sledge is a blunt instrument, used when precision is not preferred over leve
 
 ### 9. Sling
 **Role:** Atmospheric Bomber
+
 **Primary Mission:** Tactical and strategic bombing within atmosphere
 
 - Configuration:
