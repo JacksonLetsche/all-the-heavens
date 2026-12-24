@@ -333,6 +333,7 @@ const views = {
     const R = 'assets/renders/';
     const sets = [
       ['Michael-class dreadnought', 'michael-class', ['michael-01-hero', 'michael-02-chase']],
+      ['Cathedral-class heavy line cruiser', 'cathedral-class', ['cathedral-01-hero', 'cathedral-05-broadside', 'cathedral-03-stern']],
       ['Crusader-class light escort', 'crusader-class', ['crusader-01-hero', 'crusader-02-side', 'crusader-03-under']],
       ['Rapier, standard livery', 'fighter-force', ['rapier-standard-01-hoverfront34high', 'rapier-standard-04-hoverprofile', 'rapier-standard-05-afterburner']],
       ['Rapier, the Bones livery', 'crown-air-wing', ['rapier-bones-01-hoverfront34high', 'rapier-bones-04-hoverprofile', 'rapier-bones-05-afterburner']],
