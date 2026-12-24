@@ -35,25 +35,25 @@ const views = {
   home() {
     const feat = ['nephilim', 'armorbearers', 'diaconate', 'crown-air-wing', 'king-beyond-the-stars', 'paraspace'].map(article).filter(Boolean);
     const R = 'assets/renders/';
-    const pic = (n, alt, cls = '') => `<img class="${cls}" src="${R}${n}.jpg" srcset="${R}${n}-900.jpg 900w, ${R}${n}.jpg 2000w" sizes="(max-width: 860px) 100vw, 70vw" alt="${alt}" decoding="async">`;
+    const pic = (n, alt) => `<img src="${R}home-${n}-1600.webp" srcset="${R}home-${n}-900.webp 900w, ${R}home-${n}-1600.webp 1600w" sizes="(max-width: 860px) 150vw, 68vw" alt="${alt}" decoding="async">`;
     const links = l => `<p class="go">${l.filter(([h]) => !/^#wiki-/.test(h) || article(h.slice(6).split('/')[0])).map(([h, x]) => `<a href="${h}">${x}</a>`).join('')}</p>`;
     // The home page is the war itself: scrolling moves the year from 3318 A.P. to the end of time.
     const CH = [
       { id: 'kingdom', y: [3318, 5702], h: 'All the heavens and all the earth',
         p: 'Humanity reached the stars through Paraspace in the Annum 3318, colonized the galaxy, and fought the Great Unification Wars over what it believed. One Kingdom came out of them, and it went looking for anyone who had not yet heard the Word.',
-        img: pic('michael-01-hero', 'Michael-class dreadnought'), cap: ['#wiki-michael-class', 'Michael-class dreadnought'],
+        img: pic('michael', 'Michael-class dreadnought'), cap: ['#wiki-michael-class', 'Michael-class dreadnought'],
         go: [['#wiki-kingdom-of-the-crown', 'The Kingdom of the Crown'], ['#wiki-paraspace', 'Paraspace'], ['#wiki-king-beyond-the-stars', 'The King Beyond the Stars']] },
       { id: 'contact', y: [5702, 5720], h: 'They had no intention of converting',
         p: 'The search found a race of giants: Nephilim who had left Earth before the Flood. Humanity rejoiced and sent missionaries. The Nephilim answered with a score of attacks on colonized worlds, and humanity chose a crusade.',
-        img: pic('talon-01-frontquarter', 'Talon, the Nephilim superiority fighter'), cap: ['#armory-talon', 'Talon, Nephilim superiority fighter'],
+        img: pic('talon', 'Talon, the Nephilim superiority fighter'), cap: ['#armory-talon', 'Talon, Nephilim superiority fighter'],
         go: [['#wiki-nephilim', 'The Nephilim'], ['#wiki-armorbearers', 'The Accuser’s Armorbearers'], ['#wiki-nephilim-fighters', 'Nephilim fighters']] },
       { id: 'bleed', y: [5720, 9354], h: 'Learning to bleed',
         p: 'The Kingdom lost the outer planets while it built the ships and the foundries to fight back. The Nephilim took heavy losses and took territory anyway. For thirty-six centuries neither side could break the other.',
-        img: pic('crusader-01-hero', 'Crusader-class light escort'), cap: ['#wiki-crusader-class', 'Crusader-class light escort'],
+        img: pic('crusader', 'Crusader-class light escort'), cap: ['#wiki-crusader-class', 'Crusader-class light escort'],
         go: [['#wiki-history/era-iii', 'Era III'], ['#wiki-history/era-iv', 'Era IV'], ['#cat-kingdom-navy', 'The Kingdom Navy']] },
       { id: 'bones', y: [9354, 11900], h: 'The stalemate breaks',
         p: 'In 9354 the Bones, the Kingdom’s most elite starfighter squadron, dealt the Nephilim a blow they never recovered from. The long advantage that followed ended at the gates of the Nephilim homeworld.',
-        img: pic('rapier-bones-05-afterburner', 'A Rapier in the Bones livery on afterburner'), cap: ['#armory-rapier', 'Rapier in the Bones livery'],
+        img: pic('bones', 'A Rapier in the Bones livery on afterburner'), cap: ['#armory-rapier', 'Rapier in the Bones livery'],
         go: [['#wiki-crown-air-wing', 'The Crown Air Wing and the Bones'], ['#wiki-fighter-force', 'Humanity’s fighter force'], ['#armory', 'The armory']] },
       { id: 'end', y: [11900, 12001], h: 'And then the end will come',
         p: 'It took centuries to encircle the fortress system and break it. All mankind returned to their homes. The Crown Prince returned in his Father’s glory, and time ended.',
@@ -63,7 +63,7 @@ const views = {
     const LO = 3318, HI = 12001, at = y => ((y - LO) / (HI - LO) * 100).toFixed(2);
     view.innerHTML = `
       <div class="hm" id="hm">
-        <canvas class="hm-sky" id="sky" aria-hidden="true"></canvas>
+        <div class="hm-sky" aria-hidden="true"><i id="sk0"></i><i id="sk1"></i></div>
         <div class="hm-tide" aria-hidden="true"></div>
         <section class="hm-open">
           <div class="in">
@@ -101,37 +101,61 @@ const views = {
         <div class="grid">${feat.map(card).join('')}</div>
       </div></section>`;
 
-    const hm = $('#hm'), chs = [...hm.querySelectorAll('.hm-ch')], hy = $('#hy'), hk = $('#hk'), hud = $('#hud'), rail = $('#rail'), rm = $('#rm');
+    const hm = $('#hm'), hy = $('#hy'), hk = $('#hk'), hud = $('#hud'), rail = $('#rail'), rm = $('#rm'), tide = hm.querySelector('.hm-tide');
     const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
     const dates = KEYDATES.filter(k => !k[2]);
-    // Sky: a fixed field of stars that drifts with the scroll, nearer stars faster.
-    const sky = $('#sky'), g = sky.getContext('2d'); let stars = [], W = 0, H = 0;
-    const seed = () => { const dpr = Math.min(2, devicePixelRatio || 1); W = sky.width = innerWidth * dpr; H = sky.height = innerHeight * dpr; let s = 7; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647; stars = Array.from({ length: Math.round(innerWidth * innerHeight / 3800) }, () => ({ x: rnd() * W, y: rnd() * H, z: .15 + rnd() * .85, r: (.4 + rnd() * 1.1) * dpr, w: rnd() })); };
-    const paint = (sc, nx) => { g.clearRect(0, 0, W, H); for (const st of stars) { const y = ((st.y - sc * st.z * .22) % H + H) % H; g.globalAlpha = .25 + st.z * .6; g.fillStyle = st.w > .92 ? '#f1d98e' : nx > .05 && st.w < nx * .5 ? '#c58aa6' : '#e9e4d6'; g.beginPath(); g.arc(st.x, y, st.r * st.z, 0, 6.283); g.fill(); } };
-    let raf = 0, lastY = -1;
+    // Everything that moves is a transform or an opacity on its own layer, so scrolling never repaints.
+    const chs = [...hm.querySelectorAll('.hm-ch')].map(el => ({ el, id: el.classList[1], y0: +el.dataset.y0, y1: +el.dataset.y1, img: el.querySelector('.art img'), txt: el.querySelector('.txt'), dawn: el.querySelector('.dawn'), top: 0, h: 0, live: false }));
+    // Sky: two star tiles painted once, drifting at different rates.
+    const sk = [$('#sk0'), $('#sk1')]; let vh = innerHeight, vw = innerWidth, small = false;
+    const sow = () => {
+      let s = 7; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647;
+      sk.forEach((el, i) => {
+        const c = document.createElement('canvas'), d = Math.min(2, devicePixelRatio || 1), tw = 900, th = 900; c.width = tw * d; c.height = th * d; const g = c.getContext('2d');
+        for (let k = 0; k < (i ? 70 : 150); k++) { const w = rnd(); g.globalAlpha = (i ? .55 : .3) + rnd() * .4; g.fillStyle = w > .9 ? '#f1d98e' : '#e9e4d6'; g.beginPath(); g.arc(rnd() * c.width, rnd() * c.height, (i ? .7 + rnd() * .9 : .4 + rnd() * .6) * d, 0, 6.283); g.fill(); }
+        el.style.backgroundImage = `url(${c.toDataURL('image/png')})`;
+      });
+    };
+    const measure = () => { vh = innerHeight; vw = innerWidth; small = vw <= 860; const base = hm.getBoundingClientRect().top + scrollY; for (const c of chs) { c.top = c.el.offsetTop + base; c.h = c.el.offsetHeight; } hm._end = base + hm.offsetHeight; };
+    const cl = v => v < 0 ? 0 : v > 1 ? 1 : v;
+    const art = {
+      kingdom: (c, p) => `translate3d(${((1 - p) * 14 * vw / 100).toFixed(1)}px, -50%, 0) scale(${(1.14 - p * .14).toFixed(4)})`,
+      bleed: (c, p) => `translate3d(${((p - .5) * -14 * vw / 100).toFixed(1)}px, calc(-50% + ${((.5 - p) * 26 * vh / 100).toFixed(1)}px), 0) scale(${(.94 + p * .14).toFixed(4)})`,
+      contact: (c, p, e) => `translate3d(${((1 - cl(p * 1.5 + e * .25)) * 30 * vw / 100).toFixed(1)}px, 0, 0) scale(${(1.1 - p * .1).toFixed(4)})`,
+      bones: (c, p) => `translate3d(${(p * -13).toFixed(2)}%, 0, 0)`,
+    };
+    let raf = 0, lastY = -1, lastNx = -1, hudOn = null;
     const frame = () => {
-      raf = 0; const vh = innerHeight, sc = scrollY;
+      raf = 0; const sc = scrollY;
+      if (sc > hm._end + vh) return; // below the war: nothing to move
       let year = LO, on = false;
       for (const c of chs) {
-        const r = c.getBoundingClientRect(), span = Math.max(1, r.height - vh);
-        const p = Math.min(1, Math.max(0, -r.top / span));
-        const e = Math.min(1, Math.max(0, (vh - r.top) / vh)); // 0 to 1 as the chapter rises into view
-        c.style.setProperty('--p', p.toFixed(4)); c.style.setProperty('--e', e.toFixed(4));
-        if (r.top <= vh * .5) { year = +c.dataset.y0 + (+c.dataset.y1 - +c.dataset.y0) * p; on = r.bottom > vh * .4; }
+        const rt = c.top - sc, near = rt < vh * 1.2 && rt + c.h > -vh * .2;
+        if (rt <= vh * .5) { const p = cl(-rt / Math.max(1, c.h - vh)); year = c.y0 + (c.y1 - c.y0) * p; on = rt + c.h > vh * .4; }
+        if (!near) { if (c.live) { c.live = false; c.el.classList.remove('live'); } continue; }
+        if (!c.live) { c.live = true; c.el.classList.add('live'); }
+        if (still) continue;
+        const p = cl(-rt / Math.max(1, c.h - vh)), e = cl((vh - rt) / vh);
+        c.txt.style.opacity = cl(e * 1.6 - .3).toFixed(3); c.txt.style.transform = `translate3d(0, ${((1 - e) * 40).toFixed(1)}px, 0)`;
+        if (c.img && !(small && c.id !== 'bones')) { c.img.style.transform = art[c.id](c, p, e); if (c.id === 'contact') c.img.style.opacity = cl(p * 2.2 + e * .5 - .2).toFixed(3); }
+        if (c.dawn) { c.dawn.style.opacity = cl(p * 1.15).toFixed(3); c.dawn.style.transform = `scale(${(.45 + p * 1.25).toFixed(3)})`; c.el.classList.toggle('lit', p > .72); }
       }
       const y = Math.round(year);
-      if (y !== lastY) { lastY = y; hy.textContent = y; hk.textContent = [...dates].reverse().find(d => d[0] <= y)?.[1] || ''; rm.style.top = at(y) + '%'; }
-      const nx = y < 5702 ? 0 : y < 5720 ? (y - 5702) / 18 * .7 : y < 9354 ? .7 + (y - 5720) / 3634 * .3 : y < 11900 ? 1 - (y - 9354) / 2546 * .75 : Math.max(0, .25 - (y - 11900) / 101 * .25);
-      hm.style.setProperty('--nx', nx.toFixed(3));
-      hud.classList.toggle('on', on && y < 11985); rail.classList.toggle('on', on && y < 11985);
-      const hr = hm.getBoundingClientRect(); if (hr.bottom > 0) paint(sc, nx);
+      if (y !== lastY) { lastY = y; hy.textContent = y; const k = [...dates].reverse().find(d => d[0] <= y)?.[1] || ''; if (hk.textContent !== k) hk.textContent = k; rm.style.transform = `translate3d(0, ${(+at(y) / 100 * rail.offsetHeight).toFixed(1)}px, 0)`; }
+      const nx = +(y < 5702 ? 0 : y < 5720 ? (y - 5702) / 18 * .7 : y < 9354 ? .7 + (y - 5720) / 3634 * .3 : y < 11900 ? 1 - (y - 9354) / 2546 * .75 : Math.max(0, .25 - (y - 11900) / 101 * .25)).toFixed(2);
+      if (nx !== lastNx) { lastNx = nx; tide.style.opacity = nx; }
+      const show = on && y < 11985; if (show !== hudOn) { hudOn = show; hud.classList.toggle('on', show); rail.classList.toggle('on', show); }
+      if (!still) { sk[0].style.transform = `translate3d(0, ${(-(sc * .05) % 900).toFixed(1)}px, 0)`; sk[1].style.transform = `translate3d(0, ${(-(sc * .12) % 900).toFixed(1)}px, 0)`; }
     };
     const tick = () => { if (!raf) raf = requestAnimationFrame(frame); };
-    const resize = () => { seed(); tick(); };
-    seed(); frame();
+    const resize = () => { measure(); tick(); };
+    sow(); measure(); frame();
+    // Images arriving can shift the layout once; measure again when they settle.
+    addEventListener('load', resize, { once: true }); setTimeout(resize, 600);
     addEventListener('scroll', tick, { passive: true }); addEventListener('resize', resize);
     active.push({ dispose: () => { removeEventListener('scroll', tick); removeEventListener('resize', resize); cancelAnimationFrame(raf); } });
-    $('#hmdown').onclick = e => { e.preventDefault(); chs[0].scrollIntoView({ behavior: still ? 'auto' : 'smooth' }); };
+    const still0 = still;
+    $('#hmdown').onclick = e => { e.preventDefault(); chs[0].el.scrollIntoView({ behavior: still0 ? 'auto' : 'smooth' }); };
   },
 
   wiki() {
