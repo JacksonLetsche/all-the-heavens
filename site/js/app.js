@@ -25,7 +25,8 @@ const ERAS = [
 const KEYDATES = [[3318, 'Paraspace discovered'], [5702, 'First Nephilim contact'], [5714, 'First strike; the Crusade declared'], [5725, 'Loss of the outer planets'], [6798, 'Assault on Astrea Vulcanus'], [7400, 'Return of the Six'], [9354, 'The Bones kill Blackbird', 1], [10987, 'Bashan discovered'], [12000, 'The Final Battle'], [12001, 'Time ends']];
 const KEY = new Set([5714, 9354, 12000]);
 const span = (a, b, lo = 3318, hi = 12001) => `left:${((a - lo) / (hi - lo) * 100).toFixed(2)}%;width:${Math.max(0.6, (b - a) / (hi - lo) * 100).toFixed(2)}%`;
-const eraRows = () => ERAS.map(([s, n, t, a, b]) => `<a class="era" ${article(s) ? `href="#wiki-${s}"` : 'aria-disabled="true"'}><span class="nm">${n}<small>${t}</small></span><span class="track"><span class="fill" style="${span(a, b)}"></span></span><span class="yr">${a}–${b}</span></a>`).join('');
+const eraHref = s => `#wiki-history/${s}`;
+const eraRows = () => ERAS.map(([s, n, t, a, b]) => `<a class="era" href="${eraHref(s)}"><span class="nm">${n}<small>${t}</small></span><span class="track"><span class="fill" style="${span(a, b)}"></span></span><span class="yr">${a}–${b}</span></a>`).join('');
 const card = a => `<a class="card" href="#wiki-${a.slug}" data-peek="${a.slug}"><span class="k">${esc(a.category)}</span><h3>${esc(a.title)}</h3><p>${esc(a.summary || '')}</p></a>`;
 const thumb = m => `models/thumbs/${m.id}.jpg`;
 
@@ -110,7 +111,7 @@ const views = {
     setFaction(cat === 'The Nephilim' || meta.faction === 'nephilim' ? 'nephilim' : null);
     view.innerHTML = `
       <section class="wiki-top"><div class="wrap" style="padding-block:28px 26px">
-        <nav class="crumbs"><a href="#wiki">Wiki</a><span>›</span><a href="#cat-${catSlug(cat)}">${esc(cat)}</a>${meta.era ? `<span>›</span><a href="#wiki-${ERAS.find(e => e[1] === meta.era)?.[0]}">${esc(meta.era)}</a>` : ''}</nav>
+        <nav class="crumbs"><a href="#wiki">Wiki</a><span>›</span><a href="#cat-${catSlug(cat)}">${esc(cat)}</a>${meta.era ? `<span>›</span><a href="${eraHref(ERAS.find(e => e[1] === meta.era)?.[0])}">${esc(meta.era)}</a>` : ''}</nav>
         <h1>${esc(title)}</h1>
         ${meta.summary ? `<p class="lede" style="max-width:52em;margin:0">${esc(meta.summary)}</p>` : ''}
         <div class="meta-row"><span>${Math.max(1, Math.round(words / 230))} min read</span><span>${(a.backlinks || []).length} articles link here</span>${meta.visibility === 'private' ? '<span class="chip">Writer’s bible</span>' : ''}${S.owner ? `<a class="btn sm" href="#edit-${slug}">Edit</a>` : ''}</div>
@@ -132,6 +133,12 @@ const views = {
       </div>`;
     // outline
     // Contents: sections, plus their named items when that stays short enough to scan.
+    view.querySelectorAll('#prose .era-events').forEach(box => {
+      const evs = S.index.filter(x => (x.era || x.infobox?.Era) === box.dataset.era && x.slug !== slug && !/^era-/.test(x.slug));
+      if (!evs.length) { const h = box.previousElementSibling; if (h?.tagName === 'H3') h.remove(); box.remove(); return; }
+      box.innerHTML = evs.map(k => `<a class="ev${k.infobox?.Date ? '' : ' nod'}" href="#wiki-${k.slug}" data-peek="${k.slug}">${k.infobox?.Date ? `<span class="d">${esc(k.infobox.Date)}</span>` : ''}<span><b>${esc(k.title)}</b><p>${esc(k.summary || '')}</p></span></a>`).join('');
+    });
+    view.querySelectorAll('#prose h2').forEach(h => { const e = /^h-(era-[ivx]+)-/.exec(h.id); if (e) h.dataset.anchor = e[1]; });
     nestSections($('#prose'));
     let hs = [...view.querySelectorAll('#prose h2, #prose h3')];
     if (hs.length > 22) hs = hs.filter(h => h.tagName === 'H2');
@@ -222,11 +229,11 @@ const views = {
     const evs = S.index.filter(a => a.infobox?.Era || a.era).filter(a => !/^era-/.test(a.slug));
     view.innerHTML = `
       <section class="wiki-top band"><div class="wrap"><h1>The chronicle</h1>
-        <p class="lede">Dates are <i>Anno Principis</i>, counted from the birth of the Crown Prince, in standard Annums.</p>
+        <p class="lede">Dates are <i>Anno Principis</i>, counted from the birth of the Crown Prince, in standard Annums. <a class="btn sm" href="#wiki-history" style="margin-left:8px">Read the full history</a></p>
         <div class="eras" style="margin-top:28px">${eraRows()}</div>
       </div></section>
       <section class="band"><div class="wrap"><h2>Key dates</h2><div class="dates">${KEYDATES.filter(k => S.owner || !k[2]).map(([y, t]) => `<div class="${KEY.has(y) ? 'k' : ''}"><b>${y}</b>${esc(t)}</div>`).join('')}</div></div></section>
-      ${ERAS.map(([s, n, t, a, b]) => { const l = evs.filter(e => (e.era || e.infobox?.Era) === n); return `<section class="band" style="border-top:1px solid var(--steel);padding-block:40px"><div class="wrap"><div class="sec-head"><div><h2>${article(s) ? `<a href="#wiki-${s}" style="text-decoration:none">${n}: ${esc(t)}</a>` : `${n}: ${esc(t)}`}</h2><p>${a}–${b} A.P. ${esc(article(s)?.summary || '')}</p></div></div><div class="events">${l.map(k => `<a class="ev" href="#wiki-${k.slug}" data-peek="${k.slug}"><span class="d">${esc(k.infobox?.Date || '')}</span><span><b>${esc(k.title)}</b><p>${esc(k.summary || '')}</p></span></a>`).join('') || `<p class="muted ui">${article(s) ? 'The Return; time ends.' : 'This part of the chronicle has not been told yet.'}</p>`}</div></div></section>`; }).join('')}`;
+      ${ERAS.map(([s, n, t, a, b]) => { const l = evs.filter(e => (e.era || e.infobox?.Era) === n); return `<section class="band" style="border-top:1px solid var(--steel);padding-block:40px"><div class="wrap"><div class="sec-head"><div><h2><a href="${eraHref(s)}" style="text-decoration:none">${n}: ${esc(t)}</a></h2><p>${a}–${b} A.P. <a href="${eraHref(s)}">Read this era in the history</a></p></div></div><div class="events">${l.map(k => `<a class="ev" href="#wiki-${k.slug}" data-peek="${k.slug}"><span class="d">${esc(k.infobox?.Date || '')}</span><span><b>${esc(k.title)}</b><p>${esc(k.summary || '')}</p></span></a>`).join('') || `<p class="muted ui">${s === 'era-viii' ? 'The Return; time ends.' : 'This part of the chronicle has not been told yet.'}</p>`}</div></div></section>`; }).join('')}`;
   },
 
   armory() {
@@ -512,6 +519,9 @@ function nestSections(root) {
 function toast(msg) { const t = document.createElement('div'); t.className = 'peek'; t.style.cssText = 'left:50%;bottom:24px;top:auto;transform:translateX(-50%);width:auto'; t.textContent = msg; document.body.append(t); setTimeout(() => t.remove(), 2400); }
 
 // ---------------- Router ----------------
+function setActiveNav(section) {
+  document.querySelectorAll('.nav a').forEach(a => a.dataset.s === section ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+}
 async function route() {
   cleanup(); hidePeek(); if (dlg.open) dlg.close();
   const h = decodeURIComponent(location.hash.slice(1)) || 'home';
@@ -521,6 +531,8 @@ async function route() {
   setFaction(null);
   if (h === 'home') views.home();
   else if (h === 'wiki') views.wiki();
+  else if ((m = /^wiki-(era-[ivx]+)$/.exec(h))) return location.replace('#wiki-history/' + m[1]);
+  else if ((m = /^wiki-([^/]+)\/(.+)$/.exec(h))) { await views.article(m[1]); const t = view.querySelector(`[data-anchor="${CSS.escape(m[2])}"], #h-${CSS.escape(m[2])}`); if (t) { requestAnimationFrame(() => t.scrollIntoView()); setActiveNav('wiki'); return; } }
   else if ((m = /^wiki-(.+)$/.exec(h))) await views.article(m[1]);
   else if ((m = /^edit-(.+)$/.exec(h))) await views.edit(m[1]);
   else if ((m = /^new-(.+)$/.exec(h))) await views.edit(m[1], true);
@@ -532,8 +544,7 @@ async function route() {
   else if (/^az-/.test(h)) return;
   else views.missing(h);
   if (['edit', 'new', 'cat'].includes(section)) section = 'wiki';
-  document.querySelectorAll('.nav a').forEach(a => a.toggleAttribute('aria-current', a.dataset.s === section) || a.removeAttribute('aria-current'));
-  document.querySelectorAll('.nav a').forEach(a => a.dataset.s === section ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  setActiveNav(section);
   scrollTo(0, 0);
 }
 

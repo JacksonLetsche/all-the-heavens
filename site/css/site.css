@@ -541,3 +541,14 @@ footer::before { content: ""; position: absolute; left: 0; right: 0; top: 0; hei
 .prose .num, .prose h3 .num, [data-faction=nephilim] .prose .num { display: inline; min-width: 0; height: auto; padding: 0; border-radius: 0; background: none; box-shadow: none; color: inherit; font: inherit; letter-spacing: inherit; }
 .prose h2:has(.num), .prose h3:has(.num) { gap: .4em; }
 .toc a i { font: inherit; color: inherit; margin-right: .3em; }
+/* Era event lists inside the history page */
+.prose .era-events { display: grid; margin: .2em 0 1em; }
+.prose .era-events .ev { grid-template-columns: 7em minmax(0, 1fr); padding: 10px 0; }
+.prose .era-events .ev b { font-size: 21px; }
+.prose .era-events .ev p { font-size: 15px; }
+.prose h2[data-anchor] { scroll-margin-top: 90px; }
+.prose .era-events .ev.nod { grid-template-columns: 1fr; }
+/* Each era opens with a larger banner and a gilt rule so the eras read as distinct chapters */
+.prose h2[data-anchor] { margin-top: 3.2em; padding: 14px 18px 14px 20px; font-size: 30px; border-left-width: 4px; position: relative; }
+.prose h2[data-anchor]::before { content: ""; position: absolute; left: 0; right: 0; top: -1.6em; height: 1px; background: var(--gilt-line); opacity: .6; }
+.prose h2[data-anchor] + p > em:only-child { display: block; margin: -.3em 0 1.2em; font: italic 500 19px var(--f-head); color: var(--ash); }

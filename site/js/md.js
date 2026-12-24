@@ -13,6 +13,8 @@ marked.use({
     start: src => src.indexOf('[['),
     tokenizer(src) { const m = /^\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/.exec(src); if (m) return { type: 'wikilink', raw: m[0], ref: m[1].trim(), text: (m[2] || m[1]).trim() }; },
     renderer(t) {
+      const er = /^era-([ivx]+)$/i.exec(t.ref.trim());
+      if (er) return `<a class="wl" href="#wiki-history/era-${er[1].toLowerCase()}" data-peek="history">${esc(t.text)}</a>`;
       const slug = resolve(t.ref);
       if (slug) return `<a class="wl" href="#wiki-${slug}" data-peek="${slug}">${esc(t.text)}</a>`;
       if (!S.owner) return esc(t.text); // links to bible-only pages read as plain text for fans
@@ -30,6 +32,8 @@ marked.use({
     },
     paragraph({ tokens }) {
       const t = this.parser.parseInline(tokens);
+      const ev = /^::events\s+(.+)$/.exec(t.trim());
+      if (ev) return `<div class="era-events" data-era="${ev[1]}"></div>\n`;
       // "**Label:** text" paragraphs read as labelled rows, not as loose bold text.
       const m = /^<strong>([\s\S]*?)<\/strong>(\s*:?)\s/.exec(t); const lab = m ? m[1].replace(/<[^>]+>/g, '') : ''; const kv = !!m && lab.length > 0 && lab.length <= 70 && (/[:.]$/.test(lab) || m[2].includes(':'));
       return kv ? `<p class="kv">${t}</p>\n` : `<p>${t}</p>\n`;
