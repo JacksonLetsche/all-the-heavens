@@ -4,7 +4,6 @@ category: "The World"
 summary: "Humanity figured out FTL travel through Paraspace travel in the Annum 3318. This led to interstellar colonization which was an ongoing process as vast swaths of space were claimed and reorganized."
 order: 0
 visibility: "public"
-model: "astrea-vulcanus"
 featured: true
 aliases: ["Final Crusade"]
 source: "The Final Crusade worldbuilding document"

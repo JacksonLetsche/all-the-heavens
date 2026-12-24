@@ -552,3 +552,124 @@ footer::before { content: ""; position: absolute; left: 0; right: 0; top: 0; hei
 .prose h2[data-anchor] { margin-top: 3.2em; padding: 14px 18px 14px 20px; font-size: 30px; border-left-width: 4px; position: relative; }
 .prose h2[data-anchor]::before { content: ""; position: absolute; left: 0; right: 0; top: -1.6em; height: 1px; background: var(--gilt-line); opacity: .6; }
 .prose h2[data-anchor] + p > em:only-child { display: block; margin: -.3em 0 1.2em; font: italic 500 19px var(--f-head); color: var(--ash); }
+
+/* ---------------- Home: the war, scrolled year by year ---------------- */
+.hm { position: relative; --nx: 0; isolation: isolate; background: #101114; }
+.hm-sky { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -2; pointer-events: none; }
+/* The Nephilim tide: violet rises from the right as the war turns against the Kingdom. */
+.hm-tide { position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: var(--nx);
+  background: radial-gradient(120% 130% at 108% 60%, #3a1030 0%, color-mix(in srgb, #3a1030 55%, transparent) 38%, transparent 70%), linear-gradient(270deg, color-mix(in srgb, #6e1014 22%, transparent), transparent 45%); }
+.hm-open { min-height: calc(100vh - 64px); display: grid; align-content: center; padding: clamp(32px, 6vw, 96px) var(--gut) 96px; position: relative; }
+.hm-open .in { max-width: 1240px; margin-inline: auto; width: 100%; }
+.hm-open h1 { font-size: clamp(54px, 13.6vw, 236px); line-height: .9; letter-spacing: .01em; margin: 0 0 .28em; background: var(--gilt-v); -webkit-background-clip: text; background-clip: text; color: transparent; text-wrap: balance; }
+.hm-open .lede { font-size: clamp(19px, 1.7vw, 23px); max-width: 36em; }
+.hm-open blockquote { margin: 26px 0 30px; padding-left: 16px; border-left: 2px solid var(--thorn); font-style: italic; color: var(--ash); }
+.hm-open blockquote cite { display: block; font: 14px var(--f-ui); font-style: normal; margin-top: 4px; }
+.hm-open .cta { display: flex; flex-wrap: wrap; gap: 10px; }
+.hm-down { position: absolute; left: var(--gut); bottom: 28px; color: var(--ash); font-size: 15px; text-decoration: none; padding-left: 26px; }
+.hm-down::before { content: ""; position: absolute; left: 4px; top: 2px; width: 1px; height: 18px; background: var(--thorn-ink); animation: hmdrop 2.2s ease-in-out infinite; transform-origin: top; }
+@keyframes hmdrop { 0%, 100% { transform: scaleY(.35); opacity: .5; } 50% { transform: scaleY(1); opacity: 1; } }
+
+.hm-ch { height: 230vh; position: relative; --p: 0; --e: 0; }
+.hm-ch.contact { height: 200vh; } .hm-ch.end { height: 190vh; }
+.hm-ch .stick { position: sticky; top: 64px; height: calc(100vh - 64px); overflow: hidden; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: center; padding-inline: max(var(--gut), 72px) var(--gut); }
+.hm-ch .txt { position: relative; z-index: 2; max-width: 30em; opacity: calc(var(--e) * 1.6 - .3); transform: translateY(calc((1 - var(--e)) * 40px)); }
+.hm-ch h2 { font: 600 clamp(34px, 4.4vw, 62px)/1.02 var(--f-head); margin-bottom: .45em; text-wrap: balance; }
+.hm-ch .txt p { font-size: clamp(18px, 1.5vw, 21px); color: color-mix(in srgb, var(--bone) 90%, var(--void)); }
+.hm-ch .go { display: flex; flex-wrap: wrap; gap: 6px 22px; font: 500 17px var(--f-ui); margin-top: 1.4em; }
+.hm-ch .go a { color: var(--thorn-ink); }
+.hm-ch .go a:hover { color: #fff; }
+.hm-ch .art { margin: 0; position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+.hm-ch .art img { position: absolute; max-width: none; }
+.hm-ch .art figcaption { position: absolute; right: var(--gut); bottom: 22px; font-size: 14px; color: var(--ash); pointer-events: auto; z-index: 3; }
+.hm-ch .art figcaption a { color: var(--bone); }
+/* Renders on black read as light against the sky; each moves on its own line as the years pass. */
+.hm-ch.kingdom .art img { right: -5vw; top: 50%; width: min(68vw, 1320px); filter: brightness(1.2) contrast(1.05);
+  transform: translate(calc((1 - var(--p)) * 14vw), -50%) scale(calc(1.14 - var(--p) * .14)); -webkit-mask-image: radial-gradient(56% 58% at 52% 50%, #000 30%, transparent 100%); mask-image: radial-gradient(56% 58% at 52% 50%, #000 30%, transparent 100%); }
+.hm-ch.bleed .art img { right: -3vw; top: 50%; width: min(66vw, 1280px); filter: brightness(1.15);
+  transform: translate(calc((var(--p) - .5) * -14vw), calc(-50% + (.5 - var(--p)) * 26vh)) scale(calc(.94 + var(--p) * .14)); -webkit-mask-image: radial-gradient(56% 58% at 50% 50%, #000 30%, transparent 100%); mask-image: radial-gradient(56% 58% at 50% 50%, #000 30%, transparent 100%); }
+/* The Talon comes out of its own dusk: the plate is wiped in from the right. */
+.hm-ch.contact .art img { right: 0; top: 0; width: 64%; height: 100%; object-fit: cover; object-position: 55% 50%;
+  clip-path: inset(0 0 0 calc((1 - min(1, var(--p) * 1.5 + var(--e) * .25)) * 100%)); transform: scale(calc(1.12 - var(--p) * .12)); transform-origin: 70% 50%;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 34%); mask-image: linear-gradient(90deg, transparent 0, #000 34%); }
+.hm-ch.contact .go a, .hm-ch.bones .go a { color: #e9c3c0; }
+/* The Bones: a letterboxed plate that tracks with the scroll, like a flypast. */
+.hm-ch.bones .stick { grid-template-columns: 1fr; align-items: end; padding-bottom: clamp(150px, 22vh, 210px); }
+.hm-ch.bones .art img { inset: 0; width: 116%; height: 100%; object-fit: cover; object-position: 50% 42%; transform: translateX(calc(var(--p) * -13%)); }
+.hm-ch.bones .art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, #0c0c0e 0%, color-mix(in srgb, #0c0c0e 78%, transparent) 30%, transparent 62%), linear-gradient(180deg, #0c0c0e 0%, transparent 16%); }
+.hm-ch.bones .txt { max-width: 34em; }
+/* The end: light, not dark. */
+.hm-ch.end .stick { grid-template-columns: 1fr; justify-items: center; text-align: center; }
+.hm-ch.end .txt { max-width: 34em; }
+.hm-ch.end .go { justify-content: center; }
+.hm-ch.end .dawn { position: absolute; inset: 0; z-index: 0; opacity: calc(var(--p) * 1.15);
+  background: radial-gradient(calc(30% + var(--p) * 90%) calc(30% + var(--p) * 100%) at 50% 108%, #f1ead8 0%, color-mix(in srgb, #e6dcc3 calc(var(--p) * 100%), #c9a24f) 34%, color-mix(in srgb, #c9a24f 40%, transparent) 62%, transparent 100%); }
+.hm-ch.end h2 { font-family: var(--f-display); letter-spacing: .03em; }
+.hm-ch.end .txt { color: color-mix(in srgb, var(--vellum-ink) calc(var(--p) * 600% - 400%), var(--bone)); }
+.hm-ch.end h2, .hm-ch.end .txt p, .hm-ch.end .go a { color: inherit; }
+
+.hm-hud { position: fixed; left: max(var(--gut), 72px); bottom: 26px; z-index: 30; display: grid; grid-template-columns: auto auto; column-gap: 10px; align-items: baseline; opacity: 0; transition: opacity .3s; pointer-events: none; }
+.hm-hud.on { opacity: 1; }
+.hm-hud::before { content: ""; position: absolute; inset: -34px -60px -26px -72px; z-index: -1; background: radial-gradient(closest-side, color-mix(in srgb, #0c0c0e 82%, transparent), transparent); }
+.hm-hud b { font: 600 clamp(40px, 5vw, 68px)/1 var(--f-display); letter-spacing: .03em; font-variant-numeric: tabular-nums lining-nums; background: var(--gilt-v); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hm-hud span { font-size: 15px; color: var(--ash); letter-spacing: .06em; }
+.hm-hud em { grid-column: 1 / -1; font-style: normal; font-size: 15px; color: var(--bone); margin-top: 4px; }
+.hm-rail { position: fixed; left: 26px; top: 112px; bottom: 44px; width: 20px; z-index: 30; opacity: 0; transition: opacity .3s; pointer-events: none; }
+.hm-rail.on { opacity: 1; pointer-events: auto; }
+.hm-rail::before { content: ""; position: absolute; left: 9px; top: 0; bottom: 0; width: 1px; background: color-mix(in srgb, var(--bone) 28%, transparent); }
+.hm-rail a { position: absolute; left: 0; width: 20px; text-decoration: none; }
+.hm-rail a::before { content: ""; position: absolute; left: 5px; top: 0; width: 9px; height: 1px; background: var(--thorn-ink); }
+.hm-rail a span { position: absolute; left: 24px; top: -9px; font-size: 12px; color: var(--ash); opacity: 0; transition: opacity .15s; white-space: nowrap; }
+.hm-rail:hover a span, .hm-rail a:focus-visible span { opacity: 1; }
+.hm-rail a:hover::before { width: 20px; left: 0; background: #fff; }
+.hm-rail i { position: absolute; left: 5px; width: 9px; height: 9px; margin-top: -4px; border-radius: 50%; background: var(--gilt-v); box-shadow: 0 0 0 3px color-mix(in srgb, var(--thorn) 25%, transparent); transition: top .12s linear; }
+.grid.two { grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); }
+.grid.two .card .thumb { aspect-ratio: 16/8; }
+
+@media (max-width: 860px) {
+  .hm-ch { height: 190vh; }
+  .hm-ch .stick { grid-template-columns: 1fr; align-items: end; padding: 0 var(--gut) 132px; }
+  .hm-ch .txt { max-width: none; }
+  .hm-ch h2 { font-size: clamp(30px, 8.4vw, 44px); }
+  .hm-ch.kingdom .art img, .hm-ch.bleed .art img { width: 150vw; right: -30vw; top: 30%; }
+  .hm-ch.contact .art img { width: 100%; height: 56%; -webkit-mask-image: linear-gradient(180deg, #000 60%, transparent); mask-image: linear-gradient(180deg, #000 60%, transparent); }
+  .hm-ch.bones .art { bottom: 40%; }
+  .hm-ch .art figcaption { display: none; }
+  .hm-ch.end .stick { align-items: center; padding-bottom: 0; }
+  .hm-hud { left: 0; right: 0; bottom: 0; padding: 30px var(--gut) 14px; justify-content: start; background: linear-gradient(0deg, #0c0c0e 58%, transparent); }
+  .hm-hud::before { display: none; }
+  .hm-hud b { font-size: 40px; }
+  .hm-rail { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hm-ch, .hm-ch.contact, .hm-ch.end { height: auto; }
+  .hm-ch .stick { position: relative; top: auto; height: auto; min-height: 80vh; padding-block: 64px; }
+  .hm-ch .txt { opacity: 1; transform: none; }
+  .hm-ch .art img { transform: none !important; clip-path: none !important; }
+  .hm-ch.kingdom .art img, .hm-ch.bleed .art img { transform: translateY(-50%) !important; }
+  .hm-ch.end .dawn { opacity: .9; } .hm-ch.end .txt { color: var(--vellum-ink); }
+  .hm-down::before { animation: none; }
+}
+
+/* ---------------- Renders in articles and the armory ---------------- */
+.fig { margin: 0; }
+.fig a { display: block; border: 1px solid var(--steel); border-radius: var(--r); overflow: hidden; background: var(--stage); cursor: zoom-in; }
+.fig img { display: block; width: 100%; aspect-ratio: 16/9; object-fit: cover; transition: transform .25s; }
+.fig a:hover img { transform: scale(1.02); }
+.fig figcaption { font: 14px/1.35 var(--f-ui); color: var(--ash); margin-top: 6px; }
+.figs { display: grid; gap: 12px; margin: 1.2em 0 1.6em; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.figs.n1 { grid-template-columns: 1fr; }
+.figs.n3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.prose .figs.n3 > :first-child { grid-column: 1 / -1; }
+@media (max-width: 640px) { .figs, .figs.n3 { grid-template-columns: 1fr; } }
+.infobox .ibimg { display: block; border-bottom: 1px solid var(--steel); background: var(--stage); cursor: zoom-in; }
+.infobox .ibimg img { display: block; width: 100%; aspect-ratio: 16/10; object-fit: cover; }
+.rset { margin-bottom: 36px; }
+.rset h3 { font-size: 22px; margin-bottom: 12px; }
+.rset h3 a { text-decoration: none; }
+dialog.zoom { border: 0; padding: 0; background: transparent; max-width: 96vw; max-height: 94vh; }
+dialog.zoom::backdrop { background: rgba(8, 8, 10, .9); }
+dialog.zoom img { display: block; max-width: 96vw; max-height: 86vh; border-radius: var(--r); cursor: zoom-out; }
+dialog.zoom form { display: flex; justify-content: center; margin-top: 10px; }
+/* The home page pins things to the window; the page fade would trap them inside #view. */
+#view:has(.hm) { animation: none; }

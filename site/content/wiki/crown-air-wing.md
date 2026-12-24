@@ -30,6 +30,12 @@ The official title **Bones** is used in formal orders, written commendations, me
 
 ## The Bones Livery
 
+![Rapier in the Bones livery, hovering](assets/renders/rapier-bones-01-hoverfront34high.jpg)
+![Bones Rapier in profile](assets/renders/rapier-bones-04-hoverprofile.jpg)
+![Bones Rapier head-on](assets/renders/rapier-bones-03-hoverheadon.jpg)
+![Bones Rapier from the rear quarter](assets/renders/rapier-bones-02-hoverrear34high.jpg)
+![Bones Rapier on afterburner](assets/renders/rapier-bones-05-afterburner.jpg)
+
 One of the only squadrons to have a full, unique paint job and not just an insignia, the Bones bear an almost racecar livery. The main body of their Rapiers are a metallic white with significant parts of the starship coated in a darker metallic red, depending on the pilot’s preference. Some prefer the intakes be red, some want stripes, etc.
 
 ### The Thorns

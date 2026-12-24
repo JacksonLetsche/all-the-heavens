@@ -4,7 +4,6 @@ category: "Kingdom Navy"
 summary: "The single largest non-natural object ever created reaching over 40 million miles in length. Role: High command, head foundry, hyperstructure Her star was always the target of a Dyson ring suite due to its incredibly compact size for its power output."
 order: 47
 visibility: "public"
-model: "astrea-vulcanus"
 featured: true
 aliases: ["Astrea Vulcanus","Astrea","Eye of God","the Unassailable System"]
 source: "The Final Crusade worldbuilding document"

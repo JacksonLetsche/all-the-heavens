@@ -30,7 +30,16 @@ marked.use({
       if (n && depth <= 3) text = `<span class="num">${n[1]}.</span><span class="tt">${text.slice(n[0].length)}</span>`;
       return `<h${depth} id="h-${id}">${text}</h${depth}>`;
     },
+    image({ href, text }) {
+      // Renders: a small file for the page, the full one on click.
+      const small = /^assets\/renders\/.+\.jpg$/.test(href) ? href.replace(/\.jpg$/, '-900.jpg') : href;
+      return `<figure class="fig"><a href="${esc(href)}" data-zoom><img src="${esc(small)}" alt="${esc(text)}" loading="lazy" decoding="async"></a><figcaption>${esc(text)}</figcaption></figure>`;
+    },
     paragraph({ tokens }) {
+      if (tokens.every(k => k.type === 'image' || (k.type === 'text' && !k.raw.trim()) || k.type === 'br')) {
+        const n = tokens.filter(k => k.type === 'image').length;
+        return `<div class="figs n${Math.min(n, 3)}">${this.parser.parseInline(tokens.filter(k => k.type === 'image'))}</div>\n`;
+      }
       const t = this.parser.parseInline(tokens);
       const ev = /^::events\s+(.+)$/.exec(t.trim());
       if (ev) return `<div class="era-events" data-era="${ev[1]}"></div>\n`;

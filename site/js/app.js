@@ -34,35 +34,104 @@ const thumb = m => `models/thumbs/${m.id}.jpg`;
 const views = {
   home() {
     const feat = ['nephilim', 'armorbearers', 'diaconate', 'crown-air-wing', 'king-beyond-the-stars', 'paraspace'].map(article).filter(Boolean);
+    const R = 'assets/renders/';
+    const pic = (n, alt, cls = '') => `<img class="${cls}" src="${R}${n}.jpg" srcset="${R}${n}-900.jpg 900w, ${R}${n}.jpg 2000w" sizes="(max-width: 860px) 100vw, 70vw" alt="${alt}" decoding="async">`;
+    const links = l => `<p class="go">${l.filter(([h]) => !/^#wiki-/.test(h) || article(h.slice(6).split('/')[0])).map(([h, x]) => `<a href="${h}">${x}</a>`).join('')}</p>`;
+    // The home page is the war itself: scrolling moves the year from 3318 A.P. to the end of time.
+    const CH = [
+      { id: 'kingdom', y: [3318, 5702], h: 'All the heavens and all the earth',
+        p: 'Humanity reached the stars through Paraspace in the Annum 3318, colonized the galaxy, and fought the Great Unification Wars over what it believed. One Kingdom came out of them, and it went looking for anyone who had not yet heard the Word.',
+        img: pic('michael-01-hero', 'Michael-class dreadnought'), cap: ['#wiki-michael-class', 'Michael-class dreadnought'],
+        go: [['#wiki-kingdom-of-the-crown', 'The Kingdom of the Crown'], ['#wiki-paraspace', 'Paraspace'], ['#wiki-king-beyond-the-stars', 'The King Beyond the Stars']] },
+      { id: 'contact', y: [5702, 5720], h: 'They had no intention of converting',
+        p: 'The search found a race of giants: Nephilim who had left Earth before the Flood. Humanity rejoiced and sent missionaries. The Nephilim answered with a score of attacks on colonized worlds, and humanity chose a crusade.',
+        img: pic('talon-01-frontquarter', 'Talon, the Nephilim superiority fighter'), cap: ['#armory-talon', 'Talon, Nephilim superiority fighter'],
+        go: [['#wiki-nephilim', 'The Nephilim'], ['#wiki-armorbearers', 'The Accuser’s Armorbearers'], ['#wiki-nephilim-fighters', 'Nephilim fighters']] },
+      { id: 'bleed', y: [5720, 9354], h: 'Learning to bleed',
+        p: 'The Kingdom lost the outer planets while it built the ships and the foundries to fight back. The Nephilim took heavy losses and took territory anyway. For thirty-six centuries neither side could break the other.',
+        img: pic('crusader-01-hero', 'Crusader-class light escort'), cap: ['#wiki-crusader-class', 'Crusader-class light escort'],
+        go: [['#wiki-history/era-iii', 'Era III'], ['#wiki-history/era-iv', 'Era IV'], ['#cat-kingdom-navy', 'The Kingdom Navy']] },
+      { id: 'bones', y: [9354, 11900], h: 'The stalemate breaks',
+        p: 'In 9354 the Bones, the Kingdom’s most elite starfighter squadron, dealt the Nephilim a blow they never recovered from. The long advantage that followed ended at the gates of the Nephilim homeworld.',
+        img: pic('rapier-bones-05-afterburner', 'A Rapier in the Bones livery on afterburner'), cap: ['#armory-rapier', 'Rapier in the Bones livery'],
+        go: [['#wiki-crown-air-wing', 'The Crown Air Wing and the Bones'], ['#wiki-fighter-force', 'Humanity’s fighter force'], ['#armory', 'The armory']] },
+      { id: 'end', y: [11900, 12001], h: 'And then the end will come',
+        p: 'It took centuries to encircle the fortress system and break it. All mankind returned to their homes. The Crown Prince returned in his Father’s glory, and time ended.',
+        img: '', cap: null,
+        go: [['#wiki-history/era-vii', 'The Final Crusade'], ['#wiki-eschatology', 'Eschatology'], ['#chronicle', 'The full chronicle']] },
+    ];
+    const LO = 3318, HI = 12001, at = y => ((y - LO) / (HI - LO) * 100).toFixed(2);
     view.innerHTML = `
-      <section class="hero">
-        <div class="stage" id="hero3d" aria-label="Michael-class dreadnought, rotating"></div>
-        <div class="copy">
-          <h1>All the Heavens</h1>
-          <p class="lede">The world of <i>The Final Crusade</i>: humanity’s six-thousand-year war against the Nephilim, from the first jump through Paraspace to the Day of the Crown.</p>
-          <blockquote>“Hold the course; we are already home.”<cite>Last words of the Radiance-class <i>Dead Ahead</i>, c. 5718</cite></blockquote>
-          <div class="cta"><a class="btn red" href="#wiki">Enter the wiki</a><a class="btn" href="#armory">Open the armory</a></div>
-        </div>
-        <p class="caption">Michael-class dreadnought · drag to turn · <a href="#armory-michael-class">inspect</a></p>
-      </section>
+      <div class="hm" id="hm">
+        <canvas class="hm-sky" id="sky" aria-hidden="true"></canvas>
+        <div class="hm-tide" aria-hidden="true"></div>
+        <section class="hm-open">
+          <div class="in">
+            <h1>All the Heavens</h1>
+            <p class="lede">The world of <i>The Final Crusade</i>: humanity’s six-thousand-year war against the Nephilim, from the first jump through Paraspace to the Day of the Crown.</p>
+            <blockquote>“Hold the course; we are already home.”<cite>Last words of the Radiance-class <i>Dead Ahead</i>, c. 5718</cite></blockquote>
+            <div class="cta"><a class="btn red" href="#wiki">Enter the wiki</a><a class="btn" href="#armory">Open the armory</a><a class="btn" href="#chronicle">Read the chronicle</a></div>
+          </div>
+          <a class="hm-down ui" href="#" id="hmdown">Scroll to walk the war, year by year</a>
+        </section>
+        ${CH.map(c => `<section class="hm-ch ${c.id}" data-y0="${c.y[0]}" data-y1="${c.y[1]}"><div class="stick">
+          ${c.img ? `<figure class="art">${c.img}${c.cap ? `<figcaption class="ui"><a href="${c.cap[0]}">${c.cap[1]}</a></figcaption>` : ''}</figure>` : '<div class="dawn" aria-hidden="true"></div>'}
+          <div class="txt"><h2>${c.h}</h2><p>${c.p}</p>${links(c.go)}</div>
+        </div></section>`).join('')}
+        <div class="hm-hud ui" id="hud" aria-hidden="true"><b id="hy">3318</b><span>A.P.</span><em id="hk">Paraspace discovered</em></div>
+        <nav class="hm-rail ui" id="rail" aria-label="The eight eras, to scale">
+          ${ERAS.map(([s, n, tt, a0, b0]) => `<a href="${eraHref(s)}" style="top:${at(a0)}%;height:${Math.max(1.2, at(b0) - at(a0))}%" title="${n}: ${esc(tt)}, ${a0}–${b0}"><span>${n.replace('Era ', '')}</span></a>`).join('')}
+          <i id="rm"></i>
+        </nav>
+      </div>
       <section class="band vellum"><div class="wrap">
         <div class="sec-head"><div><h2>The war in eight eras</h2><p>From 3318 A.P. to the end of time. Each bar is drawn to scale.</p></div><a class="btn sm" href="#chronicle">Full chronicle</a></div>
         <div class="eras">${eraRows()}</div>
       </div></section>
       <section class="band" style="background:var(--hull);border-block:1px solid var(--steel)"><div class="wrap">
-        <div class="sec-head"><div><h2>The armory</h2><p>Turn, fly and inspect the ships of both navies.</p></div><a class="btn sm" href="#armory">All models</a></div>
-        <div class="grid">${S.models.map(m => `<a class="card" href="#armory-${m.id}"><span class="thumb" style="background-image:url(${thumb(m)})"></span><span class="k">${esc(m.faction)} · ${esc(m.scale)}</span><h3>${esc(m.title)}</h3><p>${esc(m.blurb)}</p></a>`).join('')}</div>
+        <div class="sec-head"><div><h2>The armory</h2><p>Turn, fly and inspect the fighters of both navies.</p></div><a class="btn sm" href="#armory">Open the armory</a></div>
+        <div class="grid two">${S.models.map(m => `<a class="card" href="#armory-${m.id}"><span class="thumb" style="background-image:url(${thumb(m)})"></span><span class="k">${esc(m.faction)} · ${esc(m.scale)}</span><h3>${esc(m.title)}</h3><p>${esc(m.blurb)}</p></a>`).join('')}</div>
       </div></section>
       <section class="band"><div class="wrap">
         <div class="sec-head"><div><h2>The war map</h2><p>The Kingdom of the Crown and the Renowned, with the war’s key systems. Pick an era to see its operations and the front.</p></div><a class="btn sm" href="#wiki-the-reaches">Reaches and territories</a></div>
         <iframe class="embed map" src="embeds/war-map.html" title="The Final Crusade war map" loading="lazy"></iframe>
       </div></section>
       <section class="band vellum"><div class="wrap">
-        <div class="sec-head"><div><h2>Begin here</h2><p>${S.index.length} articles, seeded from the worldbuilding document.</p></div><a class="btn sm" href="#wiki">Browse the wiki</a></div>
+        <div class="sec-head"><div><h2>Begin here</h2><p>${S.index.length} articles on the Kingdom, the Nephilim and the war between them.</p></div><a class="btn sm" href="#wiki">Browse the wiki</a></div>
         <div class="grid">${feat.map(card).join('')}</div>
       </div></section>`;
-    const v = keep(new Viewer($('#hero3d'), { zoom: false, distance: 0.72, dir: [1.1, 0.35, 0.9], shiftX: 0.2 }));
-    v.load('models/michael-class.gltf.json').then(() => { v.model.rotation.y = 0; });
+
+    const hm = $('#hm'), chs = [...hm.querySelectorAll('.hm-ch')], hy = $('#hy'), hk = $('#hk'), hud = $('#hud'), rail = $('#rail'), rm = $('#rm');
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const dates = KEYDATES.filter(k => !k[2]);
+    // Sky: a fixed field of stars that drifts with the scroll, nearer stars faster.
+    const sky = $('#sky'), g = sky.getContext('2d'); let stars = [], W = 0, H = 0;
+    const seed = () => { const dpr = Math.min(2, devicePixelRatio || 1); W = sky.width = innerWidth * dpr; H = sky.height = innerHeight * dpr; let s = 7; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647; stars = Array.from({ length: Math.round(innerWidth * innerHeight / 3800) }, () => ({ x: rnd() * W, y: rnd() * H, z: .15 + rnd() * .85, r: (.4 + rnd() * 1.1) * dpr, w: rnd() })); };
+    const paint = (sc, nx) => { g.clearRect(0, 0, W, H); for (const st of stars) { const y = ((st.y - sc * st.z * .22) % H + H) % H; g.globalAlpha = .25 + st.z * .6; g.fillStyle = st.w > .92 ? '#f1d98e' : nx > .05 && st.w < nx * .5 ? '#c58aa6' : '#e9e4d6'; g.beginPath(); g.arc(st.x, y, st.r * st.z, 0, 6.283); g.fill(); } };
+    let raf = 0, lastY = -1;
+    const frame = () => {
+      raf = 0; const vh = innerHeight, sc = scrollY;
+      let year = LO, on = false;
+      for (const c of chs) {
+        const r = c.getBoundingClientRect(), span = Math.max(1, r.height - vh);
+        const p = Math.min(1, Math.max(0, -r.top / span));
+        const e = Math.min(1, Math.max(0, (vh - r.top) / vh)); // 0 to 1 as the chapter rises into view
+        c.style.setProperty('--p', p.toFixed(4)); c.style.setProperty('--e', e.toFixed(4));
+        if (r.top <= vh * .5) { year = +c.dataset.y0 + (+c.dataset.y1 - +c.dataset.y0) * p; on = r.bottom > vh * .4; }
+      }
+      const y = Math.round(year);
+      if (y !== lastY) { lastY = y; hy.textContent = y; hk.textContent = [...dates].reverse().find(d => d[0] <= y)?.[1] || ''; rm.style.top = at(y) + '%'; }
+      const nx = y < 5702 ? 0 : y < 5720 ? (y - 5702) / 18 * .7 : y < 9354 ? .7 + (y - 5720) / 3634 * .3 : y < 11900 ? 1 - (y - 9354) / 2546 * .75 : Math.max(0, .25 - (y - 11900) / 101 * .25);
+      hm.style.setProperty('--nx', nx.toFixed(3));
+      hud.classList.toggle('on', on && y < 11985); rail.classList.toggle('on', on && y < 11985);
+      const hr = hm.getBoundingClientRect(); if (hr.bottom > 0) paint(sc, nx);
+    };
+    const tick = () => { if (!raf) raf = requestAnimationFrame(frame); };
+    const resize = () => { seed(); tick(); };
+    seed(); frame();
+    addEventListener('scroll', tick, { passive: true }); addEventListener('resize', resize);
+    active.push({ dispose: () => { removeEventListener('scroll', tick); removeEventListener('resize', resize); cancelAnimationFrame(raf); } });
+    $('#hmdown').onclick = e => { e.preventDefault(); chs[0].scrollIntoView({ behavior: still ? 'auto' : 'smooth' }); };
   },
 
   wiki() {
@@ -127,7 +196,7 @@ const views = {
           <nav class="pager">${prev ? `<a href="#wiki-${prev.slug}">Previous<b>${esc(prev.title)}</b></a>` : '<span></span>'}${next ? `<a href="#wiki-${next.slug}">Next<b>${esc(next.title)}</b></a>` : ''}</nav>
         </article>
         <aside class="side">
-          ${m || Object.keys(info).length ? `<div class="infobox">${m ? `<div class="mv" id="mv"><a class="btn sm" href="#armory-${m.id}">Open in armory</a></div>` : ''}<h3>${esc(title)}</h3><dl>${Object.entries(info).map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}<dt>Category</dt><dd><a href="#cat-${catSlug(cat)}">${esc(cat)}</a></dd></dl></div>` : ''}
+          ${m || meta.image || Object.keys(info).length ? `<div class="infobox">${m ? `<div class="mv" id="mv"><a class="btn sm" href="#armory-${m.id}">Open in armory</a></div>` : meta.image ? `<a class="ibimg" href="${esc(meta.image)}" data-zoom><img src="${esc(meta.image.replace(/\.jpg$/, '-900.jpg'))}" alt="${esc(meta.imageAlt || title)}"></a>` : ''}<h3>${esc(title)}</h3><dl>${Object.entries(info).map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}<dt>Category</dt><dd><a href="#cat-${catSlug(cat)}">${esc(cat)}</a></dd></dl></div>` : ''}
           ${back.length ? `<div class="panel"><b>Linked from</b><ul>${back.slice(0, 12).map(b => `<li><a href="#wiki-${b.slug}" data-peek="${b.slug}">${esc(b.title)}</a></li>`).join('')}${back.length > 12 ? `<li class="muted">and ${back.length - 12} more</li>` : ''}</ul></div>` : ''}
         </aside>
       </div>`;
@@ -237,9 +306,20 @@ const views = {
   },
 
   armory() {
+    const R = 'assets/renders/';
+    const sets = [
+      ['Michael-class dreadnought', 'michael-class', ['michael-01-hero', 'michael-02-chase']],
+      ['Crusader-class light escort', 'crusader-class', ['crusader-01-hero', 'crusader-02-side', 'crusader-03-under']],
+      ['Rapier, standard livery', 'fighter-force', ['rapier-standard-01-hoverfront34high', 'rapier-standard-04-hoverprofile', 'rapier-standard-05-afterburner']],
+      ['Rapier, the Bones livery', 'crown-air-wing', ['rapier-bones-01-hoverfront34high', 'rapier-bones-04-hoverprofile', 'rapier-bones-05-afterburner']],
+      ['Talon', 'nephilim-fighters', ['talon-01-frontquarter', 'talon-02-rearquarter', 'talon-03-highplan']],
+    ];
     view.innerHTML = `<section class="wiki-top band"><div class="wrap"><h1>The armory</h1>
-      <p class="lede">The ships, stations and abominations of the war. Open one to turn it, work its controls and take it apart.</p></div></section>
-      <section class="band"><div class="wrap"><div class="grid">${S.models.map(m => `<a class="card" href="#armory-${m.id}"><span class="thumb" style="background-image:url(${thumb(m)})"></span><span class="k">${esc(m.faction)} · ${esc(m.scale)}</span><h3>${esc(m.title)}</h3><p>${esc(m.blurb)}</p></a>`).join('')}</div>
+      <p class="lede">Open a fighter to turn it, work its controls and take it apart. Below them, the fleet in still renders.</p></div></section>
+      <section class="band"><div class="wrap"><div class="sec-head"><div><h2>Inspect</h2><p>Working models, baked from the production files.</p></div></div><div class="grid two">${S.models.map(m => `<a class="card" href="#armory-${m.id}"><span class="thumb" style="background-image:url(${thumb(m)})"></span><span class="k">${esc(m.faction)} · ${esc(m.scale)}</span><h3>${esc(m.title)}</h3><p>${esc(m.blurb)}</p></a>`).join('')}</div>
+      </div></section>
+      <section class="band" style="border-top:1px solid var(--steel)"><div class="wrap"><div class="sec-head"><div><h2>Renders</h2><p>Select a render to see it at full size.</p></div></div>
+        ${sets.map(([name, slug, imgs]) => `<div class="rset"><h3><a href="#wiki-${slug}">${esc(name)}</a></h3><div class="figs n${Math.min(imgs.length, 3)}">${imgs.map(n => `<figure class="fig"><a href="${R}${n}.jpg" data-zoom><img src="${R}${n}-900.jpg" alt="${esc(name)}" loading="lazy" decoding="async"></a></figure>`).join('')}</div></div>`).join('')}
       </div></section>`;
   },
 
@@ -517,6 +597,17 @@ function nestSections(root) {
   }
 }
 function toast(msg) { const t = document.createElement('div'); t.className = 'peek'; t.style.cssText = 'left:50%;bottom:24px;top:auto;transform:translateX(-50%);width:auto'; t.textContent = msg; document.body.append(t); setTimeout(() => t.remove(), 2400); }
+
+// Renders open at full size in place.
+document.addEventListener('click', e => {
+  const a = e.target.closest?.('a[data-zoom]'); if (!a || e.metaKey || e.ctrlKey) return;
+  e.preventDefault();
+  const d = document.createElement('dialog'); d.className = 'zoom';
+  d.innerHTML = `<img src="${esc(a.getAttribute('href'))}" alt="${esc(a.querySelector('img')?.alt || '')}"><form method="dialog"><button class="btn sm">Close</button></form>`;
+  document.body.append(d); d.showModal();
+  d.addEventListener('click', ev => { if (ev.target === d || ev.target.tagName === 'IMG') d.close(); });
+  d.addEventListener('close', () => d.remove());
+});
 
 // ---------------- Router ----------------
 function setActiveNav(section) {

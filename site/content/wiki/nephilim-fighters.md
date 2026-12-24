@@ -31,6 +31,11 @@ Flies in small packs from Butcher and Carrion decks to batter capital ships, sta
 Often used to finish off crippled Kingdom vessels or hammer gaps opened by Blight-class siege fire.
 
 ## 2. Talon — Air/Space Superiority Fighter
+
+![Talon, front quarter](assets/renders/talon-01-frontquarter.jpg)
+![Talon, rear quarter](assets/renders/talon-02-rearquarter.jpg)
+![Talon from above](assets/renders/talon-03-highplan.jpg)
+
 **Role:** Mid-size, high-agility superiority fighter for anti-fighter and anti-bomber work, prioritizing speed and maneuverability.
 
 #### Nature

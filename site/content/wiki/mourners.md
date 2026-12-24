@@ -4,7 +4,6 @@ category: "The Nephilim"
 summary: "The Nephilim do not have pure mechanical starships, instead creating a bionic blend of monster and machine, resulting in semi-organic starships. All Nephilim starships are called Mourners."
 order: 22
 visibility: "public"
-model: "abaddon"
 aliases: ["Mourner","Mourners","Abaddon","Abaddons","Abaddon-class","hollow ships","Blight"]
 source: "The Final Crusade worldbuilding document"
 ---

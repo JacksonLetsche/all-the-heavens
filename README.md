@@ -15,6 +15,8 @@ Any static host works (Netlify, GitHub Pages, Cloudflare Pages, S3): upload `sit
   hotspots (position, label, text, wiki link). Thumbnails in `models/thumbs/`.
 - `site/js/`  app.js (routes and views), viewer.js (three.js viewer), md.js, data.js.
 - `site/css/site.css`  brand tokens at the top, then all styles.
+- `site/assets/renders/`  still renders, each as `name.jpg` (2000px) and `name-900.jpg`. Put one in an article with
+  `![caption](assets/renders/name.jpg)`; consecutive image lines form a gallery. `image:` in front matter sets the infobox picture.
 
 ## After editing articles
     node tools/build-index.mjs site/content   # rebuild search, outline and backlinks
@@ -39,6 +41,8 @@ the glow effects (engine, RCS, VTOL, guns, lights). Materials are simplified
 stand-ins for the procedural Blender ones; edit their colours in the configs.
 
 ## Starter models (placeholders)
+The armory now holds only the production ships (Rapier, Talon). The placeholder generators are kept in `tools/models/`
+but their output was removed from the site on 24 Dec 2026; running the command below would add them back.
     node tools/build-models.mjs site/models   # keeps the production entries in manifest.json
     node tools/thumbs.mjs                     # needs the preview server and puppeteer
 

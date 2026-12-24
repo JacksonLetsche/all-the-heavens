@@ -94,6 +94,13 @@ The information tendrils of the Communication and Surveillance corps. Comm Surv 
 ## III. Hybrid Fighters (Space + Atmosphere)
 
 ### 4. Rapier
+
+![Rapier in standard livery, hovering](assets/renders/rapier-standard-01-hoverfront34high.jpg)
+![Rapier in profile](assets/renders/rapier-standard-04-hoverprofile.jpg)
+![Rapier head-on](assets/renders/rapier-standard-03-hoverheadon.jpg)
+![Rapier from the rear quarter](assets/renders/rapier-standard-02-hoverrear34high.jpg)
+![Rapier on afterburner](assets/renders/rapier-standard-05-afterburner.jpg)
+
 **Role:** Hybrid Superiority Fighter
 
 **Primary Mission:** Space combat, atmospheric interception, limited strike

@@ -15,7 +15,7 @@ for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.md')).sort()) {
   if (only === 'public' && meta.visibility === 'private') continue;
   const links = [...new Set([...body.matchAll(/\[\[([^\]|]+)/g)].map(m => m[1].trim()))];
   const headings = [...body.matchAll(/^(##|###) (.+)$/gm)].map(m => [m[1].length, m[2].replace(/[*_]/g, '')]);
-  const text = body.replace(/\[\[[^\]|]+\|([^\]]+)\]\]/g, '$1').replace(/\[\[([^\]]+)\]\]/g, '$1')
+  const text = body.replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/\[\[[^\]|]+\|([^\]]+)\]\]/g, '$1').replace(/\[\[([^\]]+)\]\]/g, '$1')
     .replace(/^#+ /gm, '').replace(/[*_|>`#]/g, '').replace(/^\s*-\s+/gm, '').replace(/\s+/g, ' ').trim();
   arts.push({ slug, ...meta, source: undefined, links, headings, words: text.split(' ').length });
   search.push({ slug, text });

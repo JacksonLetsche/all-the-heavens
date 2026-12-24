@@ -4,12 +4,15 @@ category: "Kingdom Navy"
 summary: "The Michael-class represents the absolute apex of human naval engineering. These vessels were not originally designed for battles, but for the resolution of wars. Now with the emergence of the Nephilim threat, they transformed into the Kingdom’s flagships."
 order: 27
 visibility: "public"
-model: "michael-class"
 aliases: ["Michael-class","Michael‑class","Michaels","Big Iron","White Raven","Devil May Cry","Headstone Engine","Wayward Scalpel","The Indomitable","Nevermore"]
 infobox: {"Motto":"Greatness is reserved for the few","Role":"Strategic Annihilation / Supreme Command","Length":"70-150 miles","Relativity Weapons":"Yes (primary platforms), most hulls have 2, select hulls have 3","Sig Weapons":"A few hulls carry a lens beam, including Big Iron and The Indomitable (see Cascade Lenses)","Rarity":"Limited to about 5,000 hulls. A Michael is a showstopper, but it takes immense resources to build and outfit, and the same materiel can build several smaller hulls that cover far more ground. Automation keeps its crew far smaller than its size suggests, and a skeleton Michael sails with a tiny one (see Crewing and the Skeleton Fleet). Its SI also takes longer to train than the hull takes to build, though not drastically longer given the Kingdom’s compute. The 8 most famous are listed here, but Nevermore was shot down soon after deployment."}
+image: "assets/renders/michael-01-hero.jpg"
+imageAlt: "Michael-class dreadnought"
 source: "The Final Crusade worldbuilding document"
 ---
 ## Overview
+
+![Michael-class dreadnought from astern, drives lit](assets/renders/michael-02-chase.jpg)
 
 **Names:** *Big Iron, Devil May Cry, The Indomitable Human Spirit (Called The Indomitable), Wayward Scalpel, [[patient-zero|Patient Zero]], Headstone Engine, White Raven, Nevermore*
 
