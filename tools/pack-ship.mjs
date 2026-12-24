@@ -5,7 +5,7 @@ import fs from 'node:fs'; import path from 'node:path'; import os from 'node:os'
 const [inp, rig, id, si = '0.5'] = process.argv.slice(2);
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'pack-'));
 const out = path.join(tmp, id + '.gltf');
-execFileSync('node_modules/.bin/gltfpack', ['-i', inp, '-o', out, '-kn', '-km', '-ke', '-cc', '-si', si], { stdio: 'inherit' });
+execFileSync('node_modules/.bin/gltfpack', ['-i', inp, '-o', out, '-kn', '-km', '-ke', '-cc', '-vp', '16', '-si', si], { stdio: 'inherit' });
 const g = JSON.parse(fs.readFileSync(out, 'utf8'));
 for (const b of g.buffers) {
   if (b.uri && !b.uri.startsWith('data:')) {

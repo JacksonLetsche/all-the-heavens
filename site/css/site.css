@@ -3,35 +3,35 @@
 :root {
   color-scheme: dark;
   /* Kingdom: dark grey and gold */
-  --void: #1e1f22;      /* ground */
-  --hull: #27282c;      /* raised panels */
-  --hull-2: #303136;
-  --steel: #3d3e44;     /* rules and borders */
+  --void: #0b0b0d;      /* ground */
+  --hull: #141417;      /* raised panels */
+  --hull-2: #1b1b1f;
+  --steel: #2c2c31;     /* rules and borders */
   --ash: #aaa59b;       /* secondary text */
-  --bone: #ede6d3;      /* text: parchment */
-  --thorn: #c5a14e;     /* the accent: Kingdom gold */
-  --thorn-ink: #dcbd6e; /* gold that reads as text */
+  --bone: #f3efe6;      /* text: parchment */
+  --thorn: #a8873f;     /* the accent: Kingdom gold */
+  --thorn-ink: #c9aa5e; /* gold that reads as text */
   --on-accent: #1b1a17; /* text on the accent */
-  --vellum: #e8e0cc;    /* light reading bands */
+  --vellum: #f3efe6;    /* light reading bands */
   --vellum-ink: #24231f;
-  --bones-red: #a3242c; /* the Bones' livery only */
-  --gold: #c5a14e;
+  --bones-red: #b3262b; /* the Bones' livery only */
+  --gold: #a8873f;
   --para: #9fdcf0;      /* Paraspace light: 3D and focus only */
-  --stage: #121316;     /* behind 3D */
+  --stage: #070708;     /* behind 3D */
   --f-display: "Cinzel", "Trajan Pro", Georgia, serif;
-  --f-head: "Cormorant Garamond", Garamond, Georgia, serif;
+  --f-head: "EB Garamond", Garamond, Georgia, serif;
   --f-text: "EB Garamond", Garamond, Georgia, serif;
-  --f-ui: "Alegreya Sans", "Gill Sans", system-ui, sans-serif;
-  --f-mono: "Courier Prime", "Courier New", monospace;
+  --f-ui: "Lato", "Gill Sans", system-ui, sans-serif;
+  --f-mono: "Lato", "Gill Sans", system-ui, sans-serif;
   --r: 3px;
   --wrap: 1240px;
   --gut: max(16px, 4vw);
 }
 /* Nephilim: dark purple, a hint of red, white */
 [data-faction=nephilim] {
-  --void: #22162a; --hull: #2c1d36; --hull-2: #362442; --steel: #4a3356;
-  --ash: #b9aabd; --bone: #f6f2f7; --thorn: #b8354a; --thorn-ink: #e06a7d; --on-accent: #fff;
-  --stage: #150d1a;
+  --void: #0e0810; --hull: #1a0c17; --hull-2: #24101f; --steel: #3a1030;
+  --ash: #b58aa8; --bone: #f3efe6; --thorn: #6e1014; --thorn-ink: #c2544a; --on-accent: #f3efe6;
+  --stage: #080509;
   background: var(--void); color: var(--bone);
 }
 :root[data-theme=light], :root[data-theme=dark] { color-scheme: dark; }
@@ -40,7 +40,7 @@ html { scroll-padding-top: 80px; -webkit-text-size-adjust: 100%; }
 html, body { margin: 0; background: var(--void); color: var(--bone); }
 body { font: 18.5px/1.58 var(--f-text); overflow-x: clip; min-height: 100vh; display: flex; flex-direction: column; }
 a { color: inherit; text-decoration-color: color-mix(in srgb, var(--thorn) 80%, transparent); text-underline-offset: .18em; text-decoration-thickness: 1px; }
-a:hover { color: #fff; text-decoration-color: var(--thorn-ink); }
+a:hover { color: #f3efe6; text-decoration-color: var(--thorn-ink); }
 :focus-visible { outline: 2px solid var(--para); outline-offset: 2px; }
 img, svg, canvas { max-width: 100%; }
 h1, h2, h3, h4 { font-family: var(--f-head); font-weight: 600; line-height: 1.05; margin: 0 0 .5em; color: var(--bone); }
@@ -60,7 +60,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 
 /* Buttons */
 .btn { display: inline-flex; align-items: center; gap: .5em; min-height: 44px; padding: 0 18px; border-radius: var(--r); border: 1px solid var(--steel); background: var(--hull); font: 500 17px var(--f-ui); text-decoration: none; cursor: pointer; transition: background .15s, border-color .15s; }
-.btn:hover { background: var(--hull-2); border-color: #4a4b52; color: #fff; }
+.btn:hover { background: var(--hull-2); border-color: #4a4b52; color: #f3efe6; }
 .btn.red { background: var(--thorn); border-color: var(--thorn); color: var(--on-accent); font-weight: 700; }
 .btn.red:hover { background: var(--thorn-ink); color: var(--on-accent); }
 .btn.ghost { background: transparent; }
@@ -274,7 +274,7 @@ dialog.search::backdrop { background: rgba(10,10,12,.6); }
 .ev .d { font: 14px var(--f-mono); color: var(--ash); padding-top: 4px; }
 .ev b { display: block; font: 600 26px var(--f-head); margin-bottom: 4px; }
 .ev p { margin: 0; font-size: 15.5px; color: color-mix(in srgb, var(--bone) 82%, var(--void)); }
-.ev:hover b { color: #fff; text-decoration: underline; text-decoration-color: var(--thorn); }
+.ev:hover b { color: #f3efe6; text-decoration: underline; text-decoration-color: var(--thorn); }
 @media (max-width: 640px) { .ev { grid-template-columns: 1fr; gap: 4px; } }
 
 /* Brand guide */
@@ -290,7 +290,7 @@ dialog.search::backdrop { background: rgba(10,10,12,.6); }
 .lockup { min-height: 200px; display: grid; place-items: center; border: 1px solid var(--steel); border-radius: var(--r); padding: 24px; }
 .lockup.light { background: var(--bone); color: #111; }
 .lockup.red { background: var(--thorn); color: var(--on-accent); }
-.lockup.neph { background: #22162a; }
+.lockup.neph { background: #0e0810; }
 .rules { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 16px; }
 .rules div { border: 1px solid var(--steel); border-radius: var(--r); padding: 16px; font: 15.5px/1.45 var(--f-ui); }
 .rules div b { display: block; font: 600 20px var(--f-head); margin-bottom: 6px; }
@@ -324,26 +324,26 @@ footer a { color: var(--ash); }
 
 /* ===== Third pass: layered colour, gilt, legible hierarchy ===== */
 :root {
-  --void: #17181c;
-  --hull: #212228; --hull-2: #2a2b33; --steel: #383943;
-  --slate: #2b3343;           /* cool steel-blue: the night between stars */
-  --slate-2: #3a4660;
+  --void: #0b0b0d;
+  --hull: #141417; --hull-2: #1b1b1f; --steel: #2c2c31;
+  --slate: #1d1d22;           /* cool steel-blue: the night between stars */
+  --slate-2: #2a2a30;
   --ember: #7a3b22;           /* forge light, used only in glows */
-  --gilt: linear-gradient(100deg, #8e6a2b 0%, #d9b866 28%, #f4e2a4 46%, #c9a24f 64%, #8e6a2b 100%);
-  --gilt-v: linear-gradient(180deg, #f1d98e, #c9a24f 55%, #8e6a2b);
-  --gilt-line: linear-gradient(90deg, transparent, #c9a24f 18%, #f1d98e 50%, #c9a24f 82%, transparent);
-  --glow-a: rgba(201, 162, 79, .16);
-  --glow-b: rgba(76, 102, 150, .20);
+  --gilt: linear-gradient(100deg, #8f7233 0%, #c9aa5e 28%, #d2b872 46%, #a8873f 64%, #8f7233 100%);
+  --gilt-v: linear-gradient(180deg, #c9aa5e, #a8873f 55%, #8f7233);
+  --gilt-line: linear-gradient(90deg, transparent, #a8873f 18%, #c9aa5e 50%, #a8873f 82%, transparent);
+  --glow-a: rgba(168, 135, 63, .16);
+  --glow-b: rgba(243, 239, 230, .20);
   --glow-c: rgba(122, 59, 34, .14);
   --panel: linear-gradient(160deg, color-mix(in srgb, var(--hull-2) 92%, var(--slate)) 0%, var(--hull) 55%, color-mix(in srgb, var(--hull) 85%, var(--void)) 100%);
 }
 [data-faction=nephilim] {
-  --void: #1a1020; --hull: #261830; --hull-2: #321f3e; --steel: #4a3058;
-  --slate: #3a1d3f; --slate-2: #5a2a52; --ember: #8f1f35;
-  --gilt: linear-gradient(100deg, #7d1f31 0%, #c23a52 30%, #fbe9ee 48%, #c23a52 66%, #6b1a2b 100%);
-  --gilt-v: linear-gradient(180deg, #fbe9ee, #c23a52 55%, #6b1a2b);
-  --gilt-line: linear-gradient(90deg, transparent, #b8354a 18%, #fbe9ee 50%, #b8354a 82%, transparent);
-  --glow-a: rgba(184, 53, 74, .20); --glow-b: rgba(120, 70, 170, .24); --glow-c: rgba(255, 255, 255, .05);
+  --void: #0e0810; --hull: #1a0c17; --hull-2: #24101f; --steel: #3a1030;
+  --slate: #3a1030; --slate-2: #3a1030; --ember: #6e1014;
+  --gilt: linear-gradient(100deg, #560c10 0%, #8a1a1f 30%, #f3efe6 48%, #8a1a1f 66%, #560c10 100%);
+  --gilt-v: linear-gradient(180deg, #f3efe6, #8a1a1f 55%, #560c10);
+  --gilt-line: linear-gradient(90deg, transparent, #6e1014 18%, #f3efe6 50%, #6e1014 82%, transparent);
+  --glow-a: rgba(110, 16, 20, .20); --glow-b: rgba(58, 16, 48, .24); --glow-c: rgba(255, 255, 255, .05);
 }
 html, body { background-color: var(--void); }
 /* The night sky sits on its own fixed layer; a fixed background-attachment repaints on every scroll. */
@@ -355,19 +355,19 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-even
     radial-gradient(1.2px 1.2px at 20% 30%, rgba(255,255,255,.55), transparent 60%),
     radial-gradient(1px 1px at 70% 18%, rgba(255,255,255,.45), transparent 60%),
     radial-gradient(1px 1px at 42% 76%, rgba(255,255,255,.35), transparent 60%),
-    radial-gradient(1.4px 1.4px at 88% 64%, rgba(241,217,142,.5), transparent 60%),
+    radial-gradient(1.4px 1.4px at 88% 64%, rgba(201,170,94,.5), transparent 60%),
     radial-gradient(1px 1px at 9% 82%, rgba(255,255,255,.35), transparent 60%);
   background-size: auto, auto, auto, 520px 520px, 610px 610px, 430px 430px, 760px 760px, 380px 380px;
 }
 /* Header and wordmark */
 .top { background: linear-gradient(180deg, color-mix(in srgb, var(--void) 94%, transparent), color-mix(in srgb, var(--slate) 30%, color-mix(in srgb, var(--void) 86%, transparent))); border-bottom: 0; }
 .top::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--gilt-line); opacity: .7; }
-.brand .mk { width: 40px; height: 40px; filter: drop-shadow(0 0 10px rgba(201,162,79,.25)); }
+.brand .mk { width: 40px; height: 40px; filter: drop-shadow(0 0 10px rgba(168,135,63,.25)); }
 .wm b { display: flex; align-items: center; gap: .32em; font: 600 19px/1 var(--f-display); letter-spacing: .12em; background: var(--gilt-v); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.wm .the { display: inline-flex; align-items: center; gap: 1px; color: #d9b866; }
+.wm .the { display: inline-flex; align-items: center; gap: 1px; color: #c9aa5e; }
 .wm .the svg { width: 9px; height: 16px; }
-.wm .the em { font: italic 500 15px/1 var(--f-head); letter-spacing: .02em; text-transform: none; color: #ecd696; -webkit-text-fill-color: #ecd696; padding: 0 1px; }
-[data-faction=nephilim] .wm .the, [data-faction=nephilim] .wm .the em { color: #f2c6cf; -webkit-text-fill-color: #f2c6cf; }
+.wm .the em { font: italic 500 15px/1 var(--f-head); letter-spacing: .02em; text-transform: none; color: #c9aa5e; -webkit-text-fill-color: #c9aa5e; padding: 0 1px; }
+[data-faction=nephilim] .wm .the, [data-faction=nephilim] .wm .the em { color: #b58aa8; -webkit-text-fill-color: #b58aa8; }
 .wm small { letter-spacing: .14em; text-transform: uppercase; font-size: 10.5px; margin-top: 5px; color: color-mix(in srgb, var(--bone) 62%, var(--slate-2)); }
 .nav a[aria-current=page] { box-shadow: none; background: linear-gradient(var(--bone), var(--bone)) bottom / 100% 0 no-repeat, var(--gilt) bottom / 100% 2px no-repeat; }
 .searchbtn { background: color-mix(in srgb, var(--slate) 40%, var(--hull)); }
@@ -378,8 +378,8 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-even
 .panel, .infobox { position: relative; }
 .card:hover { border-color: color-mix(in srgb, var(--thorn) 55%, var(--steel)); box-shadow: 0 10px 30px -14px var(--glow-a); }
 .card .k, .peek .k { background: var(--gilt); -webkit-background-clip: text; background-clip: text; color: transparent; font-weight: 600; letter-spacing: .04em; }
-.btn.red { background: var(--gilt); border-color: #b48d3e; color: #1b1407; text-shadow: 0 1px 0 rgba(255,255,255,.25); }
-[data-faction=nephilim] .btn.red { color: #fff; text-shadow: none; }
+.btn.red { background: var(--gilt); border-color: #8f7233; color: #1b1407; text-shadow: 0 1px 0 rgba(255,255,255,.25); }
+[data-faction=nephilim] .btn.red { color: #f3efe6; text-shadow: none; }
 .era .track { background: linear-gradient(90deg, var(--hull), color-mix(in srgb, var(--slate) 60%, var(--hull))); }
 .era:hover .fill, .era.on .fill { background: var(--gilt); }
 .era .fill { background: linear-gradient(90deg, #4a4f5e, #5d6680); }
@@ -388,7 +388,7 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-even
 .wiki-top { background: linear-gradient(180deg, color-mix(in srgb, var(--slate) 55%, var(--hull)) 0%, transparent 100%); border-bottom: 0; position: relative; }
 .wiki-top::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--gilt-line); opacity: .45; }
 .wiki-top h1 { background: linear-gradient(180deg, #fff6dc, var(--bone) 60%, #cbb98a); -webkit-background-clip: text; background-clip: text; color: transparent; }
-[data-faction=nephilim] .wiki-top h1 { background: linear-gradient(180deg, #fff, #f3dbe2 60%, #d58a9a); -webkit-background-clip: text; background-clip: text; }
+[data-faction=nephilim] .wiki-top h1 { background: linear-gradient(180deg, #f3efe6, #f3efe6 60%, #b58aa8); -webkit-background-clip: text; background-clip: text; }
 footer { border-top: 0; position: relative; background: linear-gradient(0deg, color-mix(in srgb, var(--slate) 35%, transparent), transparent); }
 footer::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 1px; background: var(--gilt-line); opacity: .5; }
 
@@ -407,21 +407,21 @@ footer::before { content: ""; position: absolute; left: 0; right: 0; top: 0; hei
 .prose h4 { margin: 1.3em 0 .35em; font: 700 12.5px/1.3 var(--f-ui); letter-spacing: .14em; text-transform: uppercase; color: color-mix(in srgb, var(--thorn-ink) 70%, var(--ash)); }
 .prose h4 + p, .prose h4 + ul { margin-top: 0; }
 .prose .num { flex: none; display: inline-grid; place-items: center; min-width: 34px; height: 34px; padding: 0 8px; border-radius: 3px; background: var(--gilt-v); color: #1b1407; font: 700 15px/1 var(--f-display); letter-spacing: .04em; box-shadow: 0 2px 10px -4px rgba(0,0,0,.6); }
-[data-faction=nephilim] .prose .num { color: #fff; }
+[data-faction=nephilim] .prose .num { color: #f3efe6; }
 .prose h3 .num { min-width: 28px; height: 28px; font-size: 13px; }
 .prose ul, .prose ol { margin: .4em 0 1em; }
 .prose li { margin: .2em 0; }
 .prose li > p { margin: 0; }
 .prose em { color: color-mix(in srgb, var(--bone) 96%, var(--thorn)); }
 .prose strong { color: #fff8e6; font-weight: 600; }
-[data-faction=nephilim] .prose strong { color: #fff; }
+[data-faction=nephilim] .prose strong { color: #f3efe6; }
 .prose h3 + p > em:only-child { display: block; margin-top: -4px; font: italic 500 17px var(--f-head); color: var(--ash); }
 .prose blockquote { border-left: 0; padding: 12px 18px; background: linear-gradient(90deg, color-mix(in srgb, var(--thorn) 12%, transparent), transparent); border-radius: 0 4px 4px 0; box-shadow: inset 3px 0 0 var(--thorn); font: italic 500 21px/1.35 var(--f-head); }
 /* Tables */
 .prose .tw { border: 1px solid var(--steel); border-radius: 6px; background: var(--panel); margin: 1.2em 0; box-shadow: 0 12px 30px -20px rgba(0,0,0,.8); }
 .prose table { margin: 0; font: 15px/1.45 var(--f-ui); }
-.prose thead th { position: sticky; top: 0; background: linear-gradient(180deg, color-mix(in srgb, var(--thorn) 24%, var(--hull-2)), color-mix(in srgb, var(--thorn) 12%, var(--hull))); color: #f3e3b4; font: 700 12.5px/1.3 var(--f-ui); letter-spacing: .1em; text-transform: uppercase; border-bottom: 1px solid color-mix(in srgb, var(--thorn) 60%, var(--steel)); padding: 10px 12px; white-space: nowrap; }
-[data-faction=nephilim] .prose thead th { color: #fbe9ee; }
+.prose thead th { position: sticky; top: 0; background: linear-gradient(180deg, color-mix(in srgb, var(--thorn) 24%, var(--hull-2)), color-mix(in srgb, var(--thorn) 12%, var(--hull))); color: #d2b872; font: 700 12.5px/1.3 var(--f-ui); letter-spacing: .1em; text-transform: uppercase; border-bottom: 1px solid color-mix(in srgb, var(--thorn) 60%, var(--steel)); padding: 10px 12px; white-space: nowrap; }
+[data-faction=nephilim] .prose thead th { color: #f3efe6; }
 .prose th strong, .prose thead th strong { color: inherit; font-weight: inherit; }
 .prose td { padding: 9px 12px; border-bottom: 1px solid color-mix(in srgb, var(--steel) 70%, transparent); color: color-mix(in srgb, var(--bone) 90%, var(--void)); }
 .prose tbody tr:nth-child(even) td { background: color-mix(in srgb, var(--slate) 22%, transparent); }
@@ -434,7 +434,7 @@ footer::before { content: ""; position: absolute; left: 0; right: 0; top: 0; hei
 .toc a { border-left: 2px solid var(--steel); padding: 6px 0 6px 12px; line-height: 1.3; }
 .toc a.l3 { padding-left: 24px; font-size: 14px; border-left-color: color-mix(in srgb, var(--steel) 60%, transparent); }
 .toc a i { font: normal 600 11px var(--f-display); color: var(--thorn-ink); margin-right: 7px; }
-.toc a:hover, .toc a.on { border-left-color: transparent; border-image: var(--gilt-v) 1; color: #fff; background: linear-gradient(90deg, color-mix(in srgb, var(--thorn) 10%, transparent), transparent); }
+.toc a:hover, .toc a.on { border-left-color: transparent; border-image: var(--gilt-v) 1; color: #f3efe6; background: linear-gradient(90deg, color-mix(in srgb, var(--thorn) 10%, transparent), transparent); }
 [data-faction=nephilim] { --panel: linear-gradient(160deg, color-mix(in srgb, var(--hull-2) 92%, var(--slate)) 0%, var(--hull) 55%, color-mix(in srgb, var(--hull) 85%, var(--void)) 100%); }
 /* Hero: the ship floats in a tinted, vignetted sky instead of a flat box */
 .hero .copy { background: none; }
@@ -442,11 +442,11 @@ footer::before { content: ""; position: absolute; left: 0; right: 0; top: 0; hei
   background:
     linear-gradient(90deg, var(--void) 0%, color-mix(in srgb, var(--void) 78%, transparent) 30%, transparent 58%),
     radial-gradient(70% 80% at 72% 50%, transparent 35%, color-mix(in srgb, var(--void) 88%, transparent) 100%),
-    radial-gradient(50% 60% at 80% 20%, rgba(76, 102, 150, .35), transparent 70%),
-    radial-gradient(40% 50% at 55% 95%, rgba(201, 162, 79, .22), transparent 70%);
+    radial-gradient(50% 60% at 80% 20%, rgba(243, 239, 230, .35), transparent 70%),
+    radial-gradient(40% 50% at 55% 95%, rgba(168, 135, 63, .22), transparent 70%);
 }
 .hero .stage::before { content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 1; mix-blend-mode: soft-light;
-  background: linear-gradient(135deg, rgba(43, 51, 67, .9), rgba(201, 162, 79, .35)); }
+  background: linear-gradient(135deg, rgba(29, 29, 34, .9), rgba(168, 135, 63, .35)); }
 .hero { border-bottom: 0; }
 .hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--gilt-line); opacity: .6; z-index: 3; }
 .hero .caption { z-index: 3; }
@@ -455,10 +455,10 @@ footer::before { content: ""; position: absolute; left: 0; right: 0; top: 0; hei
 .vellum::before, .vellum::after { content: ""; position: absolute; left: 0; right: 0; height: 2px; background: var(--gilt); }
 .vellum::before { top: 0; } .vellum::after { bottom: 0; }
 .vellum .era .track { background: linear-gradient(90deg, #d9cfb5, #cfc3a5); }
-.vellum .era .fill { background: linear-gradient(90deg, #2b3343, #4a5a7a); }
-.vellum .era:hover .fill, .vellum .era.on .fill { background: linear-gradient(90deg, #8e6a2b, #c9a24f); }
+.vellum .era .fill { background: linear-gradient(90deg, #1d1d22, #4a5a7a); }
+.vellum .era:hover .fill, .vellum .era.on .fill { background: linear-gradient(90deg, #8f7233, #a8873f); }
 .vellum .card, .vellum .panel { background: linear-gradient(160deg, #efe7d2, #e2d6b9); }
-.vellum .card .k { background: linear-gradient(90deg, #6d4f17, #9a7428); -webkit-background-clip: text; background-clip: text; }
+.vellum .card .k { background: linear-gradient(90deg, #6d4f17, #8f7233); -webkit-background-clip: text; background-clip: text; }
 /* Armory: parts live in a dropdown */
 .partsdd { margin: 16px 0 4px; border: 1px solid var(--steel); border-radius: 6px; background: color-mix(in srgb, var(--void) 55%, transparent); }
 .partsdd summary { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 11px 14px; cursor: pointer; list-style: none; font: 600 14px var(--f-ui); }
@@ -475,30 +475,30 @@ footer::before { content: ""; position: absolute; left: 0; right: 0; top: 0; hei
 /* 3D stage: deep space with a cool steel-blue nebula and a warm gold edge, screened over the render */
 .viewer::after { content: ""; position: absolute; inset: 0; pointer-events: none; mix-blend-mode: screen;
   background:
-    radial-gradient(70% 60% at 30% 25%, rgba(58, 74, 108, .55), transparent 70%),
+    radial-gradient(70% 60% at 30% 25%, rgba(40, 40, 46, .55), transparent 70%),
     radial-gradient(60% 55% at 85% 90%, rgba(150, 112, 48, .32), transparent 70%),
-    radial-gradient(45% 40% at 95% 10%, rgba(90, 70, 120, .25), transparent 70%); }
+    radial-gradient(45% 40% at 95% 10%, rgba(58, 16, 48, .25), transparent 70%); }
 [data-faction=nephilim] .viewer::after { background:
-    radial-gradient(70% 60% at 30% 25%, rgba(96, 40, 110, .6), transparent 70%),
-    radial-gradient(60% 55% at 85% 90%, rgba(170, 40, 66, .35), transparent 70%),
+    radial-gradient(70% 60% at 30% 25%, rgba(58, 16, 48, .6), transparent 70%),
+    radial-gradient(60% 55% at 85% 90%, rgba(110, 16, 20, .35), transparent 70%),
     radial-gradient(45% 40% at 95% 10%, rgba(255, 255, 255, .06), transparent 70%); }
 .hero .stage::before { display: none; }
 .lockup.wide { grid-column: span 2; overflow: hidden; }
 @media (max-width: 760px) { .lockup.wide { grid-column: auto; } .lockup.wide .brand { transform: none !important; } }
 @media (min-width: 761px) { .lockups { grid-template-columns: 2fr 1fr 1fr; } .lockup.wide { grid-column: auto; } }
 /* Embedded tools (war map, combat frame) */
-.embed { display: block; width: 100%; height: min(780px, 86vh); border: 1px solid var(--steel); border-radius: var(--r); background: #17181c; box-shadow: 0 0 0 1px rgba(197,161,78,.08), 0 18px 60px rgba(0,0,0,.45); }
+.embed { display: block; width: 100%; height: min(780px, 86vh); border: 1px solid var(--steel); border-radius: var(--r); background: #0b0b0d; box-shadow: 0 0 0 1px rgba(168,135,63,.08), 0 18px 60px rgba(0,0,0,.45); }
 .embed.map { height: min(820px, 88vh); }
 .embed-band { padding-block: 8px 28px; }
 .embed-band .caption { margin: 10px 0 0; font-size: 13px; color: var(--muted); }
 @media (max-width: 760px) { .embed, .embed.map { height: 80vh; } }
 /* Wordmark, fourth pass: the wings are the V of HEAVENS */
 .wm b { gap: .42em; align-items: baseline; }
-.wm .the { display: inline; font: italic 500 15px/1 var(--f-head); letter-spacing: .02em; text-transform: none; color: #ecd696; -webkit-text-fill-color: #ecd696; background: none; }
+.wm .the { display: inline; font: italic 500 15px/1 var(--f-head); letter-spacing: .02em; text-transform: none; color: #c9aa5e; -webkit-text-fill-color: #c9aa5e; background: none; }
 .wm .hv { display: inline-flex; align-items: flex-end; }
-.wm .hv .v { width: 1.08em; height: 1.06em; margin: 0 .1em -.02em .04em; flex: none; filter: drop-shadow(0 0 4px rgba(201,162,79,.25)); }
+.wm .hv .v { width: 1.08em; height: 1.06em; margin: 0 .1em -.02em .04em; flex: none; filter: drop-shadow(0 0 4px rgba(168,135,63,.25)); }
 .wm .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-[data-faction=nephilim] .wm .the { color: #f2c6cf; -webkit-text-fill-color: #f2c6cf; }
+[data-faction=nephilim] .wm .the { color: #b58aa8; -webkit-text-fill-color: #b58aa8; }
 /* Readability pass: every contents entry is a banner; prose beneath h3 is indented */
 .prose h2 { margin: 2.2em 0 .9em; }
 .prose > h2:first-of-type, .prose > .draftbar + h2 { margin-top: .2em; }
@@ -519,13 +519,13 @@ footer::before { content: ""; position: absolute; left: 0; right: 0; top: 0; hei
 .prose p.kv > strong:first-child { color: color-mix(in srgb, var(--gold) 80%, var(--bone)); font-family: var(--f-ui); font-weight: 700; font-size: .86em; letter-spacing: .06em; text-transform: uppercase; margin-right: .35em; }
 .prose p.kv + p:not(.kv) { margin-top: 1em; }
 .prose h3 + p > em:only-child { margin-top: 0; }
-[data-faction=nephilim] .prose h3 { background: linear-gradient(90deg, color-mix(in srgb, #5a2a52 55%, transparent), color-mix(in srgb, #b8354a 10%, transparent) 60%, transparent 100%); }
+[data-faction=nephilim] .prose h3 { background: linear-gradient(90deg, color-mix(in srgb, #3a1030 55%, transparent), color-mix(in srgb, #6e1014 10%, transparent) 60%, transparent 100%); }
 @media (max-width: 700px) { .prose .sub { margin-left: 4px; padding-left: 12px; } }
 
 /* Hierarchy pass: a parent label never sits smaller or weaker than what it heads */
 .prose h4 { margin: 1.6em 0 .55em; padding-bottom: 5px; font: 600 20px/1.2 var(--f-head); letter-spacing: .01em; text-transform: none; color: color-mix(in srgb, var(--gold) 85%, var(--bone)); border-bottom: 1px solid; border-image: linear-gradient(90deg, color-mix(in srgb, var(--gold) 55%, transparent), transparent 70%) 1; }
 .prose .sub h4:first-child { margin-top: .3em; }
-[data-faction=nephilim] .prose h4 { color: #f1dbe2; border-image: linear-gradient(90deg, color-mix(in srgb, #b8354a 70%, transparent), transparent 70%) 1; }
+[data-faction=nephilim] .prose h4 { color: #f3efe6; border-image: linear-gradient(90deg, color-mix(in srgb, #6e1014 70%, transparent), transparent 70%) 1; }
 .prose li:has(> ul, > ol) { margin-top: .55em; }
 .prose li:has(> ul, > ol) > :is(strong, em)::after { content: none; }
 .prose li:has(> ul, > ol)::marker { color: var(--gold); }
@@ -580,7 +580,7 @@ footer::before { content: ""; position: absolute; left: 0; right: 0; top: 0; hei
 .hm-ch .txt p { font-size: clamp(18px, 1.5vw, 21px); color: #dcd6c6; }
 .hm-ch .go { display: flex; flex-wrap: wrap; gap: 6px 22px; font: 500 17px var(--f-ui); margin-top: 1.4em; }
 .hm-ch .go a { color: var(--thorn-ink); }
-.hm-ch .go a:hover { color: #fff; }
+.hm-ch .go a:hover { color: #f3efe6; }
 .hm-ch .art { margin: 0; position: absolute; inset: 0; z-index: 1; pointer-events: none; }
 .hm-ch .art img { position: absolute; max-width: none; backface-visibility: hidden; }
 .hm-ch .art figcaption { position: absolute; right: var(--gut); bottom: 22px; font-size: 14px; color: var(--ash); pointer-events: auto; z-index: 3; }
@@ -589,7 +589,7 @@ footer::before { content: ""; position: absolute; left: 0; right: 0; top: 0; hei
 .hm-ch.kingdom .art img { right: -5vw; top: 50%; width: min(68vw, 1320px); transform: translate3d(0, -50%, 0); }
 .hm-ch.bleed .art img { right: -3vw; top: 50%; width: min(66vw, 1280px); transform: translate3d(0, -50%, 0); }
 .hm-ch.contact .art img { right: -26%; top: 0; height: 100%; width: auto; transform-origin: 70% 50%; }
-.hm-ch.contact .go a, .hm-ch.bones .go a { color: #e9c3c0; }
+.hm-ch.contact .go a, .hm-ch.bones .go a { color: #b58aa8; }
 /* The Bones: a letterboxed plate that tracks with the scroll, like a flypast. */
 .hm-ch.bones .stick { grid-template-columns: 1fr; align-items: end; padding-bottom: clamp(150px, 22vh, 210px); }
 .hm-ch.bones .art img { left: 0; top: 0; width: 116%; height: 100%; object-fit: cover; object-position: 50% 42%; }
@@ -600,7 +600,7 @@ footer::before { content: ""; position: absolute; left: 0; right: 0; top: 0; hei
 .hm-ch.end .txt { max-width: 34em; transition: color .5s; }
 .hm-ch.end .go { justify-content: center; }
 .hm-ch.end .dawn { position: absolute; left: -30%; right: -30%; bottom: -60%; height: 160%; z-index: 0; opacity: 0; transform-origin: 50% 100%;
-  background: radial-gradient(closest-side, #f1ead8 0%, #e6dcc3 38%, rgba(201, 162, 79, .55) 66%, transparent 100%); }
+  background: radial-gradient(closest-side, #f1ead8 0%, #e6dcc3 38%, rgba(168, 135, 63, .55) 66%, transparent 100%); }
 .hm-ch.end h2 { font-family: var(--f-display); letter-spacing: .03em; }
 .hm-ch.end h2, .hm-ch.end .txt p, .hm-ch.end .go a { color: inherit; }
 .hm-ch.end.lit .txt { color: var(--vellum-ink); }
@@ -608,22 +608,22 @@ footer::before { content: ""; position: absolute; left: 0; right: 0; top: 0; hei
 .hm-hud { position: fixed; left: max(var(--gut), 72px); bottom: 26px; z-index: 30; display: grid; grid-template-columns: auto auto; column-gap: 10px; align-items: baseline; opacity: 0; transition: opacity .3s; pointer-events: none; contain: layout style; }
 .hm-hud.on { opacity: 1; }
 .hm-hud::before { content: ""; position: absolute; inset: -34px -60px -26px -72px; z-index: -1; background: radial-gradient(closest-side, rgba(12, 12, 14, .82), transparent); }
-.hm-hud b { font: 600 clamp(40px, 5vw, 68px)/1 var(--f-display); letter-spacing: .03em; font-variant-numeric: tabular-nums lining-nums; color: #d9b866; }
+.hm-hud b { font: 600 clamp(40px, 5vw, 68px)/1 var(--f-display); letter-spacing: .03em; font-variant-numeric: tabular-nums lining-nums; color: #c9aa5e; }
 .hm-hud span { font-size: 15px; color: var(--ash); letter-spacing: .06em; }
 .hm-hud em { grid-column: 1 / -1; font-style: normal; font-size: 15px; color: var(--bone); margin-top: 4px; }
 .hm-rail { position: fixed; left: 26px; top: 112px; bottom: 44px; width: 20px; z-index: 30; opacity: 0; transition: opacity .3s; pointer-events: none; }
 .hm-rail.on { opacity: 1; pointer-events: auto; }
-.hm-rail::before { content: ""; position: absolute; left: 9px; top: 0; bottom: 0; width: 1px; background: rgba(237, 230, 211, .28); }
+.hm-rail::before { content: ""; position: absolute; left: 9px; top: 0; bottom: 0; width: 1px; background: rgba(243, 239, 230, .28); }
 .hm-rail a { position: absolute; left: 0; width: 20px; text-decoration: none; }
 .hm-rail a::before { content: ""; position: absolute; left: 5px; top: 0; width: 9px; height: 1px; background: var(--thorn-ink); }
 .hm-rail a span { position: absolute; left: 24px; top: -9px; font-size: 12px; color: var(--ash); opacity: 0; transition: opacity .15s; white-space: nowrap; }
 .hm-rail:hover a span, .hm-rail a:focus-visible span { opacity: 1; }
-.hm-rail a:hover::before { width: 20px; left: 0; background: #fff; }
-.hm-rail i { position: absolute; left: 5px; top: -4px; width: 9px; height: 9px; border-radius: 50%; background: #d9b866; will-change: transform; }
+.hm-rail a:hover::before { width: 20px; left: 0; background: #f3efe6; }
+.hm-rail i { position: absolute; left: 5px; top: -4px; width: 9px; height: 9px; border-radius: 50%; background: #c9aa5e; will-change: transform; }
 .grid.two { grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); }
 .grid.two .card .thumb { aspect-ratio: 16/8; }
 /* Blurring the header over a moving page is costly; on the home page it is simply solid. */
-body:has(.hm) .top { backdrop-filter: none; background: #15161a; }
+body:has(.hm) .top { backdrop-filter: none; background: #0b0b0d; }
 
 @media (max-width: 860px) {
   .hm-ch { height: 190vh; }
@@ -671,4 +671,38 @@ dialog.zoom form { display: flex; justify-content: center; margin-top: 10px; }
 #view:has(.hm) { animation: none; }
 /* The sky layer sits behind the body, so the body itself stays clear and the root carries the ground colour. */
 body, body[data-faction] { background: transparent; }
-html:has(body[data-faction=nephilim]) { background: #22162a; }
+html:has(body[data-faction=nephilim]) { background: #0e0810; }
+
+/* ===== Style sheet pass: one palette and type set with the reels ===== */
+/* Kingdom: black, bone white, muted gold used sparingly, Crusade red for emphasis.
+   Cinzel for key words, EB Garamond for running words, Lato for figures, dates and labels. */
+:root {
+  --ash: #a9a498; --red: #b3262b; --red-ink: #d9595d;
+  --gilt: linear-gradient(100deg, #8f7233 0%, #a8873f 34%, #c9aa5e 50%, #a8873f 66%, #8f7233 100%);
+  --gilt-v: linear-gradient(180deg, #c9aa5e, #a8873f);
+  --gilt-line: linear-gradient(90deg, transparent, #a8873f 20%, #c9aa5e 50%, #a8873f 80%, transparent);
+  --glow-a: rgba(168, 135, 63, .09); --glow-b: rgba(243, 239, 230, .035); --glow-c: rgba(179, 38, 43, .05);
+}
+code, .mono, .prose .num, time { font-variant-numeric: tabular-nums lining-nums; }
+.btn.red { background: var(--red); border-color: var(--red); color: #f3efe6; text-shadow: none; }
+.btn.red:hover { background: #c22d32; border-color: #c22d32; }
+.prose blockquote { border-left-color: var(--red); }
+/* Nephilim: near-black, bone white; dark violet and dark red only as blocks; mauve and ember for lettering.
+   Cormorant Unicase for key words, Jost for running words. */
+[data-faction=nephilim] {
+  --ash: #b58aa8; --bone: #f3efe6; --thorn: #6e1014; --thorn-ink: #c2544a; --on-accent: #f3efe6;
+  --slate: #3a1030; --slate-2: #3a1030; --gold: #c2544a;
+  --gilt: linear-gradient(100deg, #560c10 0%, #6e1014 40%, #8a1a1f 50%, #6e1014 60%, #560c10 100%);
+  --gilt-v: linear-gradient(180deg, #f3efe6, #b58aa8);
+  --gilt-line: linear-gradient(90deg, transparent, #6e1014 20%, #c2544a 50%, #6e1014 80%, transparent);
+  --glow-a: rgba(110, 16, 20, .22); --glow-b: rgba(58, 16, 48, .5); --glow-c: rgba(243, 239, 230, .02);
+  --f-display: "Cormorant Unicase", "Cinzel", Georgia, serif;
+  --f-head: "Cormorant Unicase", Georgia, serif;
+  --f-text: "Jost", "Gill Sans", system-ui, sans-serif;
+  --f-ui: "Jost", "Gill Sans", system-ui, sans-serif;
+  --f-mono: "Jost", "Gill Sans", system-ui, sans-serif;
+}
+[data-faction=nephilim] .card .k, [data-faction=nephilim] .peek .k, [data-faction=nephilim] .ctl-h { background: none; -webkit-background-clip: border-box; background-clip: border-box; color: var(--thorn-ink); -webkit-text-fill-color: currentColor; }
+[data-faction=nephilim] .btn.red { background: #6e1014; border-color: #8a1a1f; color: #f3efe6; }
+[data-faction=nephilim] .prose a, [data-faction=nephilim] a.wl { color: var(--thorn-ink); }
+[data-faction=nephilim] .prose { font-size: .96em; line-height: 1.62; }

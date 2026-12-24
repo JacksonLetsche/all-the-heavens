@@ -112,7 +112,7 @@ const views = {
       let s = 7; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647;
       sk.forEach((el, i) => {
         const c = document.createElement('canvas'), d = Math.min(2, devicePixelRatio || 1), tw = 900, th = 900; c.width = tw * d; c.height = th * d; const g = c.getContext('2d');
-        for (let k = 0; k < (i ? 70 : 150); k++) { const w = rnd(); g.globalAlpha = (i ? .55 : .3) + rnd() * .4; g.fillStyle = w > .9 ? '#f1d98e' : '#e9e4d6'; g.beginPath(); g.arc(rnd() * c.width, rnd() * c.height, (i ? .7 + rnd() * .9 : .4 + rnd() * .6) * d, 0, 6.283); g.fill(); }
+        for (let k = 0; k < (i ? 70 : 150); k++) { const w = rnd(); g.globalAlpha = (i ? .55 : .3) + rnd() * .4; g.fillStyle = w > .9 ? '#c9aa5e' : '#e9e4d6'; g.beginPath(); g.arc(rnd() * c.width, rnd() * c.height, (i ? .7 + rnd() * .9 : .4 + rnd() * .6) * d, 0, 6.283); g.fill(); }
         el.style.backgroundImage = `url(${c.toDataURL('image/png')})`;
       });
     };
@@ -472,13 +472,13 @@ function bindRig(v, m, json) {
 function setFaction(f) { if (f === 'nephilim') document.body.dataset.faction = 'nephilim'; else delete document.body.dataset.faction; }
 
 function reachSVG() {
-  const rings = [['Nephilim space', 'nephilim', 250, '#2c1d36'], ['The Stretch', 'the-reaches', 205, '#25262a'], ['The Spokelands', 'the-reaches', 165, '#2a2b30'], ['The Middling', 'the-reaches', 125, '#303136'], ['Outer Core', 'the-reaches', 85, '#36373d'], ['The Core', 'the-reaches', 48, '#3e3f46']];
+  const rings = [['Nephilim space', 'nephilim', 250, '#1a0c17'], ['The Stretch', 'the-reaches', 205, '#25262a'], ['The Spokelands', 'the-reaches', 165, '#2a2b30'], ['The Middling', 'the-reaches', 125, '#1b1b1f'], ['Outer Core', 'the-reaches', 85, '#36373d'], ['The Core', 'the-reaches', 48, '#3e3f46']];
   return `<svg viewBox="-260 -260 520 520" role="img" aria-label="Map of the five Reaches around Earth">
     ${rings.map(([n, s, r, f], i) => `<a href="#wiki-${s}"><circle r="${r}" fill="${f}" stroke="${i ? '#4a4b52' : '#5a3a66'}" stroke-width="1"/></a>`).join('')}
     <circle r="5" fill="#ece6d8"/><text x="10" y="4">Earth</text>
-    <circle cx="20" cy="-26" r="4" fill="#c5a14e"/><text x="28" y="-22">Astrea Vulcanus</text>
-    ${rings.map(([n, s, r], i) => `<text x="0" y="${-(r - 15)}" text-anchor="middle" fill="${i ? '#ede6d3' : '#e06a7d'}">${n}</text>`).join('')}
-    <circle cx="-150" cy="170" r="5" fill="#b8354a"/><text x="-140" y="174">Bashan</text>
+    <circle cx="20" cy="-26" r="4" fill="#a8873f"/><text x="28" y="-22">Astrea Vulcanus</text>
+    ${rings.map(([n, s, r], i) => `<text x="0" y="${-(r - 15)}" text-anchor="middle" fill="${i ? '#f3efe6' : '#c2544a'}">${n}</text>`).join('')}
+    <circle cx="-150" cy="170" r="5" fill="#6e1014"/><text x="-140" y="174">Bashan</text>
   </svg>`;
 }
 
@@ -493,31 +493,35 @@ const BRAND = `
     <div class="lockup light"><img src="assets/mark-ink.svg" width="120" height="120" alt="The one-colour mark"></div>
   </div>
   <div class="spec" style="margin-top:28px"><div class="lbl">Clear space</div><div>Keep the width of the leading feather clear on every side. Never set the mark smaller than 20px on screen or 8mm in print.</div></div>
-  <div class="spec"><div class="lbl">Grounds</div><div>The full-colour gilt mark sits on Kingdom grey or Nephilim purple. On vellum, paper or gold, use the one-colour ink mark.</div></div>
+  <div class="spec"><div class="lbl">Grounds</div><div>The gold mark sits on Kingdom black or Nephilim black. On bone, paper or gold, use the one-colour ink mark.</div></div>
 </div></section>
 <section class="band" style="border-top:1px solid var(--steel)"><div class="wrap">
-  <h2>Colour</h2><p style="max-width:44em">Two factions, two palettes, never flat. Kingdom pages are graphite and gold, lit from the edges: a warm gold glow from one corner, a cool steel-blue night from the other, and gold worked as a gradient (gilt) rather than a flat fill. Vellum bands carry long reading. Nephilim pages turn to dark purple lit with crimson, with bone white for the brightest light. The Bones keep their red, and only on their own livery.</p>
+  <h2>Colour</h2><p style="max-width:44em">One palette for the site and the reels. The Kingdom is black, bone white and a muted antique gold, with Crusade red kept for emphasis. The Nephilim are near-black and bone white; dark violet and dark red appear only as blocks and grounds, and mauve and ember carry any coloured lettering so it stays legible.</p>
   <h3 style="margin-top:28px">The Kingdom</h3>
   <div class="swatches">${[
-    ['Kingdom graphite', '#17181c', 'Ground of every Kingdom page'], ['Hull', '#212228', 'Panels, cards, infoboxes'], ['Night slate', '#2b3343', 'The cool light: glows, panel tint, era bars'], ['Steel', '#383943', 'Rules and borders'], ['Ash', '#aaa59b', 'Secondary text'],
-    ['Parchment', '#ede6d3', 'Text and the mark'], ['Kingdom gold', '#c5a14e', 'The accent: actions, current place'], ['Gilt', 'linear-gradient(100deg,#8e6a2b,#d9b866 28%,#f4e2a4 46%,#c9a24f 64%,#8e6a2b)', 'Gold as metal: the mark, rules, buttons, numerals'], ['Gold ink', '#dcbd6e', 'Gold that must be read as text'], ['Vellum', '#e8e0cc', 'Light reading bands'],
+    ['Black', '#0B0B0D', 'Ground of every Kingdom page'], ['Panel', '#141417', 'Cards, infoboxes, raised panels'], ['Rule', '#2C2C31', 'Rules and borders'], ['Ash', '#A9A498', 'Secondary text'],
+    ['Bone white', '#F3EFE6', 'Text, the mark, light reading bands'], ['Gold', '#A8873F', 'The accent, used sparingly: current place, rules'], ['Gold sheen', 'linear-gradient(100deg,#8f7233,#A8873F 34%,#C9AA5E 50%,#A8873F 66%,#8f7233)', 'Gold as metal: a slight sheen, never bright'], ['Gold ink', '#C9AA5E', 'Gold that must be read as text'], ['Crusade red', '#B3262B', 'Emphasis: the main action on a page, the Bones’ livery'],
   ].map(([n, h, u]) => `<div class="sw"><i style="background:${h}"></i><div><b>${n}</b><br><code>${h}</code><br><span class="muted">${u}</span></div></div>`).join('')}</div>
   <h3 style="margin-top:28px">The Nephilim</h3>
   <div class="swatches" data-faction="nephilim" style="background:none">${[
-    ['Renowned purple', '#1a1020', 'Ground of Nephilim pages'], ['Flesh', '#261830', 'Panels'], ['Bruise', '#5a2a52', 'The cool light'], ['Blood', '#b8354a', 'The accent'], ['Blood gilt', 'linear-gradient(100deg,#7d1f31,#c23a52 30%,#fbe9ee 48%,#c23a52 66%,#6b1a2b)', 'Accent as metal'], ['Bone white', '#f6f2f7', 'Text'],
+    ['Black', '#0E0810', 'Ground of Nephilim pages'], ['Bone white', '#F3EFE6', 'Text'], ['Dark violet', '#3A1030', 'Blocks, shapes and grounds only'], ['Dark red', '#6E1014', 'Blocks, shapes and grounds only'], ['Mauve', '#B58AA8', 'Lettering: secondary text'], ['Ember', '#C2544A', 'Lettering: links and key words'],
   ].map(([n, h, u]) => `<div class="sw"><i style="background:${h}"></i><div><b>${n}</b><br><code>${h}</code><br><span class="muted">${u}</span></div></div>`).join('')}</div>
   <h3 style="margin-top:28px">Shared</h3>
-  <div class="swatches">${[['Bones red', '#a3242c', 'The Bones’ livery and nothing else'], ['Paraspace', '#9fdcf0', 'Drive glow, hotspots, focus rings']].map(([n, h, u]) => `<div class="sw"><i style="background:${h}"></i><div><b>${n}</b><br><code>${h}</code><br><span class="muted">${u}</span></div></div>`).join('')}</div>
-  <div class="spec" style="margin-top:24px"><div class="lbl">Proportion</div><div>Roughly 70 parts graphite, 15 night slate in the light, 10 vellum, 5 gold. Gold marks what to do next or what was earned; if a layout looks gold, it has too much.</div></div>
+  <div class="swatches">${[['Paraspace', '#9fdcf0', 'Drive glow, hotspots, focus rings']].map(([n, h, u]) => `<div class="sw"><i style="background:${h}"></i><div><b>${n}</b><br><code>${h}</code><br><span class="muted">${u}</span></div></div>`).join('')}</div>
+  <div class="spec" style="margin-top:24px"><div class="lbl">Proportion</div><div>Mostly black and bone. Gold marks where you are or what was earned; red marks the one thing to do next. If a layout looks gold or red, it has too much.</div></div>
 </div></section>
 <section class="band" style="border-top:1px solid var(--steel)"><div class="wrap">
   <h2>Type</h2>
-  <p style="max-width:44em">Old faces, chosen to read easily: Roman capitals for the Kingdom’s Latin, Garamonds for the chronicle, a calligraphic sans for the controls and a typewriter for the record.</p>
-  <div class="spec"><div class="lbl">Wordmark and page titles<br>Cinzel 600</div><div><div style="font:600 46px/1.05 var(--f-display)">ALL THE HEAVENS</div><p class="muted ui">Inscriptional capitals. The wordmark and the one title on each page, 32px and up.</p></div></div>
-  <div class="spec"><div class="lbl">Headings<br>Cormorant Garamond 600</div><div><div style="font:600 40px/1.05 var(--f-head)">The Assault on Astrea Vulcanus</div><p class="muted ui">Section and card headings, in sentence case.</p></div></div>
-  <div class="spec"><div class="lbl">Text<br>EB Garamond</div><div><p style="font-size:20px;max-width:36em">The Eye of God charges through the entire engagement. The Michaels cripple the Abaddons so they cannot flee, while the other Nephilim forces do. The Eye fires once.</p><p class="muted ui">Every paragraph a reader reads. 18 to 19px on screen, 70 characters a line at most.</p></div></div>
-  <div class="spec"><div class="lbl">Interface<br>Alegreya Sans</div><div><p class="ui" style="font-size:18px">Navigation · Buttons · Infobox labels · Captions</p><p class="muted ui">A humanist sans with a pen’s stroke. Labels in sentence case.</p></div></div>
-  <div class="spec"><div class="lbl">Record<br>Courier Prime</div><div><p style="font:17px var(--f-mono)">“Two devils, six cents, zero-eight-five, Zen two-one, hot.”</p><p class="muted ui">Figures, dates, ship data and Combat Frame callouts.</p></div></div>
+  <p style="max-width:44em">The same faces as the reels. The Kingdom reads in Roman capitals and Garamond with a plain sans for figures; the Nephilim have their own pair, familiar at a glance and wrong on a second look.</p>
+  <h3 style="margin-top:20px">The Kingdom</h3>
+  <div class="spec"><div class="lbl">Key words and titles<br>Cinzel 600</div><div><div style="font:600 46px/1.05 var(--f-display)">ALL THE HEAVENS</div><p class="muted ui">Capitals. The wordmark and the one title on each page.</p></div></div>
+  <div class="spec"><div class="lbl">Running words<br>EB Garamond</div><div><div style="font:600 34px/1.1 var(--f-head)">The Assault on Astrea Vulcanus</div><p style="font-size:20px;max-width:36em">The Eye of God charges through the entire engagement. The Michaels cripple the Abaddons so they cannot flee, while the other Nephilim forces do. The Eye fires once.</p><p class="muted ui">Headings in sentence case and every paragraph a reader reads. 18 to 19px on screen, 70 characters a line at most.</p></div></div>
+  <div class="spec"><div class="lbl">Figures, dates and labels<br>Lato</div><div><p class="ui" style="font-size:18px">3318 to 12001 · 72 million hulls · Navigation, buttons, captions</p><p class="muted ui">Labels in sentence case.</p></div></div>
+  <h3 style="margin-top:20px">The Nephilim</h3>
+  <div data-faction="nephilim" style="background:none">
+  <div class="spec"><div class="lbl">Key words and titles<br>Cormorant Unicase 600</div><div><div style="font:600 44px/1.05 var(--f-display)">The Renowned</div><p class="muted ui">One case for capitals and small letters alike.</p></div></div>
+  <div class="spec"><div class="lbl">Running words<br>Jost</div><div><p style="font:18px/1.6 var(--f-text);max-width:36em">Mourner muscle drives its control surfaces, and its thrust vectoring is exceptional.</p><p class="muted ui">Paragraphs, labels and figures on Nephilim pages.</p></div></div>
+  </div>
 </div></section>
 <section class="band" style="border-top:1px solid var(--steel)"><div class="wrap">
   <h2>Voice</h2>
@@ -533,7 +537,7 @@ const BRAND = `
 </div></section>
 <section class="band" style="border-top:1px solid var(--steel)"><div class="wrap">
   <h2>In 3D</h2>
-  <p style="max-width:44em">Models share one material set so every render belongs to the same world. Light from one key direction, rimmed in Paraspace cyan, against Kingdom grey or Renowned purple and a cold starfield.</p>
+  <p style="max-width:44em">Models share one material set so every render belongs to the same world. Light from one key direction, rimmed in Paraspace cyan, against Kingdom black or Nephilim black and a cold starfield.</p>
   <div class="swatches">${[
     ['Hull steel', '#6a6f78', 'Kingdom warships, metallic 0.8'], ['Bone white', '#d6d0c2', 'Spires, trim, the Bones'], ['Bones red', '#7e1219', 'Bones livery'], ['Gallery light', '#f3c98a', 'Emissive windows'],
     ['Drive glow', '#9fdcf0', 'Emissive engines and weapons'], ['Mourner flesh', '#3a2a2a', 'Nephilim living hulls'], ['Crystal armor', '#14101a', 'Nephilim armor, near-mirror'], ['Quasar lance', '#ff3b2b', 'Nephilim weapons, emissive'],
