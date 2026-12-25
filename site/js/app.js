@@ -216,6 +216,7 @@ const views = {
           ${src.draft ? `<div class="draftbar">You are reading your local draft, saved ${new Date(src.draft.saved).toLocaleString()}.<a class="btn sm" href="#edit-${slug}">Keep editing</a><button class="btn sm ghost" id="dropdraft">Discard draft</button></div>` : ''}
           ${html}
           ${kids.length ? `<h2 id="h-events">Events of this era</h2><div class="events">${kids.map(k => `<a class="ev" href="#wiki-${k.slug}" data-peek="${k.slug}"><span class="d">${esc(k.infobox?.Date || '')}</span><span><b>${esc(k.title)}</b><p>${esc(k.summary || '')}</p></span></a>`).join('')}</div>` : ''}
+          ${m?.plan ? `<h2 id="h-armament">Armament plan</h2><div class="gp" data-plan="${esc(m.plan)}"></div>` : ''}
           <p class="note" style="margin-top:36px">Source: ${esc(meta.source || 'Local article')}. © J.C. Letsche and Letsche Studios.</p>
           <nav class="pager">${prev ? `<a href="#wiki-${prev.slug}">Previous<b>${esc(prev.title)}</b></a>` : '<span></span>'}${next ? `<a href="#wiki-${next.slug}">Next<b>${esc(next.title)}</b></a>` : ''}</nav>
         </article>
@@ -224,6 +225,7 @@ const views = {
           ${back.length ? `<div class="panel"><b>Linked from</b><ul>${back.slice(0, 12).map(b => `<li><a href="#wiki-${b.slug}" data-peek="${b.slug}">${esc(b.title)}</a></li>`).join('')}${back.length > 12 ? `<li class="muted">and ${back.length - 12} more</li>` : ''}</ul></div>` : ''}
         </aside>
       </div>`;
+    mountPlans();
     // outline
     // Contents: sections, plus their named items when that stays short enough to scan.
     view.querySelectorAll('#prose .era-events').forEach(box => {
@@ -367,11 +369,12 @@ const views = {
           <button class="btn sm" id="rs">Reset view</button>
           <button class="btn sm" id="fs">Full screen</button>
         </div>
-        ${m.controls ? `<div class="ctl" id="ctl">${controlsHTML(m.controls)}</div>` : `<label for="ex">Exploded view</label><input id="ex" type="range" min="0" max="1" step="0.01" value="0">`}
+        ${m.controls ? `<div class="ctl" id="ctl">${controlsHTML(m.controls)}</div>` : `${(m.toggles || []).map((t, i) => `<button class="btn sm" data-tg="${i}" aria-pressed="false" style="margin-bottom:12px">${esc(t.label)}</button>`).join('')}<label for="ex">Exploded view</label><input id="ex" type="range" min="0" max="1" step="0.01" value="0">`}
         <label for="lt">Lighting</label><select id="lt">${lights}</select>
         <details class="partsdd" id="pdd"><summary><span>Show or hide parts</span><span class="muted" id="pcount"></span></summary><div class="pbar"><button class="btn sm" id="pall" type="button">Show all</button><button class="btn sm" id="pnone" type="button">Hide all</button></div><ul class="parts" id="parts"></ul></details>
         ${m.hotspots?.length ? `<label>Hotspots</label><ol class="ui" style="padding-left:1.2em;margin:0">${m.hotspots.map((h, i) => `<li><a href="#" data-h="${i}">${esc(h.label)}</a></li>`).join('')}</ol>` : ''}
-      </aside></div>`;
+      </aside></div>${m.plan ? `<section class="band gpband"><div class="wrap"><h2>Armament plan</h2><div class="gp" data-plan="${esc(m.plan)}"></div></div></section>` : ''}`;
+    mountPlans();
     const stage = $('#stage');
     const v = keep(new Viewer(stage, { pan: true, ...(m.view ? { dir: m.view } : {}) }));
     let tip;
@@ -395,6 +398,9 @@ const views = {
       $('#parts').innerHTML = groups.map(([k], i) => `<li data-i="${i}"><input type="checkbox" checked aria-label="Show ${esc(k)}" tabindex="-1">${esc(k)}</li>`).join('');
       $('#pcount').textContent = groups.length;
       v.setHotspots(m.hotspots, stage, pick);
+      const setTg = (t, on) => v.parts.forEach(p => { const k = p.userData.label; if (k === t.show) p.layers.set(on ? 0 : 1); else if (k === t.hide) p.layers.set(on ? 1 : 0); });
+      (m.toggles || []).forEach(t => setTg(t, false));
+      view.querySelectorAll('[data-tg]').forEach(b => b.onclick = () => { const on = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', on); setTg(m.toggles[+b.dataset.tg], on); });
     };
     let groups = [];
     $('#parts').onclick = e => { const li = e.target.closest('li'); if (!li) return; const ps = groups[li.dataset.i][1]; const show = li.classList.contains('off'); ps.forEach(p => p.layers.set(show ? 0 : 1)); li.classList.toggle('off', !show); li.querySelector('input').checked = show; };
@@ -425,6 +431,34 @@ const views = {
 };
 
 // Ship control panels (production models with a baked rig).
+// Armament plan: hull silhouettes with every gun mount plotted, drawn once on a canvas per view.
+const GP = { spinal: ['#f3efe6', 0], heavy3: ['#d9434a', 4.2], heavy2: ['#c9aa5e', 3.6], dp: ['#f3efe6', 2.4], pipl: ['#c2764a', 3], rotary: ['#9fdcf0', 2.2], pdquad: ['#5fa9c4', 1.5], small: ['#cfc9b8', 1] };
+function mountPlans() {
+  view.querySelectorAll('.gp[data-plan]').forEach(async box => {
+    let d; try { d = await (await fetch(box.dataset.plan)).json(); } catch { box.textContent = 'The armament plan could not be loaded.'; return; }
+    const off = new Set();
+    box.innerHTML = `<p class="gp-sum">Every mount on the hull: <b>${d.total.toLocaleString()}</b> in all. Choose a weapon to hide or show it.</p>
+      <div class="gp-leg">${d.types.map(t => `<button type="button" data-t="${t.id}" aria-pressed="true"><i style="background:${GP[t.id][0]}"></i><span>${esc(t.label)}${t.note ? `<small>${esc(t.note)}</small>` : ''}</span><b>${t.n.toLocaleString()}</b></button>`).join('')}</div>
+      ${d.views.map(v => `<figure class="gp-v"><figcaption>${esc(v.label)}</figcaption><div class="gp-c" style="aspect-ratio:${v.w}/${v.h}"><img src="${v.img}" alt=""><canvas data-v="${v.id}" role="img" aria-label="${esc(v.label)}: gun mounts plotted on the hull"></canvas></div></figure>`).join('')}
+      <p class="gp-note">${esc(d.mirror || '')} Bow to the right.</p>`;
+    const draw = () => box.querySelectorAll('canvas').forEach(c => {
+      const v = d.views.find(x => x.id === c.dataset.v), r = c.getBoundingClientRect(), k = Math.min(2, devicePixelRatio || 1);
+      if (!r.width) return;
+      c.width = Math.round(r.width * k); c.height = Math.round(r.height * k);
+      const g = c.getContext('2d'), s = Math.max(.4, r.width / 1100) * k;
+      for (const id of ['small', 'pdquad', 'rotary', 'dp', 'pipl', 'heavy2', 'heavy3']) {
+        const p = v.pts[id]; if (!p || off.has(id)) continue;
+        const [col, rad] = GP[id]; g.fillStyle = col; g.beginPath();
+        for (let i = 0; i < p.length; i += 2) { const x = p[i] / 1e4 * c.width, y = p[i + 1] / 1e4 * c.height, q = Math.max(.5 * k, rad * s); g.moveTo(x + q, y); g.arc(x, y, q, 0, 6.2832); }
+        g.fill();
+      }
+    });
+    box.querySelector('.gp-leg').onclick = e => { const b = e.target.closest('button'); if (!b) return; const on = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', on); on ? off.delete(b.dataset.t) : off.add(b.dataset.t); draw(); };
+    let t; const rz = () => { clearTimeout(t); t = setTimeout(draw, 120); };
+    addEventListener('resize', rz); active.push({ dispose: () => removeEventListener('resize', rz) });
+    draw();
+  });
+}
 function controlsHTML(list) {
   return list.map((c, i) => {
     if (c.type === 'group') return `<h3 class="ctl-h">${esc(c.label)}</h3>`;

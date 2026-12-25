@@ -706,3 +706,22 @@ code, .mono, .prose .num, time { font-variant-numeric: tabular-nums lining-nums;
 [data-faction=nephilim] .btn.red { background: #6e1014; border-color: #8a1a1f; color: #f3efe6; }
 [data-faction=nephilim] .prose a, [data-faction=nephilim] a.wl { color: var(--thorn-ink); }
 [data-faction=nephilim] .prose { font-size: .96em; line-height: 1.62; }
+
+/* Armament plan */
+.gpband { border-top: 1px solid var(--steel); }
+.gp { margin-top: 14px; }
+.gp-sum { font: 17px/1.5 var(--f-text); margin: 0 0 14px; }
+.gp-sum b { font-family: var(--f-ui); font-variant-numeric: tabular-nums lining-nums; }
+.gp-leg { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 6px; margin-bottom: 18px; }
+.gp-leg button { display: grid; grid-template-columns: 12px 1fr auto; align-items: center; gap: 10px; text-align: left; padding: 8px 10px; background: var(--hull); border: 1px solid var(--steel); border-radius: var(--r); color: var(--bone); font: 14px/1.3 var(--f-ui); cursor: pointer; }
+.gp-leg button:hover { border-color: var(--ash); }
+.gp-leg button[aria-pressed=false] { opacity: .45; }
+.gp-leg i { width: 10px; height: 10px; border-radius: 50%; }
+.gp-leg small { display: block; color: var(--ash); font-size: 12px; }
+.gp-leg b { font-weight: 700; font-variant-numeric: tabular-nums lining-nums; }
+.gp-v { margin: 0 0 18px; }
+.gp-v figcaption { font: 13px/1.3 var(--f-ui); color: var(--ash); margin-bottom: 6px; }
+.gp-c { position: relative; background: #070708; border: 1px solid var(--steel); border-radius: var(--r); overflow: hidden; }
+.gp-c img { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .42; }
+.gp-c canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.gp-note { font: 13px/1.4 var(--f-ui); color: var(--ash); margin: 0; }

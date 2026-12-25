@@ -10,9 +10,17 @@
   "src": "models/cathedral.gltf.json",
   "hotspots": [],
   "view": [
-   1,
-   0.45,
-   1.15
+   1.15,
+   0.5,
+   -1.0
+  ],
+  "plan": "models/cathedral.plan.json",
+  "toggles": [
+   {
+    "label": "Vent radiators",
+    "show": "Radiator covers~vented",
+    "hide": "Radiator covers~closed"
+   }
   ]
  },
  {

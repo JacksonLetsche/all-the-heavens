@@ -3,7 +3,30 @@ import numpy as np
 from collections import defaultdict
 OUT=sys.argv[sys.argv.index("--")+1]
 OV0=json.load(open(sys.argv[sys.argv.index('--')+2])) if len(sys.argv)>sys.argv.index('--')+2 else {}
-sc=bpy.context.scene; dg=bpy.context.evaluated_depsgraph_get()
+sc=bpy.context.scene
+def _find(lc,name):
+    if lc.name==name: return lc
+    for c in lc.children:
+        r=_find(c,name)
+        if r: return r
+def _all(l):
+    yield l
+    for c in l.children: yield from _all(c)
+_was=[l for l in _all(bpy.context.view_layer.layer_collection) if l.exclude and not any(a.exclude for a in [])]
+_was=[l for l in _was if not l.children or True]
+for cn in OV0.get('_include',[]):
+    lc=_find(bpy.context.view_layer.layer_collection,cn); p=bpy.context.view_layer.layer_collection
+    # un-exclude the collection and its ancestors
+    def path(l,name,acc):
+        if l.name==name: return acc+[l]
+        for c in l.children:
+            r=path(c,name,acc+[l])
+            if r: return r
+    for l in path(p,cn,[]): l.exclude=False
+    for l in _was:
+        if l.name not in OV0.get('_include',[]) and l not in path(p,cn,[]): l.exclude=True
+bpy.context.view_layer.update()
+dg=bpy.context.evaluated_depsgraph_get()
 def matinfo(m):
     d=dict(color=(0.5,0.5,0.5),metal=0.0,rough=0.6,emit=(0,0,0),estr=0.0)
     if m and m.use_nodes and m.node_tree:
@@ -36,7 +59,7 @@ for me in bpy.data.meshes:
         c=np.empty(len(me.vertices)*3); me.vertices.foreach_get('co',c); c=c.reshape(-1,3); vol[me.name]=float(np.prod(np.maximum(c.max(0)-c.min(0),1e-6)))
 smalls=sorted({dn for dn,cat,l,M in insts if cat=='small'}, key=lambda n:-vol.get(n,0))
 print("small meshes", [(n,round(vol[n],2)) for n in smalls])
-keep=set(smalls[:2])
+keep=set(smalls[:2]) if OV0.get('_small',True) else set()
 insts=[t for t in insts if t[1]!='small' or t[0] in keep]
 MIN=float(OV0.get('_min',20.0))
 def diag(dn,M):
@@ -88,6 +111,7 @@ def nice(label,cat):
         t=re.sub(r'^GUN[C3R]?_','',label); t=re.sub(r'_x?\d+.*$','',t); t=re.sub(r'_(Echelon\w*|Pair)$','',t)
         t=re.sub(r'(?<=[a-z])(?=[A-Z])',' ',t).replace('_',' ')
         return 'Guns: '+t
+    if label in OV0.get('_names',{}): return OV0['_names'][label]
     t=re.sub(r'^P\d+[A-Z]?_','',label)
     for pat,name in [(r'^BERTH(\d)',r'Berth \1'),(r'^Berth',None),(r'^DOCKSENSOR','Dock sensors'),(r'^NAV','Navigation lights'),(r'^GOLD|GoldEdges','Gold edging'),(r'^MK_','Markings'),(r'^NG_','Nose gun'),(r'^RAD_','Radiators'),(r'BerthNumber','Markings')]:
         mm=re.match(pat,t) if pat.startswith('^') else re.search(pat,t)

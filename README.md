@@ -65,3 +65,11 @@ writes every article under `private/`; leave it unset until Access protects `/pr
    publishing settings. It is kept in that browser only. Each publish commits
    the article and Cloudflare rebuilds in about a minute.
 5. Later, add your domain under the Pages project's Custom domains.
+
+## Static capital ships and armament plans
+
+Ships without a control rig (the Cathedral-class) are baked with `tools/blender/bake_static_ship.py`
+(`blender -b ship.blend --python tools/blender/bake_static_ship.py -- out.glb materials.json`), then packed with
+`tools/pack-ship.mjs`. A manifest entry may carry `toggles` (show one named part, hide another) and `plan`.
+`tools/blender/gun_plan.py` renders hull-only orthographic views and projects every gun mount into them;
+the page draws the mounts on a canvas from `site/models/<id>.plan.json`.
