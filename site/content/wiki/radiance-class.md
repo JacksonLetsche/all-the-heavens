@@ -6,6 +6,7 @@ order: 28
 visibility: "public"
 aliases: ["Radiance-class","Radiance"]
 infobox: {"Motto":"Burn the evil away","Role":"Fleet Breaker / Capital Engagement","Length":"30-69 miles","Relativity Weapons":"Limited (select hulls only)","Sig Weapons":"One hull only, The Eyepatch, carries a lens beam, fed by its only engine (see Cascade Lenses)","Rarity":"Around 700,000 hulls"}
+plan: "models/radiance.plan.json"
 source: "The Final Crusade worldbuilding document"
 ---
 ## Overview

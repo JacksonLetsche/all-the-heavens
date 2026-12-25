@@ -216,7 +216,7 @@ const views = {
           ${src.draft ? `<div class="draftbar">You are reading your local draft, saved ${new Date(src.draft.saved).toLocaleString()}.<a class="btn sm" href="#edit-${slug}">Keep editing</a><button class="btn sm ghost" id="dropdraft">Discard draft</button></div>` : ''}
           ${html}
           ${kids.length ? `<h2 id="h-events">Events of this era</h2><div class="events">${kids.map(k => `<a class="ev" href="#wiki-${k.slug}" data-peek="${k.slug}"><span class="d">${esc(k.infobox?.Date || '')}</span><span><b>${esc(k.title)}</b><p>${esc(k.summary || '')}</p></span></a>`).join('')}</div>` : ''}
-          ${m?.plan ? `<h2 id="h-armament">Armament plan</h2><div class="gp" data-plan="${esc(m.plan)}"></div>` : ''}
+          ${m?.plan || meta.plan ? `<h2 id="h-armament">Armament plan</h2><div class="gp" data-plan="${esc(m?.plan || meta.plan)}"></div>` : ''}
           <p class="note" style="margin-top:36px">Source: ${esc(meta.source || 'Local article')}. © J.C. Letsche and Letsche Studios.</p>
           <nav class="pager">${prev ? `<a href="#wiki-${prev.slug}">Previous<b>${esc(prev.title)}</b></a>` : '<span></span>'}${next ? `<a href="#wiki-${next.slug}">Next<b>${esc(next.title)}</b></a>` : ''}</nav>
         </article>
@@ -432,7 +432,7 @@ const views = {
 
 // Ship control panels (production models with a baked rig).
 // Armament plan: hull silhouettes with every gun mount plotted, drawn once on a canvas per view.
-const GP = { spinal: ['#f3efe6', 0], heavy3: ['#d9434a', 4.2], heavy2: ['#c9aa5e', 3.6], dp: ['#f3efe6', 2.4], pipl: ['#c2764a', 3], rotary: ['#9fdcf0', 2.2], pdquad: ['#5fa9c4', 1.5], small: ['#cfc9b8', 1] };
+const GP = { spinal: ['#f3efe6', 0], heavy3: ['#d9434a', 4.2], std3: ['#e8837a', 3.6], heavy2: ['#c9aa5e', 3.6], med2: ['#e3cf9a', 3], dp: ['#f3efe6', 2.4], pipl: ['#c2764a', 3], rotary: ['#9fdcf0', 2.2], pdquad: ['#5fa9c4', 1.5], small: ['#cfc9b8', 1] };
 function mountPlans() {
   view.querySelectorAll('.gp[data-plan]').forEach(async box => {
     let d; try { d = await (await fetch(box.dataset.plan)).json(); } catch { box.textContent = 'The armament plan could not be loaded.'; return; }
@@ -446,7 +446,7 @@ function mountPlans() {
       if (!r.width) return;
       c.width = Math.round(r.width * k); c.height = Math.round(r.height * k);
       const g = c.getContext('2d'), s = Math.max(.4, r.width / 1100) * k;
-      for (const id of ['small', 'pdquad', 'rotary', 'dp', 'pipl', 'heavy2', 'heavy3']) {
+      for (const id of ['small', 'pdquad', 'rotary', 'dp', 'pipl', 'med2', 'heavy2', 'std3', 'heavy3']) {
         const p = v.pts[id]; if (!p || off.has(id)) continue;
         const [col, rad] = GP[id]; g.fillStyle = col; g.beginPath();
         for (let i = 0; i < p.length; i += 2) { const x = p[i] / 1e4 * c.width, y = p[i + 1] / 1e4 * c.height, q = Math.max(.5 * k, rad * s); g.moveTo(x + q, y); g.arc(x, y, q, 0, 6.2832); }

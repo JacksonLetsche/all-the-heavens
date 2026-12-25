@@ -8,6 +8,7 @@ aliases: ["Crusader-class","Crusaders"]
 infobox: {"Motto":"Deus Vult","Role":"Light Escort / Anti-Fighter Warfare","Length":"800 meters – 3 miles","Rarity":"853 million hulls"}
 image: "assets/renders/crusader-01-hero.jpg"
 imageAlt: "Crusader-class light escort"
+plan: "models/crusader.plan.json"
 source: "The Final Crusade worldbuilding document"
 ---
 ## Overview
