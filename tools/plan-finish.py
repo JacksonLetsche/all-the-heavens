@@ -3,7 +3,7 @@
 import sys, json, cv2
 raw, ID = sys.argv[1], sys.argv[2]; spinal = int(sys.argv[3]) if len(sys.argv) > 3 else 0
 LAB = [('spinal','Spinal gun'),('heavy3','Heavy triple turrets'),('std3','Standard triple turrets'),('heavy2','Heavy twin turrets'),('med2','Medium twin turrets'),
-       ('dp','Dual-purpose triple turrets'),('pipl','PIP flare launchers, large mount'),('rotary','Rotary point-defence guns'),('pdquad','Point-defence quad mounts'),('small','Small cannon mounts')]
+       ('dp','Dual-purpose triple turrets'),('pipl','PIP flare launchers, large mount'),('rotary','Rotary point-defence guns'),('pdquad','Point-defence quad mounts'),('small','Small twin cannon pairs')]
 d = json.load(open(f'{raw}/{ID}.plan.raw.json')); c = d.pop('counts'); d.pop('faces', None)
 if spinal: c['spinal'] = spinal
 for v in d['views']:
